@@ -1,0 +1,223 @@
+/* Elite Homes — the local guide */
+.vbProject.vb6.case main :is(.ehBrief,.ehSection):not(#top){
+ --edge:4.7vw;--paper:#f9f6f1;--coal:#211f1e;--blush:#f3c5cd;--hair:#26191645;
+ --copy:clamp(16px,1.31vw,30px);--small:clamp(14px,1.05vw,23px);
+ color:var(--coal);background:var(--paper);margin:0;padding:0;max-width:none;isolation:isolate;
+ font:400 var(--copy)/1.44 Geist,Arial,sans-serif;letter-spacing:-.03em
+}
+.vb6 :is(.ehSection,.ehBrief) *{min-width:0}
+.vb6 :is(.ehSection,.ehBrief) [hidden]{display:none!important}
+.vb6 :is(.ehSection,.ehBrief) :is(h2,h3){
+ font:400 6.5vw/.88 Crimson,Georgia,serif;letter-spacing:-.055em;text-transform:none;text-wrap:initial;
+ color:inherit;margin:0 0 0 -.046em
+}
+.vb6 :is(.ehSection,.ehBrief) h3{font-size:4.65vw}
+.vb6 :is(.ehSection,.ehBrief) p{max-width:39ch;margin:0;letter-spacing:inherit;text-wrap:pretty;font:inherit}
+.vb6 :is(.ehSection,.ehBrief) small,.vb6 .ehSection :is(.ehTools,.ehLine,.ehLight,.ehTabs,.ehScrub,.ehExpand,.ehTicketBar){
+ font:500 var(--small)/1.32 Geist,Arial,sans-serif;letter-spacing:-.02em
+}
+.vb6 :is(.ehSection,.ehBrief) small{display:block;margin-bottom:2.1vw}
+.vb6 .ehSection button{cursor:pointer;min-height:44px;color:inherit;font:inherit;letter-spacing:inherit}
+.vb6 .ehSection :is(button,input):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vb6 .ehSection :is(.ehView,.ehZoom):focus-visible{outline-color:white;outline-offset:-6px}
+.vb6 .ehSection img{display:block;height:auto;width:100%;max-width:none;max-height:none}
+.vb6 .ehSection :is(.ehView,.ehZoom){display:block;position:relative;cursor:zoom-in;overflow:hidden;padding:0;margin:0;width:100%}
+.vb6 .ehZoom::after{
+ content:'↗';position:absolute;bottom:1.55vw;right:1.55vw;display:grid;place-items:center;
+ background:var(--paper);color:var(--coal);border-radius:50%;width:clamp(40px,3.8vw,72px);aspect-ratio:1;
+ opacity:0;transform:scale(.75);transition:transform .23s,opacity .23s;font-size:1.34em
+}
+.vb6 .ehZoom:is(:hover,:focus-visible)::after{opacity:1;transform:scale(1)}
+.vb6 .ehSection .ehLine,.vb6 .ehExpand button,.vb6 .ehDetach{
+ text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px
+}
+.vb6 .ehSection :is(.ehLine,.ehExpand button,.ehDetach):hover{text-decoration:none}
+.vb6 .ehIntro{display:grid;grid-template-columns:55fr 35fr;gap:4vw;align-items:end;padding:5.7vw var(--edge) 4.65vw}
+.vb6 .ehBrief .ehIntro{padding-block:5.25vw 5.85vw}
+.vb6 .ehBrief .ehIntro h2{font-size:7vw}
+.vb6 .ehTabs,.vb6 .ehTools{display:flex;align-items:center;gap:2.25vw}
+.vb6 .ehTabs button{flex:none;padding:0;position:relative;transition:opacity .2s}
+.vb6 .ehTabs button::after{content:'';position:absolute;inset:auto 0 13%;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.vb6 .ehTabs button[aria-pressed=true]::after{transform:none}
+.vb6 .ehTabs button[aria-pressed=false]:hover{opacity:.57}
+.vb6 .ehTools{gap:.7vw;white-space:nowrap;flex:none}
+.vb6 .ehTools>span{display:inline-block;margin:0 .4vw;font-variant-numeric:tabular-nums}
+.vb6 .ehTools button{display:grid;place-items:center;width:clamp(44px,3.5vw,68px);aspect-ratio:1;border:1px solid var(--hair);border-radius:50%;transition:background .22s}
+.vb6 .ehTools button span{font-size:1.4em}
+.vb6 .ehTools button:hover{background:var(--blush);border-color:transparent;color:var(--coal)}
+/* The paired views follow the physical camera. The two masks sit only on the glass. */
+.vb6 .ehStage{position:relative;overflow:hidden;aspect-ratio:100/56;background:#ddd5cd}
+.vb6 .ehSet{position:absolute;inset:0 auto auto 0;width:100%;aspect-ratio:100/56}
+.vb6 .ehSet picture,.vb6 .ehSet picture img{display:block;width:100%;height:100%}
+.vb6 .ehViews{position:absolute;inset:0}
+.vb6 .ehQuick{position:absolute;top:50%;width:100%;display:flex;justify-content:space-between;padding-inline:1.75vw;transform:translateY(-50%);pointer-events:none}
+.vb6 .ehSection .ehQuick button{display:grid;place-items:center;width:clamp(44px,4.1vw,76px);aspect-ratio:1;pointer-events:auto;background:#fffdf6e8;border-radius:50%;font-size:clamp(20px,1.7vw,34px);transition:background .22s}
+.vb6 .ehSection .ehQuick button:hover{background:#f3c5cd}
+.vb6 .ehVariant:nth-child(3) .ehZoom img{transform:scale(1.59)}
+@media(max-width:1050px){.vb6 .ehQuick{display:none}}
+.vb6 .ehSection .ehView{position:absolute;display:block;margin:0;padding:0;overflow:hidden;background:#fafafa;isolation:isolate}
+.vb6 .ehSection .ehDesktop{left:8.21%;top:10.985%;width:62.21%;height:69.45%;border-radius:1.11% / 1.8%}
+.vb6 .ehSection .ehMobile{left:74.80%;top:27.59%;width:14.79%;height:57.29%;border-radius:12.48% / 5.77%}
+.vb6 .ehNotch{position:absolute;left:80.16%;top:29.53%;width:4.04%;height:1.7%;border-radius:100vw;background:#121113;pointer-events:none}
+.vb6 .ehView img{position:absolute;margin:0;top:0;left:0;transform:translateY(var(--read,0px));pointer-events:none}
+.vb6 .ehView.ehMobile img{margin-top:13%}
+.vb6 .ehDeskBar,.vb6 .ehCityBar,.vb6 .ehTicketBar{display:flex;align-items:center;justify-content:space-between;padding:1.35vw var(--edge)}
+.vb6 .ehDeskBar .ehTabs{font-size:clamp(15px,1.27vw,29px)}
+.vb6 .ehScrub{margin:0 var(--edge);display:flex;align-items:center;gap:1.6vw;white-space:nowrap;border-bottom:1px solid var(--hair);padding-bottom:1.32vw}
+.vb6 .ehScrub input{display:block;flex:1;margin:0;appearance:none;background:transparent;height:38px;cursor:ew-resize}
+.vb6 .ehScrub input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,#a63a51 var(--percent,0%),#cbc6c2 var(--percent,0%))}
+.vb6 .ehScrub input::-webkit-slider-thumb{appearance:none;display:block;width:24px;height:24px;border-radius:50%;border:1px solid #281f22;background:var(--blush);margin-top:-11px}
+.vb6 .ehScrub input::-moz-range-track{height:2px;background:#cbc6c2}
+.vb6 .ehScrub input::-moz-range-thumb{background:var(--blush);border:1px solid #281f22;width:22px;height:22px}
+.vb6 .ehScrub output{width:5ch;text-align:right;font-variant-numeric:tabular-nums}
+.vb6 .ehInfo{display:grid;grid-template-columns:23fr 48fr 20fr;gap:3vw;padding:3.85vw var(--edge) 5.1vw;align-items:start}
+.vb6 .ehInfo small{margin:.47vw 0 0}
+.vb6 .ehStep h2{font-size:4.5vw;margin-bottom:1.35vw}
+.vb6 .ehStep p{max-width:45ch}
+.vb6 .ehExpand{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.vb6 .ehExpand span{opacity:.76;font-weight:400;margin-top:.85vw}
+/* The architectural mark */
+.vb6 .ehSign{position:relative;color:#241e20;background:#f4c2c2;transition:color .6s,background .7s}
+.vb6 .ehRelief{display:grid;grid-template-areas:'still'}
+.vb6 .ehRelief img{grid-area:still;aspect-ratio:100/56;object-fit:cover}
+.vb6 .ehRelief img+img{opacity:0;transition:opacity .81s cubic-bezier(.15,.43,.28,.96)}
+.vb6 .ehSign.lit{color:#fff3dd;background:#553636}
+.vb6 .ehSign.lit img+img{opacity:1}
+.vb6 .ehSwitch{position:absolute;right:var(--edge);top:48%;transform:translateY(-50%);width:34.5%}
+.vb6 .ehSwitch h2{font-size:7.6vw}
+.vb6 .ehSwitch p{margin:2vw 0 2.45vw;max-width:32ch}
+.vb6 .ehSection .ehLight{display:inline-flex;align-items:center;gap:1em}
+.vb6 .ehLight i{width:3.54em;height:1.95em;display:inline-flex;align-items:center;border:1px solid currentColor;border-radius:3em;padding:3px}
+.vb6 .ehLight i::before{content:'';height:100%;aspect-ratio:1;border-radius:50%;background:currentColor;transition:transform .32s ease}
+.vb6 .lit .ehLight i::before{transform:translateX(1.59em);box-shadow:0 0 14px #ffe0af99}
+.vb6 .ehMark{display:grid;grid-template-columns:42% 58%;background:#272525;color:var(--paper);align-items:center}
+.vb6 .ehDevelop{padding:4vw var(--edge)}
+.vb6 .ehDevelop small{color:var(--blush)}
+.vb6 .ehDevelop p{margin:1.74vw 0 2.17vw}
+.vb6 .ehHistory{display:grid;grid-template-columns:1fr 1fr;gap:0 2.1em;justify-items:start;border-top:1px solid #fff3;padding-top:.87vw}
+.vb6 .ehHistory button[aria-pressed=true]{color:var(--blush)}
+.vb6 .ehBoards,.vb6 .ehVariant,.vb6 .ehVariant .ehZoom{height:100%}
+.vb6 .ehSection .ehVariant img{position:absolute;inset:0;height:100%;object-fit:contain}
+.vb6 .ehVariant:nth-child(3){background:#1f1f1f}
+.vb6 .ehVariant:nth-child(4){background:#cfcfca}
+.vb6 .ehStationery,.vb6 .ehWelcome{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.vb6 .ehStationery img,.vb6 .ehWelcome img{height:100%;object-fit:cover}
+.vb6 .ehArrival{background:#ffefeb}
+.vb6 .ehWelcome{grid-template-columns:61.5fr 38.5fr}
+.vb6 .ehPrint{display:grid;grid-template-columns:58fr 42fr;align-items:center}
+.vb6 .ehPrint>div{padding:4.2vw var(--edge)}
+.vb6 .ehPrint p{margin:2vw 0 1.8vw}
+.vb6 .ehPrint img{height:100%;object-fit:cover}
+/* Stories, campaign artwork and views */
+.vb6 .ehCityBar,.vb6 .ehTicketBar{border-top:1px solid var(--hair);margin-inline:var(--edge);padding-inline:0}
+.vb6 .ehStrip,.vb6 .ehWindow{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain}
+.vb6 .ehStrip{padding-inline:var(--edge);gap:1.25vw;scroll-padding:var(--edge)}
+.vb6 .ehStrip .ehZoom{flex:0 0 calc((100vw - 2 * var(--edge) - 3.75vw) / 4);scroll-snap-align:start}
+.vb6 .ehStrip img{aspect-ratio:9/16}
+.vb6 .ehCaption{display:grid;grid-template-columns:40fr 51fr;gap:4vw;align-items:start;margin:1.5vw var(--edge) 0;border-top:1px solid var(--hair);padding:2.5vw 0 5.7vw}
+.vb6 .ehCaption h3{font-size:3.2vw}
+.vb6 .ehCaption p{max-width:48ch}
+.vb6 .ehCampaign{background:#241f23;color:#f6eeeb;--hair:#eee6}
+.vb6 .ehCampaign .ehIntro{padding-bottom:1vw}
+.vb6 .ehCampaign .ehIntro h2{color:var(--blush)}
+.vb6 .ehPass{overflow:hidden;padding:3.8vw 0 4.45vw}
+.vb6 .ehSection .ehTicket{width:54vw;aspect-ratio:1.648;display:block;position:relative;margin:0 auto;cursor:grab;filter:drop-shadow(.15vw 1.2vw 1.05vw #09050a77);touch-action:pan-y pinch-zoom;user-select:none;transform:rotate(-4deg);transition:transform .55s}
+.vb6 .ehTicket>span{display:block;position:absolute;overflow:hidden;height:100%;top:0;transition:transform .64s cubic-bezier(.18,.72,.23,1);pointer-events:none;border-radius:3.5vw}
+.vb6 .ehTicket .ehStub{left:0;width:35.42%;border-radius:1.9vw;mask:radial-gradient(circle at 0% 50%,transparent 0 15.85%,black 16.15%)}
+.vb6 .ehTicket .ehAdmit{right:0;width:64.58%;border-radius:1.9vw;mask:radial-gradient(circle at 100% 50%,transparent 0 10.77%,black 11.1%)}
+.vb6 .ehTicket img{position:absolute;top:-3.94%;height:108%;pointer-events:none}
+.vb6 .ehTicket .ehStub img{left:-6.71%;width:296.8%}
+.vb6 .ehTicket .ehAdmit img{left:-58.5%;width:162.4%}
+.vb6 .ehTicket[aria-pressed=true]{transform:rotate(0)}
+.vb6 .ehTicket[aria-pressed=true] .ehStub{transform:translate(-23%,-1%) rotate(-9deg)}
+.vb6 .ehTicket[aria-pressed=true] .ehAdmit{transform:translate(6%,1%) rotate(5deg)}
+.vb6 .ehTicket:active{cursor:grabbing}
+.vb6 .ehTicketBar span{margin-left:.5em}
+.vb6 .ehEvents{display:grid;grid-template-columns:repeat(3,1fr) 1.4222fr;gap:1.4vw;padding-inline:var(--edge);align-items:stretch}
+.vb6 .ehEvents img{height:auto;object-fit:contain}
+.vb6 .ehEvents .ehZoom{align-self:center}
+.vb6 .ehFootnote{display:flex;justify-content:center;text-align:center;padding:2.35vw var(--edge) 4.5vw}
+.vb6 .ehFootnote p{max-width:54ch}
+.vb6 .ehPostcards{display:grid;grid-template-columns:44fr 56fr;align-items:center;background:var(--blush)}
+.vb6 .ehEndCopy{padding:5vw var(--edge)}
+.vb6 .ehEndCopy h3{font-size:7.1vw}
+.vb6 .ehEndCopy p{margin-block:2.3vw}
+.vb6 .ehPostcards .ehTools button:hover{background:var(--coal);color:var(--paper)}
+.vb6 .ehWindow{gap:1vw;padding-block:4.3vw;scroll-padding-left:0;scroll-snap-type:x mandatory}
+.vb6 .ehWindow .ehZoom{flex:0 0 65%;scroll-snap-align:start}
+.vb6 .ehWindow::after{content:'';flex:0 0 calc(35% - 1vw)}
+.vb6 .ehWindow img{aspect-ratio:4/5}
+@media (min-width:761px) and (max-width:1030px){
+ .vb6 .ehTabs{gap:1.8vw}
+ .vb6 .ehMark{grid-template-columns:43% 57%}
+ .vb6 .ehSection .ehHistory{gap:2px 6px}
+ .vb6 .ehInfo{grid-template-columns:19fr 49fr 22fr}
+ .vb6 .ehDevelop,.vb6 .ehPrint>div{padding:3vw}
+ .vb6 .ehStep p,.vb6 .ehPrint p,.vb6 .ehDevelop p,.vb6 .ehSwitch p{font-size:15px}
+ .vb6 .ehTools button{width:40px;height:40px;min-height:40px}
+}
+
+@media(max-width:760px){
+ .vbProject.vb6.case main :is(.ehBrief,.ehSection):not(#top){--edge:5.35vw;--small:14px;--copy:clamp(16px,3.8vw,20px)}
+ .vb6 :is(.ehBrief,.ehSection) :is(h2,h3){font-size:12vw;line-height:.91}
+ .vb6 .ehBrief .ehIntro h2{font-size:12.45vw}
+ .vb6 :is(.ehSection,.ehBrief) small{margin-bottom:5vw}
+ .vb6 :is(.ehIntro,.ehBrief .ehIntro){grid-template-columns:100%;padding:11vw var(--edge) 9vw;gap:6vw}
+ .vb6 .ehStage{aspect-ratio:100/135}
+ .vb6 .ehSet{width:321.428571%;left:-214.285714%;top:-26.66667%}
+ .vb6 .ehSet picture{position:absolute;inset:20% auto auto 66.66667%;height:75%;width:31.11111%}
+ .vb6 .ehStage .ehDesktop{visibility:hidden;pointer-events:none}
+ .vb6 .ehCityBar,.vb6 .ehDeskBar{padding-block:3.5vw 1.5vw;gap:2vw;position:relative}
+ .vb6 .ehTabs:not(.ehHistory){max-width:100%;overflow-x:auto;gap:5vw;padding-right:2vw;scrollbar-width:none;scroll-padding-left:1vw}
+ .vb6 .ehSection .ehTabs{font-size:clamp(14px,3.74vw,17px)}
+ .vb6 .ehTabs button:focus-visible{outline-offset:-2px}
+ .vb6 .ehDeskBar .ehTools>span{display:none}
+ .vb6 .ehDeskBar .ehTabs,.vb6 .ehCityBar .ehTabs{display:grid;grid-template-columns:repeat(3,max-content);gap:0;justify-content:space-between;align-items:center;flex:1;padding:0;text-align:left}
+ .vb6 .ehDeskBar .ehTabs button,.vb6 .ehCityBar .ehTabs button{justify-self:start}
+ .vb6 .ehDeskBar,.vb6 .ehCityBar{gap:4vw}
+ .vb6 .ehDeskBar .ehTools,.vb6 .ehCityBar .ehTools{gap:1.55vw}
+ .vb6 .ehDeskBar .ehTabs button:nth-child(3n),.vb6 .ehCityBar .ehTabs button:nth-child(3n){justify-self:start}
+ .vb6 .ehSection .ehTabs:not(.ehHistory){font-size:clamp(13px,3.8vw,18px)}
+ .vb6 .ehTools{gap:1.55vw}
+ .vb6 .ehScrub{padding-bottom:4vw;gap:3vw}
+ .vb6 .ehInfo{grid-template-columns:100%;gap:0;padding:7vw var(--edge) 8vw}
+ .vb6 .ehInfo small{margin-bottom:4vw}
+ .vb6 .ehStep h2,.vb6 .ehCaption h3{margin-bottom:4vw;font-size:9.55vw}
+ .vb6 .ehExpand{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:0 3vw;flex-wrap:wrap;margin-top:3vw}
+ .vb6 .ehExpand span{width:100%;text-align:left;font-size:12px}
+ .vb6 .ehSwitch{position:static;width:auto;transform:none;padding:7.5vw var(--edge) 9vw}
+ .vb6 .ehRelief img{aspect-ratio:1.025;object-position:1% center}
+ .vb6 .ehSwitch h2 br{display:none}
+ .vb6 .ehSwitch p{margin-block:4.6vw}
+ .vb6 .ehSwitch p,.vb6 .ehEndCopy p{max-width:42ch}
+ .vb6 .ehMark,.vb6 .ehPrint,.vb6 .ehPostcards{grid-template-columns:100%}
+ .vb6 .ehDevelop,.vb6 .ehPrint>div{padding:10vw var(--edge) 6vw}
+ .vb6 .ehDevelop p,.vb6 .ehPrint p{margin:5vw 0}
+ .vb6 .ehBoards{aspect-ratio:16/10;width:100%}
+ .vb6 .ehHistory{padding-top:2vw}
+ .vb6 .ehStationery,.vb6 .ehWelcome{grid-template-columns:100%}
+ .vb6 .ehWelcome .ehZoom:last-child img{height:92vw}
+ .vb6 .ehPrint>div{order:-1}
+ .vb6 .ehStrip{gap:3vw}
+ .vb6 .ehCityBar{padding-bottom:4vw}
+ .vb6 .ehStrip .ehZoom{flex-basis:69vw}
+ .vb6 .ehCaption{display:block;padding:6vw 0 11vw;margin-top:5vw}
+ .vb6 .ehCampaign .ehIntro{padding-bottom:3vw}
+ .vb6 .ehPass{padding:7vw 0 11vw}
+ .vb6 .ehSection .ehTicket{width:80vw}
+ .vb6 .ehTicket .ehStub,.vb6 .ehTicket .ehAdmit{border-radius:3vw}
+ .vb6 .ehTicketBar{padding-block:2.5vw}
+ .vb6 .ehEvents{grid-template-columns:1fr 1fr;gap:2.4vw}
+ .vb6 .ehFootnote{text-align:left;padding-block:6vw 9vw}
+ .vb6 .ehEndCopy{padding:10vw var(--edge) 4vw}
+ .vb6 .ehEndCopy p{margin:5vw 0}
+ .vb6 .ehWindow{gap:3vw;padding:0 0 9vw var(--edge);scroll-padding-left:var(--edge)}
+ .vb6 .ehWindow .ehZoom{flex-basis:77vw}
+ .vb6 .ehWindow::after{flex-basis:16vw}
+}
+@media(max-width:370px){
+ .vb6 .ehDeskBar .ehTools,.vb6 .ehCityBar .ehTools{flex-direction:column;gap:2px}
+ .vb6 .ehSection .ehTicketBar,.vb6 .ehSection .ehExpand,.vb6 .ehSection .ehTicketBar .ehLine{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.vb6 .ehSection *,.vb6 .ehSection *::after,.vb6 .ehSection *::before{transition:none!important;animation:none!important}}
+

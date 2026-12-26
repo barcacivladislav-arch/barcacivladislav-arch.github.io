@@ -1,0 +1,243 @@
+/* Five project edits. Keep each project's own type, palette and artwork. */
+.vbProject .caseMore {margin-block:var(--vb-gap);scroll-margin-top:86px}
+.vbProject .caseMore>summary,.vbProject .caseLink,.vbProject #hbView {font:450 var(--vb-copy)/1.32 VBText,Arial,sans-serif;letter-spacing:-.03em;color:inherit;cursor:pointer;text-decoration:none}
+.vbProject .caseMore>summary {display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;padding-block:21px;border-block:1px solid currentColor}
+.vbProject .caseMore>summary::-webkit-details-marker {display:none}
+.vbProject .caseMore>summary::after {content:"+";font:400 26px/1 VBText,Arial,sans-serif}
+.vbProject .caseMore[open]>summary::after {content:"−"}
+.vbProject .caseMore[open]>summary {margin-bottom:var(--vb-gap)}
+.vbProject .caseMore.wideMore>summary {margin-inline:var(--vb-margin)}
+.vbProject .caseMore.wideMore {margin:0}
+.vbProject .wideMore+.wideMore>summary {border-top:0}
+.vbProject .caseLink,.vbProject #hbView {display:inline-flex;align-items:center;justify-content:space-between;min-height:44px;gap:10px}
+.vbProject .caseLink span,.vbProject #hbView span {font:400 1.24em/1 Arial,sans-serif}
+@media(hover:hover){
+.vbProject :is(.caseLink,#hbView,.caseMore>summary):hover {text-decoration:underline;text-underline-offset:.2em}
+}
+.vb0 .cover,.vb0 .cover.cool {height:auto;min-height:0;background:#f6eee3;color:#771333}
+.vb0 .cover .by {padding-block:14px}
+.vb0 .cover .hbLead {display:flex;align-items:end;justify-content:space-between;gap:12px;padding-block:1.2vw 2.4vw}
+.vb0 .cover h1 {font-size:clamp(115px,min(16vw,23svh),232px);line-height:.92;letter-spacing:-.064em;margin:0 0 0 -.034em;padding:0;text-align:left}
+.vb0 .hbLead p {font:400 clamp(23px,2.4vw,36px)/1.03 var(--serif);letter-spacing:-.036em}
+.vb0 .hbLead #watch {display:flex;min-height:44px;align-items:center;font-size:var(--vb-note)}
+.vb0 :is(#hbSpin,.hbPhoto)[hidden] {display:none}
+.vb0 .hbPhoto,.vb0 #hbSpin {position:relative;display:grid;grid-template-columns:1.52fr 1fr;height:clamp(320px,min(52svh,38vw),640px);overflow:hidden;gap:5px}
+.vb0 .hbPhoto div {min-width:0;min-height:0;overflow:hidden}
+.vb0 .hbPhoto img {width:100%;height:100%;min-height:0;min-width:0;object-fit:cover;object-position:50% 49%}
+.vb0 .hbPhoto div img {transform-origin:70% 48%;transform:scale(2.42)}
+.vb0 .hbShort {display:flex;justify-content:space-between;align-items:center;padding-block:12px 19px;gap:12px}
+.vb0 .hbShort :is(a,button) {font-size:clamp(16px,1.3vw,20px)}
+.vb0 #hbSpin {display:flex;align-items:center;justify-content:space-between;padding:3%;background:radial-gradient(ellipse at 42% 48%,#fff5de,transparent 65%),#f1d5bc}
+.vb0 .cool #hbSpin {background:#dcebf0;color:#163d5a}
+.vb0 .cover .turn {height:97%;width:auto;bottom:1%;max-width:49%}
+.vb0 .cover .turn img {object-fit:contain}
+.vb0 .cover .bottlePick {position:static;width:auto}
+.vb0 .cover .spinbar {position:relative;z-index:2}
+.vb0 .cover .spinbar button {min-height:44px}
+.vb0 :is(#box,#results) {scroll-margin-top:84px}
+.vb0 #holiday .winterHero .caseLink {margin-right:20px;font-size:var(--vb-note)}
+.vb0 #holiday .wideMore {padding-bottom:0}
+.vb0 #holiday .wideMore:last-child {padding-bottom:var(--vb-chapter)}
+.vb0 #results {padding-block:0 var(--vb-gap);margin:0}
+.vb0 #results .note {display:block;font:400 var(--vb-copy)/1.44 VBText,Arial,sans-serif;letter-spacing:-.025em;opacity:1}
+.vb0 #results .hbEnd {display:block;margin-top:12px}
+.vb0 #results .hbArt {width:100%}
+.vb0 #results .hbArt img {width:100%;max-height:58svh;object-fit:contain}
+@media(max-width:980px){
+ .vb0 .cover .spinbar .actions {gap:12px}
+ .vb0 #hbSpin {padding:2%}
+}
+@media(max-width:740px){
+ .vb0 .cover .by {padding-block:10px}
+ .vb0 .cover .hbLead {display:block;padding-block:4px 16px}
+ .vb0 .cover h1 {font-size:23vw}
+ .vb0 .hbLead>div {display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:14px}
+ .vb0 .hbLead p {font-size:clamp(17px,5vw,25px)}
+ .vb0 .hbPhoto,.vb0 #hbSpin {height:clamp(310px,49svh,106vw)}
+ .vb0 .hbPhoto {grid-template-columns:1fr;grid-template-rows:2.65fr 1fr}
+ .vb0 .hbPhoto div img {object-position:50% 46%;transform:scale(2.15)}
+ .vb0 .hbShort {display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding-block:14px 21px}
+ .vb0 .cover .hbShort :is(button,a) {font-size:clamp(13px,3.8vw,16px);text-align:left;gap:3px;min-height:49px;border-block-start:1px solid}
+ .vb0 .cover #hbSpin {display:grid;grid-template-columns:1fr;grid-template-rows:1fr auto auto;gap:2px;justify-items:center;padding:0 0 4px}
+ .vb0 .cover .turn {position:relative;transform:none;left:auto;bottom:auto;max-width:100%;order:-1;height:100%;min-height:0}
+ .vb0 .cover .bottlePick {display:flex;gap:18px}
+ .vb0 .cover .spinbar {margin:0}
+ .vb0 .cover .spinbar .actions {gap:22px}
+ .vb0 #results {display:flex;flex-direction:column-reverse}
+ .vb0 #results .hbArt img {max-height:40svh}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:740px){
+
+
+
+
+ .vb0 .cover .hbShort :is(button,a) {font-size:clamp(12px,3.55vw,16px)}
+}
+/* block 1 */
+.vb2 #styling {background:#f1eee9}
+.vb2 .capFrames {display:grid;grid-template-columns:1.55fr 1.76fr .58fr;align-items:end;gap:var(--vb-gap)}
+.vb2 .capFrames .crops,.vb2 .capFrames .crops>div,.vb2 .capSource {display:contents}
+.vb2 .capFrames small {font:400 var(--vb-note)/1.3 VBText,Arial,sans-serif;grid-row:1;align-self:start}
+.vb2 .capFrames button.view {box-shadow:none;background:transparent}
+.vb2 .capFrames .view img {object-fit:contain;object-position:center bottom;width:100%;height:auto}
+.vb2 .capFrames+.caption {margin-top:24px;padding-top:12px;border-top:1px solid}
+.vb2 .capSeason {display:flex;align-items:center;gap:var(--vb-gap)}
+.vb2 .capSeason img {object-fit:cover;object-position:50% 24%;width:clamp(60px,8vw,95px);aspect-ratio:4/5}
+.vb2 #studio .spreads {margin-bottom:var(--vb-chapter)}
+.vb2 #paper .capParcel {padding-top:var(--vb-chapter)}
+.vb2 .caseMore #friday {padding-block:var(--vb-chapter)}
+.vb2 #gifting .holiday .mailart {margin-top:0}
+.vb2 #gifting .holiday {padding-bottom:20px}
+.vb2 .capFrames .view::after {width:32px;font-size:17px}
+@media(max-width:740px){
+ .vb2 .capFrames {grid-template-columns:1fr .378fr;gap:10px}
+ .vb2 .capFrames .capSource {display:block;grid-column:1/-1}
+ .vb2 .capFrames .capSource small {display:block;margin-bottom:10px}
+ .vb2 .capFrames .crops small {grid-row:2;font-size:13px;margin-top:8px}
+ .vb2 .capFrames+.caption {font-size:13px}
+ .vb2 .capFrames+.caption>* {flex:1}
+}
+.vb2 .capMail {display:grid;grid-template-columns:1fr .75fr;gap:8vw;align-items:center;margin-bottom:var(--vb-chapter)}
+.vb2 .capMail .headline {display:block}
+.vb2 .capMail p {margin-top:24px}
+.vb2 #sneakerMail {display:block;cursor:zoom-in;text-align:left;max-width:100%;margin:auto}
+.vb2 #sneakerMail img {height:auto;width:min(100%,36svh);margin-bottom:14px}
+.vb2 #sneakerMail span {font-size:var(--vb-note)}
+@media(max-width:740px){.vb2 .capMail {display:block}}
+/* block 2 */
+.vb3 header.hero {display:block;height:auto;max-height:none;min-height:0;padding:0 var(--vb-margin) 32px}
+.vb3 header.hero .line {padding:16px 0}
+.vb3 .hero .scene {display:grid;grid-template-columns:1fr .95fr;gap:6%;align-items:center;margin:auto}
+.vb3 .scene .soWord h1 {display:block;position:static;width:100%;transform:none}
+.vb3 .soWord h1 img {height:auto;width:100%}
+.vb3 .soWord p {font-size:clamp(44px,5.4vw,82px);font-weight:550;letter-spacing:-.07em;line-height:.98;margin:9% 0 6%}
+.vb3 .soWord p em {font-size:1.13em}
+.vb3 .soFilm {border:1px solid;padding:14px 22px;min-height:48px;border-radius:60px;font-size:var(--vb-note)}
+.vb3 .soPlate {width:min(100%,52svh);justify-self:end}
+.vb3 .soPlate .set {position:static;aspect-ratio:3/4}
+.vb3 .soPlate .set img {display:block;width:100%;height:100%;object-fit:cover;filter:none;animation:none}
+.vb3 .soPlate .set:nth-child(n+2) img {object-fit:contain}
+.vb3 .soPlate .edits {display:flex;position:static;transform:none;gap:6px;padding:14px 0 0;font-size:var(--vb-copy)}
+.vb3 .soPlate .edits button {min-width:44px;min-height:44px}
+.vb3 .soCredit,.vb3 #work .intro p.soCredit {display:block;font:400 var(--vb-note)/1.4 VBText,Arial,sans-serif;letter-spacing:-.014em;margin:20px 0}
+.vb3 .soCompare.grid {display:grid;grid-template-columns:1fr 1fr;gap:var(--vb-gap);margin:0}
+.vb3 .soCompare figure {margin:0}
+.vb3 .soCompare button {width:100%;aspect-ratio:1.6;overflow:hidden;display:block}
+.vb3 .soCompare button img {width:100%;height:100%;object-fit:cover;object-position:top}
+.vb3 .soCompare figcaption {display:flex;justify-content:space-between;font-size:var(--vb-note);gap:10px;margin-top:12px}
+.vb3 #soStep {font:500 16px/1.3 VBText,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;display:block;margin:auto}
+.vb3 .caseMore {margin-block:36px}
+.vb3 #pack .panelcase {margin-block:var(--vb-chapter)}
+.vb3 .caseMore .portrait {margin-top:42px}
+.vb2 #sneakerMail img {margin-inline:auto}
+.vb2 .capParcel .render img {max-height:76svh;object-fit:contain}
+.vb2 .capParcel .render {background:#200e0f}
+@media(max-width:740px){
+ .vb3 header.hero {padding-bottom:18px}
+ .vb3 header.hero .line {padding:8px 0}
+ .vb3 .hero .scene {display:flex;flex-direction:column;gap:18px}
+ .vb3 .soWord {width:min(100%,46svh);display:grid;align-items:center;grid-template-columns:1fr auto;gap:14px 6px}
+ .vb3 .scene .soWord h1 {grid-column:1/-1}
+ .vb3 .soWord p {font-size:clamp(21px,6.6vw,36px);margin:0}
+ .vb3 .soFilm {padding:9px 13px;font-size:13px}
+ .vb3 .soPlate {width:min(100%,41svh)}
+ .vb3 .soPlate .edits {padding-top:10px}
+ .vb3 .soCompare.grid {grid-template-columns:1fr}
+ .vb3 .soCompare figcaption {margin-top:6px}
+ .vb3 .soCompare button {aspect-ratio:1.75}
+ .vb2 .capFrames .crops>div:last-child {padding:0}
+ .vb2 .capFrames .view img {max-height:none}
+}
+/* block 3 */
+.vb1 header.hero {height:auto;max-height:none;min-height:0;padding:0 var(--vb-margin) clamp(30px,4vw,65px);background:#073dc2;color:#fff}
+.vb1 .hero .topline {position:relative;inset:auto;padding:16px 0}
+.vb1 .klTitle {display:flex;align-items:center;justify-content:space-between;margin:1.75vw auto 3vw}
+.vb1 .klTitle h1 {display:flex;position:static;transform:none;font-size:clamp(72px,min(12vw,18svh),178px);margin:0 0 0 -.044em;color:inherit}
+.vb1 .klTitle #watch i {color:var(--ink);background:white;border-color:white}
+.vb1 .klBuyers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--vb-gap)}
+.vb1 .klBuyers figure,.vb1 .klFlow figure {margin:0}
+.vb1 .klBuyers .art {display:block;width:100%;height:auto;background:#d9ebff;aspect-ratio:1.24;cursor:zoom-in}
+.vb1 .klBuyers .art img {width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.vb1 .klBuyers figure:last-child img {object-position:center 27%}
+.vb1 .klBuyers small {display:block;font:400 var(--vb-note)/1.32 VBText,Arial,sans-serif;margin:20px 0 12px;color:#cde7ff}
+.vb1 .klBuyers h2 {font-size:clamp(23px,2.1vw,32px);letter-spacing:-.05em;line-height:1.1}
+.vb1 .klBuyers p,.vb1 .klFlow p {font:400 var(--vb-copy)/1.36 VBText,Arial,sans-serif;letter-spacing:-.022em;max-width:44ch;margin:12px 0 0;text-wrap:pretty}
+.vb1 .start .caseLink {grid-column:2}
+.vb1 #friday .event>img {aspect-ratio:4/5;height:auto;width:100%;object-fit:contain;max-height:76svh}
+.vb1 .klFlow {display:grid;grid-template-columns:1.5fr 1fr;gap:6%;padding-bottom:40px}
+.vb1 .klFlow figure>button {display:block;height:clamp(310px,36vw,535px);overflow:hidden;width:100%;cursor:zoom-in}
+.vb1 .klFlow img {display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.vb1 .klFlow #klMail img {object-position:50% 35%}
+.vb1 .klFlow h3 {font-size:clamp(28px,3vw,45px);margin-top:24px}
+.vb1 .klFlow .caseLink {margin-top:10px;color:#ffdc96}
+.vb1 .klPosters {position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(130deg,#95abbf,#cbd9df 45%,#8398ac);--ph:min(45vw,62svh);height:calc(var(--ph) * 1.36 + 62px);margin-bottom:var(--vb-gap)}
+.vb1 .klPosters #stack {top:44%}
+.vb1 .klPosters .arrows {position:absolute;bottom:15px;left:var(--vb-margin);z-index:3;color:var(--ink)}
+.vb1 .klPosters .arrows button {background:white}
+.vb1 #appendix {padding-block:var(--vb-chapter);background:var(--ice)}
+.vb1 .klAppend {display:flex;align-items:center;justify-content:space-between;margin:0 var(--vb-margin) 40px;gap:18px}
+.vb1 .klAppend h2 {font-size:var(--vb-title)}
+.vb1 #appendix .caseMore>.block {padding-block:var(--vb-chapter)}
+.vb1 #friday .caseMore[open]>summary {margin-bottom:40px}
+@media(max-width:740px){
+ .vb1 .hero .topline {padding:8px 0}
+ .vb1 .klTitle {margin:10px 0 22px}
+ .vb1 .klTitle h1 {font-size:14vw}
+ .vb1 #watch span {display:none}
+ .vb1 .klBuyers {grid-template-columns:1fr;gap:0}
+ .vb1 .klBuyers figure {display:grid;grid-template-columns:37% 1fr;align-items:center;gap:16px;padding:15px 0;border-top:1px solid #ffffff69}
+ .vb1 .klBuyers button.art {aspect-ratio:.86}
+ .vb1 .klBuyers small {margin:0 0 7px;font-size:13px}
+ .vb1 .klBuyers h2 {font-size:clamp(20px,5.75vw,30px)}
+ .vb1 .klBuyers p {font-size:15px;margin-top:8px}
+ .vb1 .klFlow {display:block}
+ .vb1 .klFlow figure+figure {margin-top:35px}
+ .vb1 .klFlow figure>button {height:76vw}
+ .vb1 .klFlow #klMail {height:110vw}
+ .vb1 .klPosters {--ph:68vw;height:calc(var(--ph) * 1.4 + 90px)}
+ .vb1 .klPosters #stack {top:40%}
+ .vb1 .start .caseLink {grid-column:1}
+ .vb1 .klAppend {display:block}
+ .vb1 .klAppend h2 {margin-bottom:12px}
+}
+.vbProject .caseCopy .caseLink {margin-top:16px;justify-content:flex-start;gap:12px}
+.vb1 .klFlow img {object-position:center 6%}
+.vb1 .klFlow #klMail img {object-position:center 45%}
+.vb1 .klBuyers .art {aspect-ratio:1.16}
+.vb1 .klBuyers figure:last-child img {object-position:50% 21%}
+.vb1 .klPosters .arrows button {border-color:transparent}
+.vb0 :is(#results,#box) {scroll-margin-top:6px}
+.vb0 #results {padding-top:16px}
+.vb0 .hbShort button:hover {text-decoration:underline}
+.vb3 .red .spread .soCredit {font-size:var(--vb-note)}
+.vb2 #styling .headline h2 {min-width:0;overflow-wrap:anywhere}
+@media(max-width:740px){
+ .vb1 .klBuyers figure button.art {aspect-ratio:1}
+ .vb1 .klBuyers figure:last-child button.art {aspect-ratio:.707}
+ .vb1 .klFlow img {object-position:center 3%}
+ .vb1 .klFlow #klMail img {object-position:center 42%}
+ .vb0 #results {padding-top:15px}
+}
+@media(max-width:365px){
+ .vb0 .cover .hbLead p {font-size:15px}
+ .vb0 .cover .hbLead #watch {font-size:12px;white-space:nowrap;letter-spacing:-.03em}
+ .vb3 .soWord p {font-size:20px}
+ .vb3 .soFilm {font-size:12px;padding-inline:10px}
+}
+/* block 4 */
+

@@ -1,0 +1,17 @@
+.vbProject .playSample {display:block;position:relative;width:clamp(115px,11vw,168px);aspect-ratio:16/9;overflow:hidden;background:#151515}
+.vbProject .playSample video {display:block;width:100%;height:100%;object-fit:cover}
+.vbProject .playSample i {position:absolute;inset:0;display:grid;place-items:center;background:#0002;color:white;font:18px/1 Arial}
+.vbProject .playSample+span {font:400 var(--vb-note)/1.2 VBText,Arial,sans-serif;letter-spacing:-.02em;display:block;margin-top:8px}
+.vbProject [data-feature]:hover .playSample i {background:#0005}
+.vbProject [data-feature]:hover .playSample+span {text-decoration:underline;text-underline-offset:4px}
+.vbProject .marketingGrid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--vb-gap)}
+.vbProject .marketingGrid figure {margin:0}
+.vbProject .marketingGrid figure img {display:block;width:100%;height:auto}
+.vbProject .marketingGrid figcaption {padding-top:18px;font:400 var(--vb-copy)/1.38 VBText,Arial,sans-serif;letter-spacing:-.024em;text-wrap:pretty;max-width:38ch}
+.vbProject .marketingGrid figcaption b {display:block;font:500 1.18em/1.12 VBText,Arial,sans-serif;letter-spacing:-.035em;margin-bottom:9px}
+@media(max-width:740px){
+ .vbProject .marketingGrid {grid-template-columns:1fr;gap:36px}
+ .vbProject .marketingGrid figcaption {padding-top:14px}
+ .vbProject .playSample {width:96px}
+ .vbProject .playSample+span {font-size:13px}
+}

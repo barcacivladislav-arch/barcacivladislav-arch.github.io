@@ -1,0 +1,201 @@
+@font-face{font-family:VBText;src:url(/assets/folio26/Geist-Regular.ttf);font-display:swap}
+@font-face{font-family:VBInk;src:url(/assets/folio26/CrimsonPro-Regular.ttf);font-display:swap}
+:root{--vb-margin:max(clamp(32px,4.55vw,64px),calc((100vw - 1280px)/2));--vb-title:clamp(48px,5.25vw,72px);--vb-copy:18px;--vb-chapter:clamp(68px,7vw,96px);--vb-gap:clamp(18px,1.66vw,24px);--vb-note:clamp(14px,1.07vw,16px);--vb-sub:clamp(34px,3.8vw,52px)}
+@media(max-width:740px){:root{--vb-margin:20px;--vb-title:clamp(37px,11.3vw,44px);--vb-copy:17px;--vb-chapter:56px;--vb-gap:18px;--vb-note:14px;--vb-sub:32px}}
+body.vbProject{--space:var(--vb-margin)}
+.vbProject :is(button,a,summary,input,select,[tabindex]):focus-visible{outline:3px solid #fff!important;box-shadow:0 0 0 6px #1736da!important;outline-offset:0!important;z-index:4}
+.vbProject :is(.tabs,.sceneChoice,nav,.deviceSelect,.swatches,.colourpanel) :is(a,button):focus-visible{outline:2px solid currentColor!important;outline-offset:-3px!important;box-shadow:inset 0 0 0 4px #fff8!important}
+body.vbProject header :is(a.index,.vbHome,.brandHome,.backArk){display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;gap:10px;font:400 var(--vb-note)/1.2 VBText,Arial,sans-serif;letter-spacing:-.03em;color:inherit;text-decoration:none;white-space:nowrap}
+body.vbProject .index svg{display:block;width:17px;height:17px;flex:none}
+.vbProject .vbEntry{display:flex;align-items:center;gap:22px}
+body.vbProject .vbHome svg{width:clamp(45px,4.1vw,60px);height:auto;fill:currentColor}
+.vbProject :is(.index,.backArk):hover{text-decoration:underline;text-underline-offset:.25em}
+.vbProject.case .brief,.vbProject.case .chapter:not(#context){padding:var(--vb-chapter) var(--vb-margin)}
+.vbProject.case .brief h2,.vbProject.case .chapter :is(.intro,.leadtext,.challenge) h2,.vbProject:is(.vb0,.vb1,.vb2,.vb3,.vb4) main :is(.spread,.intro,.headline,.opening,.start) h2{font-size:var(--vb-title);line-height:1;text-wrap:balance;overflow-wrap:break-word}
+.vbProject.case .chapter .why .stepTitle,.vbProject main .spread.brief h3{font-size:var(--vb-sub);line-height:1.04}
+.vbProject.case :is(.brief,.intro,.why,.leadtext,.challenge,.description) p,.vbProject:is(.vb0,.vb1,.vb2,.vb3,.vb4) main :is(.intro,.spread,.headline,.opening,.start,.split,.colourpanel,.intent) p{font-size:var(--vb-copy);line-height:1.45;text-wrap:pretty}
+.vbProject.case .chapter .intro,.vbProject.case .leadtext,.vbProject.vb0 main .spread,.vbProject.vb1 main .intro,.vbProject.vb2 main .headline,.vbProject.vb4 main .intro{margin-bottom:clamp(28px,3.3vw,48px)}
+.vbProject .chapter .intro small,.vbProject main .eyebrow,.vbProject main .over{margin-bottom:var(--vb-gap)}
+.vbProject :is(.chapter .intro small, .chapter .caption,.chapter .note,.chapList a,.brief .chapList b,.endline,.endline a,.tabs button,.tools .pill,.eyebrow,.over,main .tag,main .caption small,.sceneChoice button,.sample-foot span,.sample-head button,.sample .count,.tools small,.colourpanel small,.switcher .tabs button,.intro small,.facts small,.credits small,.facts dt){font-size:var(--vb-note);line-height:1.32}
+.vbProject :is(.sceneChoice,.tabs,.tools,.actions,.arrows,.sample-head,.tones,.modes,.controls,.state,.edits) button,.vbProject :is(nav,.coverControls,.endline) :is(a,button,.picker),.vbProject .nextStep,.vbProject footer a{min-height:44px}
+.vbProject :is(nav,.endline,footer) a,.vbProject nav .picker,.vbProject :is(.coverControls,.endline) button{align-items:center}
+.vbProject .endline a{display:inline-flex}
+.vbProject nav :is(a,label){align-content:center;white-space:nowrap;min-width:44px}
+.vbProject nav :is(a[href="#ads"],a[href="#print"],a[href="#email"],a[href="#social"],a[href="#shop"]){text-align:center}
+.vbProject nav .index{min-height:44px;align-content:center}
+.vbProject.vb0 .intro .copy p+p{margin-top:20px}
+.vbProject.vb0 nav a:first-child{font-size:clamp(21px,1.9vw,26px)}
+.vbProject.vb10 nav .up{font-size:inherit}
+.vbProject nav .picker,.vbProject nav a,.vbProject nav button,.vbProject .nextStep,.vbProject .coverControls .play,.vbProject .coverControls .down{font-size:max(var(--vb-note),14px)}
+.vbProject .toggleChapters,.vbProject nav .pause,.vbProject .coverControls .sceneChoice button{min-width:44px}
+.vbProject.vb0{--g:var(--vb-margin)}
+.vbProject.vb0 main .wrap,.vbProject.vb1 main .pad,.vbProject.vb2 main .wrap,.vbProject.vb4 main>.pad{padding-inline:var(--vb-margin)}
+.vbProject.vb0 main .wrap.block,.vbProject.vb1 main>.block,.vbProject.vb2 main>.gap,.vbProject.vb4 main>.pad{padding-block:var(--vb-chapter)}
+.vbProject.vb0 #guide{padding-top:0}
+.vbProject.vb0 #range .opening{padding-bottom:0}
+.vbProject.vb0 #range .spread{align-items:end}
+.vbProject.vb0 #guide .variantstage{margin-top:0}
+.vbProject.vb0 .sourceLine{margin:var(--vb-gap) 0 2.4em;font-size:var(--vb-note);line-height:1.45;max-width:76ch}
+.vbProject.vb0 .summer .note{font-size:var(--vb-note);line-height:1.45}
+.vbProject.vb0 #guide .twopumps{gap:2%;isolation:isolate}
+.vbProject.vb0 #guide .twopumps button{overflow:visible}
+.vbProject.vb0 #guide .twopumps img{object-fit:contain}
+.vbProject.vb0 #guide .colourpanel p{font-size:var(--vb-note)}
+.vbProject.vb0 #guide #swatches button{position:relative}
+.vbProject.vb0 #guide #swatches button:before{content:'';position:absolute;inset:50% auto auto 50%;width:100%;height:max(100%,44px);transform:translate(-50%,-50%)}
+.vbProject.vb0 .stage .screen img{max-width:none}
+.vbProject.vb1 main .intro p,.vbProject.vb2 .opening p,.vbProject.vb4 .intro p{max-width:46ch}
+.vbProject.vb3 nav>div a,.vbProject.vb4 nav a{white-space:nowrap;flex-shrink:0;min-height:44px;font-size:var(--vb-note)}
+.vbProject.vb3 nav>div{display:flex;align-items:center;gap:clamp(14px,2vw,32px);overflow:auto;scrollbar-width:none;min-width:0}
+.vbProject.vb3 nav a,.vbProject.vb4 nav a{justify-content:center}
+.vbProject.vb3 nav>button,.vbProject.vb4 nav a:first-child{min-width:44px}
+.vbProject.vb3 nav,.vbProject.vb4 nav{min-height:54px}
+.vbProject .workFacts{margin:var(--vb-gap) 0 0;padding:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent);font:400 var(--vb-note)/1.38 VBText,Arial,sans-serif;letter-spacing:-.018em;text-align:left;color:inherit}
+.vbProject .workFacts dt{opacity:.79;font-size:14px;margin:0 0 .4em}
+.vbProject .workFacts dd{margin:0;font:inherit;max-width:36ch}
+.vbProject .workFacts.wideFacts{margin-block:2.6vw 3.2vw;grid-template-columns:repeat(3,minmax(0,1fr))}
+.vbProject .workFacts.wideFacts:last-child{margin-bottom:0}
+.vbProject .workFacts.wideFacts dd{font-size:clamp(16px,1.22vw,18px)}
+.vbProject .chapter .devices .scroll img{height:auto;display:block;width:100%}
+.vbProject .screens .deviceSelect{display:none}
+.vbProject .screens .scrub{font-size:14px;min-height:44px}
+.vbProject .screens .scrub input{min-height:44px;cursor:ew-resize}
+.vbProject.case .screens{scroll-margin-block-start:0}
+.vbProject.case #product{display:block;position:relative}
+.vbProject.case #website-tour .tabs{gap:clamp(12px,3.8vw,22px)}
+@media(max-width:740px){.vbProject.case #website-tour .tabs{gap:clamp(9px,3.6vw,16px)}}
+.vbProject .screens .web .tabs{flex-wrap:nowrap;white-space:nowrap}
+.vbProject .screens .web .tabs button{min-height:48px;font-size:var(--vb-note)}
+.vbProject.case .screens .devices{padding:clamp(28px,3vw,50px) clamp(24px,3vw,48px) 76px;gap:clamp(18px,2vw,35px)}
+.vbProject .screens .scrub{left:clamp(24px,3vw,48px);right:clamp(24px,3vw,48px)}
+.vbProject .screens .why p{font-size:var(--vb-copy);line-height:1.45}
+.vbProject.vb10 .compare #selected-pack .legend{font-size:14px;line-height:1.36;white-space:normal}
+.vbProject.vb10 .sample .swatches button{min-height:44px}
+.vbProject.vb10 .picker.compare .sample-copy h3 .compared{display:block;font:400 16px/1.35 VBText,sans-serif;letter-spacing:-.02em;margin-bottom:.6em}
+.vbProject.vb10 .picker.compare .sample-copy h3{font-size:clamp(34px,4.6vw,78px)}
+@media(max-width:740px){
+ .vbProject .vbEntry{gap:14px}
+
+ .vbProject :is(.vbEntry,.topline,.by) .index{gap:7px}
+ .vbProject :is(.topline,.by,.line) :is(span,a:not(.vbHome)){font-size:14px}
+ .vbProject .vbEntry .index svg{width:15px;height:15px}
+ body.vbProject .index{font-size:14px}
+ .vbProject .workFacts.wideFacts{grid-template-columns:1fr 1fr;gap:16px;margin-block:1.75em 2em}
+ .vbProject .workFacts.wideFacts div:last-child{grid-column:1/-1}
+ .vbProject .workFacts.wideFacts dd{font-size:15px}
+ .vbProject.case .brief p,.vbProject.case .intro p,.vbProject.vb0 .spread p{margin-top:0}
+ .vbProject.case .brief h2,.vbProject.case .intro h2,.vbProject.vb0 main .intro h2{margin-bottom:var(--vb-gap)}
+ .vbProject.vb0 .intro .spread{gap:0}
+ .vbProject.vb0 main #range .spread{gap:20px;margin-bottom:24px}
+ .vbProject.vb0 .variantstage{margin-inline:calc(-1 * var(--vb-margin));padding:20px}
+ .vbProject.vb0 #guide .twopumps{height:min(75vw,354px)}
+ .vbProject.vb0 .stage{margin-inline:calc(-1 * var(--vb-margin))}
+ .vbProject.vb0 #guide .eyebrow{margin-bottom:14px}
+ .vbProject.vb0 .caption{flex-wrap:wrap;gap:10px}
+ .vbProject.vb3 nav,.vbProject.vb4 nav{gap:12px;padding:4px 14px;overflow-x:auto;scrollbar-width:none}
+ .vbProject.vb3 nav>a,.vbProject.vb3 nav>button{flex:none}
+ .vbProject.vb3 nav>div{gap:16px}
+ .vbProject.vb3 nav>div a{line-height:1.2}
+ .vbProject.vb4 nav{gap:18px;justify-content:flex-start}
+ .vbProject.vb4 nav>a:not(:first-child){padding:0 3px}
+ .vbProject.vb10 nav div{overflow-x:auto;scrollbar-width:none;gap:16px}
+ .vbProject.vb10 nav .up{font-size:0}
+ .vbProject.vb10 .compare #selected-pack .legend{padding:.8em}
+ .vbProject .screens .deviceSelect{display:flex;align-items:center;justify-content:space-between;font:400 14px/1.25 VBText,Arial;gap:6px;padding-block:4px}
+ .vbProject .screens .deviceSelect>div{display:flex;gap:16px}
+ .vbProject .deviceSelect button{display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+ .vbProject .deviceSelect [aria-pressed=false]{opacity:.75}
+ .vbProject .deviceSelect [aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+ .vbProject .deviceSelect .viewWhole{font-weight:500;letter-spacing:-.03em}
+ .vbProject.case .screens .web .tabs{margin:0;gap:18px;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;padding-inline:0;scroll-padding:8px}
+ .vbProject.case .screens .web .tabs button{min-height:46px;padding:10px 0}
+ .vbProject.case .screens .devices{display:flex;align-items:center;justify-content:center;padding:0 0 56px;gap:0}
+ .vbProject.case .screens .scrub{left:15px;right:15px;gap:.7em}
+ .vbProject.case .screens .devices .asset{border-radius:0;border:none;outline:0;box-shadow:none;width:100%}
+ .vbProject.case .screens .devices .phone{max-width:436px}
+ .vbProject.case .screens .devices .asset .scroll{overflow:auto;overscroll-behavior:auto;scrollbar-width:none;display:block;touch-action:pan-y pinch-zoom;border-radius:0;aspect-ratio:auto!important}
+ .vbProject.case .devices .phone .scroll{height:clamp(310px,51svh,570px)}
+ .vbProject.case .screens .devices .desktop .scroll{height:clamp(220px,64vw,440px)}
+ .vbProject .devices .asset .scroll::-webkit-scrollbar{display:none}
+ .vbProject .screens[data-device=phone] .devices .desktop,.vbProject .screens[data-device=desktop] .devices .phone{display:none}
+ .vbProject .devices .asset i{display:none}
+ .vbProject .screens .why{padding-top:20px}
+ .vbProject .screens .why p{margin-top:12px}
+ .vbProject .screens .why .stepTitle{font-size:clamp(25px,7.3vw,34px)}
+ .vbProject .screens .nextStep{padding:12px 0}
+}
+@media(max-width:365px){
+ .vbProject .screens .deviceSelect{font-size:13px}
+ .vbProject .screens .deviceSelect>div{gap:11px}
+ .vbProject header .vbEntry{gap:10px}
+ .vbProject.vb3 .line>a:last-child{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .vbProject,.vbProject *,.vbProject *:before,.vbProject *:after{animation-duration:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}
+ html:has(.vbProject){scroll-behavior:auto}
+}
+
+body.vbProject a.next{margin:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;text-align:left;background:var(--nextbg);color:var(--nextfg);padding:clamp(54px,5vw,86px) var(--vb-margin);border:none;overflow:hidden;text-decoration:none}
+body.vbProject .next>div:first-child>span{display:block;font:400 var(--vb-note)/1.3 VBText,Arial,sans-serif;letter-spacing:-.02em;margin:0 0 1.15em}
+body.vbProject a.next h3{display:flex;align-items:center;gap:.35em;max-width:none;line-height:1;font:400 var(--vb-title)/1 VBInk,Georgia;letter-spacing:-.052em;text-transform:none;text-wrap:balance;margin:0}
+body.vbProject .next h3 svg{width:.8em;height:auto;flex:none}
+body.vbProject a.next .nextrail{position:relative;display:block;isolation:isolate;width:100%;height:auto;aspect-ratio:2}
+body.vbProject .nextrail span{display:block;position:absolute;overflow:hidden;left:8%;top:10%;width:37%;height:auto;aspect-ratio:.89;rotate:-11deg;box-shadow:0 7px 22px #0002;transition:rotate .45s,translate .45s}
+body.vbProject .nextrail span:nth-child(2){left:32%;top:3%;rotate:3deg;z-index:2}
+body.vbProject .nextrail span:nth-child(3){left:58%;top:11%;rotate:11deg}
+body.vbProject .nextrail span img{display:block;object-fit:cover;height:100%;width:100%;scale:1}
+.vbProject .next:is(:hover,:focus-visible) .nextrail span:first-child{translate:-17%;rotate:-15deg}
+.vbProject .next:is(:hover,:focus-visible) .nextrail span:nth-child(2){translate:0 -7%;rotate:0deg}
+.vbProject .next:is(:hover,:focus-visible) .nextrail span:last-child{translate:13%;rotate:15deg}
+body.vbProject .readingOrder{font-family:VBText,sans-serif;padding-inline:var(--vb-margin)}
+body.vbProject .readingOrder a{min-height:44px;display:inline-flex;align-items:center}
+body.vbProject header .vbEntry{position:static;transform:none;display:inline-flex;align-items:center;gap:clamp(12px,1.3vw,20px)}
+body.vbProject .vbEntry .index{min-height:44px}
+body.vbProject .vbDialog [data-vbbar] button.vbZoom,body.vbProject .vbDialog [data-vbbar] button[aria-label="Close viewer"]{border:0;border-radius:0;height:auto;width:auto;padding-inline:5px}
+body.vbProject .vbDialog [data-vbbar] button:hover{opacity:.9}
+.vbChapters{display:none}
+@media(max-width:740px){
+ .vbProject.vb1 header .topline>span:not(.vbEntry):not(:last-child){display:none}
+ .vbProject.vb3 header .line>span:not(.vbEntry){display:none}
+ body:is(.vb3,.vb4,.vb10) nav .vbChapters{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;font:400 15px/1.2 VBText,Arial,sans-serif;letter-spacing:-.02em;white-space:nowrap;cursor:pointer}
+ .vbChapters select{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+ .vbChapters:focus-within{outline:2px solid currentColor}
+ body.vbProject.vb3 nav>div,body.vbProject.vb4 nav>a:not(:first-child),body.vbProject.vb10 nav>div{display:none}
+ body.vbProject:is(.vb3,.vb4,.vb10) nav{justify-content:space-between;padding-inline:20px;align-items:center}
+ body.vbProject.vb10 nav a.up{font-size:15px;width:auto;display:inline-flex;align-items:center}
+ body.vbProject.vb10 nav a.up:after{display:none}
+ body.vbProject.vb10 nav .pause{width:auto;font-size:0;display:grid;place-items:center}
+ body.vbProject.vb3 nav>button{font-size:0}
+ body.vbProject .screens .devices .asset{container-type:inline-size}
+ body.vbProject .screens .devices .asset .scroll{max-height:calc(var(--maxImage,9) * 100cqw)}
+}
+body.vbProject .vbDialog [data-vbbar]{display:flex;align-items:center;justify-content:flex-start;gap:12px;padding:4px var(--vb-margin);min-height:56px;height:auto;flex:none;font:400 var(--vb-note)/1.3 VBText,Arial,sans-serif;letter-spacing:-.015em}
+body.vbProject .vbDialog [data-vbbar]>:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:auto;font:inherit;letter-spacing:inherit}
+body.vbProject .vbDialog [data-vbbar] button,body.vbProject .vbDialog .arrows button{font:400 15px/1.3 VBText,Arial,sans-serif;min-height:44px;min-width:44px;letter-spacing:-.025em;white-space:nowrap}
+body.vbProject .vbDialog [data-vbbar] button:not([hidden]){display:inline-flex;align-items:center;justify-content:center}
+body.vbProject .vbDialog [data-vbbar]>:not(:first-child){flex:none}
+body.vbProject .vbDialog [data-vbbar] [hidden]{display:none!important}
+body.vbProject .vbDialog [data-vbbar] button[aria-label*="revious"],body.vbProject .vbDialog [data-vbbar] button[aria-label*="ext"]{font-size:21px}
+body.vbProject .vbDialog [data-vbzoom="true"]{display:block!important;overflow:auto!important;cursor:zoom-out;overscroll-behavior:contain}
+body.vbProject .vbDialog [data-vbzoom="true"]>img{width:max(145%,min(220vw,1640px))!important;max-width:none!important;max-height:none!important;height:auto!important;cursor:zoom-out;object-fit:contain;display:block}
+body.vbProject .vbDialog [data-vbzoom="false"]>img{cursor:zoom-in}
+body.vbProject.vb0 .vbDialog[open]{display:flex;flex-direction:column;height:100dvh}
+body.vbProject.vb0 .vbDialog header{position:relative}
+body.vbProject.vb0 .vbDialog #paging[hidden]{display:none}
+body.vbProject.vb0 .vbDialog #paging:not([hidden]){display:flex;align-items:center}
+body.vbProject.vb0 .vbDialog .reader{margin-top:0;flex:1;min-height:0;height:auto}
+body.vbProject.vb0 .vbDialog .reader:focus-visible{outline-offset:-3px!important;box-shadow:inset 0 0 0 6px #1736da!important}
+body.vbProject.vb0 .vbDialog .reader img{max-height:100%}
+body.vbProject.vb0 .vbDialog .reader.long img{max-height:none}
+body.vbProject.vb0 .vbDialog [data-vbbar]:has(#paging[hidden])>:first-child{flex-basis:auto;flex-shrink:1}
+@media(max-width:740px){
+ body.vbProject a.next{display:flex;flex-direction:column-reverse;align-items:stretch;padding:42px var(--vb-margin) 36px;gap:32px}
+ body.vbProject a.next h3{justify-content:space-between}
+ body.vbProject .next>div:first-child>span{margin-bottom:10px}
+ body.vbProject .vbDialog [data-vbbar]{gap:7px;padding:5px 13px;flex-wrap:wrap}
+ body.vbProject .vbDialog [data-vbbar]>:first-child{font-size:14px;max-width:100%}
+ body.vbProject .vbDialog [data-vbbar] button{font-size:14px}
+ body.vbProject .vbDialog [data-vbbar]:has(button:nth-child(4):not([hidden]))>:first-child{flex-basis:100%}
+ body.vbProject .vbDialog [data-vbbar]>div{gap:4px}
+ body.vbProject .vbDialog [data-vbbar]>button:last-child{margin-left:auto}
+}

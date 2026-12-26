@@ -1,0 +1,193 @@
+/* Story-specific styling, kept clear of the approved cover. */
+.vbProject.vb17.case main :is(.lcSection,.lcBrief):not(#top){
+ --edge:4.65vw;--navy:#0e1428;--ice:#e4edf2;--red:#ff4200;--gold:#ff9212;
+ --body:clamp(16px,1.32vw,29px);--note:clamp(14px,1.075vw,22px);
+ padding:0;margin:0;border:0;max-width:none;isolation:isolate;
+ color:var(--navy);background:var(--surface,var(--ice));
+ font:400 var(--body)/1.44 Geist,Arial,sans-serif;letter-spacing:-.03em
+}
+.vb17 :is(.lcSection,.lcBrief) :is(h2,h3){
+ font:400 4.35vw/.99 Wide,Arial,sans-serif;letter-spacing:-.055em;
+ text-transform:none;margin:0 0 0 -.046em;text-wrap:initial
+}
+.vb17 :is(.lcSection,.lcBrief) p{max-width:39ch;margin:0;letter-spacing:inherit;text-wrap:pretty;font:inherit}
+.vb17 :is(.lcSection,.lcBrief) small,.vb17 .lcSection figcaption,.vb17 .lcScale,.vb17 .lcSpin,.vb17 .lcLogoFooter,.vb17 .lcTextLink,.vb17 .lcSetting button{
+ font:500 var(--note)/1.28 Geist,Arial,sans-serif;letter-spacing:-.025em
+}
+.vb17 :is(.lcSection,.lcBrief) small{display:block;margin-bottom:1.75vw}
+.vb17 .lcSection figure{margin:0;min-width:0}
+.vb17 .lcZoom{display:block;position:relative;width:100%;margin:0;min-width:0;overflow:hidden;cursor:zoom-in;outline-offset:-6px}
+.vb17 .lcZoom img{display:block;width:100%;height:auto;max-height:none;max-width:none}
+.vb17 .lcZoom:focus-visible{outline:2px solid #fff;box-shadow:inset 0 0 0 7px var(--navy)}
+.vb17 .lcZoom::after{
+ content:'↗';position:absolute;bottom:1.65vw;right:1.65vw;display:grid;place-items:center;
+ width:clamp(35px,3.8vw,85px);aspect-ratio:1;border-radius:50%;font:400 1.3em/1 Geist,Arial;
+ background:white;color:var(--navy);transform:scale(.7);opacity:0;transition:opacity .2s,transform .28s
+}
+.vb17 .lcZoom:is(:hover,:focus-visible)::after{opacity:1;transform:none}
+.vb17 .lcHead,.vb17 .lcPlace{display:grid;grid-template-columns:55fr 36fr;align-items:end;gap:4vw;padding:5.5vw var(--edge) 3.75vw}
+.vb17 .lcBrief{--surface:#fffaf2}
+.vb17 .lcBrief .lcHead{padding-block:5.5vw}
+.vb17 .lcBrief h2{color:#e63c05;font-size:5.55vw;line-height:.96;transform:rotate(-3deg);transform-origin:left bottom}
+.vb17 .lcBrief small{margin-bottom:3.6vw}
+.vb17 .lcShelf figcaption,.vb17 .lcLogoFooter,.vb17 .lcSetting,.vb17 .lcScale,.vb17 .lcChoices{display:flex;justify-content:space-between;align-items:center;gap:1em}
+.vb17 .lcShelf figcaption{padding:1.3vw var(--edge);background:var(--navy);color:var(--ice)}
+.vb17 .lcStudio{scroll-margin-top:max(0px,4.4vw - 62px);display:grid;grid-template-columns:48% 52%;align-items:center;background:var(--navy);color:var(--ice)}
+.vb17 .lcControl{padding:3vw 7vw 4vw var(--edge)}
+.vb17 .lcControl small{color:var(--gold)}
+.vb17 .lcControl h2{font-size:4.28vw;margin-bottom:1.75vw}
+.vb17 .lcControl p{max-width:37ch}
+.vb17 .lcChoices{justify-content:flex-start;gap:2.1vw;padding-top:1.2vw;margin-top:2.6vw;border-top:1px solid #fff5}
+.vb17 .lcChoices button,.vb17 .lcSetting button,.vb17 .lcLogoFooter button,.vb17 .lcTextLink{
+ position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;
+ font-weight:500;letter-spacing:-.025em;white-space:nowrap;transition:color .25s,opacity .25s
+}
+.vb17 .lcChoices button::after{content:'';position:absolute;inset:auto 0 8%;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .28s}
+.vb17 .lcChoices button[aria-pressed=true]::after{transform:none}
+.vb17 .lcChoices button:is([aria-pressed=true],:hover){color:var(--gold)}
+.vb17 .lcAdjust{margin-top:1.8vw}
+.vb17 .lcSetting label{font-size:var(--note)}
+.vb17 .lcReset,.vb17 .lcTextLink{text-decoration:underline;text-underline-offset:.2em}
+.vb17 .lcReset:hover,.vb17 .lcTextLink:hover{text-decoration:none}
+.vb17 .lcAdjust input{width:100%;height:35px;margin:0;display:block;appearance:none;background:transparent;cursor:ew-resize}
+.vb17 .lcAdjust input::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,var(--gold) var(--progress,50%),#fff6 var(--progress,50%))}
+.vb17 .lcAdjust input::-webkit-slider-thumb{appearance:none;width:24px;height:24px;margin-top:-11px;background:var(--gold);border-radius:50%}
+.vb17 .lcAdjust input::-moz-range-track{height:2px;background:#fff7}
+.vb17 .lcAdjust input::-moz-range-thumb{width:24px;height:24px;background:var(--gold);border:0;border-radius:50%}
+.vb17 .lcScale{font-weight:400;opacity:.82}
+.vb17 .lcDemo{position:relative;min-width:0;overflow:hidden;color:white;align-self:stretch;background:#bd551a}
+.vb17 .lcCup{display:block;position:absolute;touch-action:pan-y pinch-zoom;outline-offset:-6px;inset:0;cursor:grab;height:100%;width:100%;object-fit:contain;aspect-ratio:1}
+.vb17 .lcCup:active{cursor:grabbing}
+.vb17 .lcDemo::before{content:'';display:block;aspect-ratio:1;pointer-events:none}
+.vb17 .lcSpin{display:flex;align-items:center;justify-content:center;gap:1.1vw;position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#36100288);padding:3.5vw 1.52vw .85vw;pointer-events:none;text-shadow:0 1px 5px #34140088}
+.vb17 .lcSpin button{pointer-events:all;display:grid;place-items:center;min-height:42px;width:42px;font-size:1.6em}
+.vb17 .lcSpin button:hover{color:var(--navy)}
+.vb17 .lcLogo{background:var(--color-bg,var(--navy));color:var(--color-ink,var(--ice));padding:0 0 2.5vw;transition:background .3s,color .3s}
+.vb17 .lcLogo.pale{--color-bg:var(--ice);--color-ink:var(--navy)}
+.vb17 .lcLogo .lcHead{border-top:1px solid #aeb1b54f;align-items:center}
+.vb17 .lcLogo h2{font-size:3.6vw}
+.vb17 .lcLogo small{margin-bottom:1.1vw}
+.vb17 .lcGlyph{width:75%;margin:1vw auto 2.4vw}
+.vb17 .lcGlyph svg{display:block;width:100%;height:auto;overflow:visible}
+.vb17 .lcType{fill:var(--red);transition:opacity .35s}
+.vb17 .lcHeart{transform-box:fill-box;transform-origin:center;transition:transform .6s cubic-bezier(.42,0,.15,1),opacity .24s}
+.vb17 .lcSpace{opacity:0}
+.vb17 .lcLogo.found .lcSpace{opacity:1}
+.vb17 .lcLogo.found .lcType{opacity:.13}
+.vb17 .lcLogo.found .lcHeart:nth-child(1){transform:translate(-23px,18px) rotate(-50deg) scale(1.48)}
+.vb17 .lcLogo.found .lcHeart:nth-child(2){transform:translate(15px,45px) scale(1.13)}
+.vb17 .lcLogo.found .lcHeart:nth-child(3){transform:translate(-37px,7px) rotate(-90deg) scale(1.8)}
+.vb17 .lcLogo.found .lcHeart:nth-child(4){transform:translate(-18px,-3px) rotate(90deg) scale(.8)}
+.vb17 .lcLogoFooter{width:calc(100% - var(--edge) * 2);margin-inline:auto;border-top:1px solid #93959777;padding-top:1.2vw}
+.vb17 .lcLogoFooter .lcFind{font-size:var(--body);gap:.8em}
+.vb17 .lcFind::before{content:'+';font-size:1.5em;display:inline-block;color:var(--gold);transition:transform .3s}
+.vb17 .lcFind[aria-pressed=true]::before{transform:rotate(45deg)}
+.vb17 .lcStock{gap:.65em}
+.vb17 .lcStock i{display:block;width:1.15em;height:1.15em;background:currentColor;border-radius:100%}
+.vb17 .lcSwatches{display:grid;grid-template-columns:repeat(4,1fr)}
+.vb17 .lcSwatches div{padding:2.2vw 2.5vw;min-height:13vw;display:flex;flex-direction:column;justify-content:space-between;gap:2em}
+.vb17 .lcSwatches b{font:400 1.55vw/1.1 Wide,Arial;letter-spacing:-.035em}
+.vb17 .lcSwatches span{font-size:var(--note);font-variant-numeric:tabular-nums}
+.vb17 .lcSwatches div:last-child{color:var(--ice)}
+.vb17 .lcStickers{position:relative}
+.vb17 .lcStickerNote{position:absolute;z-index:10;right:var(--edge);top:4.6vw;width:33vw;pointer-events:none}
+.vb17 .lcStickerNote h3{margin-bottom:1.3vw;font-size:3.9vw}
+.vb17 .lcStickerNote p{max-width:35ch}
+.vb17 .lcStickerNote button{pointer-events:auto;margin-top:1.4vw}
+.vb17 .lcRoast{background:#fff}
+.vb17 .lcRoast .lcHead{padding-bottom:1vw}
+.vb17 .lcRoast .lcZoom img{aspect-ratio:2.28;object-fit:cover}
+.vb17 .lcCarry{background:var(--ice)}
+.vb17 .lcPlace{align-items:center}
+.vb17 .lcPlace h3{font-size:3.95vw}
+.vb17 .lcPair{display:grid;grid-template-columns:1.37fr 1fr;gap:2px}
+.vb17 .lcPair img{height:100%;object-fit:cover}
+.vb17 #social.lcSection{--surface:#e3e6e8}
+.vb17 .lcFeed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw;padding-inline:var(--edge);padding-bottom:5.5vw}
+.vb17 .lcFeed .lcZoom{aspect-ratio:.769;border-radius:1vw;box-shadow:0 .8vw 2.8vw #0e142815}
+.vb17 .lcFeed img{position:absolute;width:256%;top:50%;left:50%;transform:translate(-50%,-50%)}
+.vb17 .lcFeed figcaption{padding-top:1.25vw;text-align:center}
+
+@media (min-width:761px) and (max-width:1080px){
+ .vb17 .lcControl{padding-right:3.5vw}
+ .vb17 .lcControl p,.vb17 .lcStickerNote p{font-size:15px}
+ .vb17 .lcStickerNote{top:3.2vw;width:34vw}
+ .vb17 .lcChoices{gap:1.75vw}
+ .vb17 .lcChoices button{font-size:15px}
+ .vb17 .lcCup{object-fit:cover}
+ .vb17 .lcSwatches b{font-size:1.85vw}
+}
+@media (max-width:760px){
+ .vbProject.vb17.case main :is(.lcSection,.lcBrief):not(#top){--edge:5.25vw;--note:13px}
+ .vb17 :is(.lcSection,.lcBrief) small{margin-bottom:4vw}
+ .vb17 :is(.lcSection,.lcBrief) p{max-width:47ch}
+ .vb17 .lcHead,.vb17 .lcPlace,.vb17 .lcBrief .lcHead{grid-template-columns:100%;gap:5vw;padding:10vw var(--edge) 7vw}
+ .vb17 :is(.lcSection,.lcBrief) h2,.vb17 .lcPlace h3,.vb17 .lcLogo h2{font-size:7.7vw;line-height:1}
+ .vb17 .lcBrief h2{font-size:10vw}
+ .vb17 .lcBrief small{margin-bottom:7vw}
+ .vb17 .lcShelf img{height:67vw;object-fit:cover}
+ .vb17 .lcShelf figcaption{padding:3.5vw var(--edge);font-size:12px;align-items:start}
+ .vb17 .lcShelf figcaption span:last-child{text-align:right;max-width:25ch}
+ .vb17 .lcStudio{display:flex;flex-direction:column;border-top:1px solid #fff3}
+ .vb17 .lcControl{display:contents}
+ .vb17 .lcControl small{align-self:flex-start;margin:9vw var(--edge) 4vw}
+ .vb17 .lcControl h2{align-self:flex-start;margin:0 var(--edge) 4vw}
+ .vb17 .lcControl h2 br{display:none}
+ .vb17 .lcControl p{align-self:flex-start;margin:0 var(--edge)}
+ .vb17 .lcControl .lcChoices{justify-content:space-between;margin:5vw var(--edge) 4vw;padding-top:2vw;align-self:stretch}
+ .vb17 .lcChoices button{font-size:clamp(14px,3.8vw,18px)}
+ .vb17 .lcAdjust{order:10;align-self:stretch;padding:0 var(--edge) 5vw}
+ .vb17 .lcSpin{position:relative;background:var(--navy);padding:1vw 0 0;gap:4vw}
+ .vb17 .lcSpin button{min-height:44px;width:44px}
+ .vb17 .lcSpin button:hover{color:var(--gold)}
+ .vb17 .lcCup{height:auto;inset:0 auto auto 0}
+ .vb17 .lcLogo small{margin-bottom:4vw}
+ .vb17 .lcGlyph{width:97%;margin-block:4vw 10vw}
+ .vb17 .lcLogoFooter{gap:4px;padding-top:2vw}
+ .vb17 .lcLogoFooter .lcFind{font-size:clamp(13px,3.62vw,17px);gap:.35em}
+ .vb17 .lcLogoFooter .lcStock{gap:.42em;font-size:clamp(12px,3.25vw,15px)}
+ .vb17 .lcSwatches{grid-template-columns:1fr 1fr}
+ .vb17 .lcSwatches div{padding:5vw var(--edge);min-height:30vw}
+ .vb17 .lcSwatches b{font-size:4vw}
+ .vb17 .lcStickers{display:flex;flex-direction:column-reverse;background:#ff8228}
+ .vb17 .lcStickerNote{position:relative;inset:auto;width:auto;padding:9vw var(--edge) 4vw}
+ .vb17 .lcStickerNote h3{margin-bottom:4vw;font-size:8vw}
+ .vb17 .lcStickerNote button{margin-top:2vw}
+ .vb17 .lcRoast .lcHead{padding-bottom:4.5vw}
+ .vb17 .lcRoast .lcZoom img{aspect-ratio:1.42}
+ .vb17 .lcPair{grid-template-columns:1fr}
+ .vb17 .lcFeed{display:flex;gap:3.5vw;overflow:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-padding:var(--edge);padding-block:3vw 11vw;scrollbar-width:none}
+ .vb17 .lcFeed figure{flex:0 0 74vw;scroll-snap-align:start}
+ .vb17 .lcFeed .lcZoom{border-radius:3.7vw}
+ .vb17 .lcFeed figcaption{padding-top:3vw}
+}
+@media (max-width:359px){
+ .vb17 .lcControl .lcChoices{gap:4px}
+ .vb17 .lcLogoFooter .lcStock{font-size:11px}
+ .vb17 .lcLogoFooter .lcFind{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.vb17 .lcSection *,.vb17 .lcSection *::after,.vb17 .lcSection *::before{transition:none!important;animation:none!important}}
+
+.vb17 .lcHandoff{position:relative;background:#ffdda7}
+.vb17 .lcDuo{position:absolute;z-index:10;left:var(--edge);top:47%;width:41vw;transform:translateY(-50%);pointer-events:none}
+.vb17 .lcDuo h2{font-size:4.15vw}
+.vb17 .lcDuo p{margin-top:2vw;max-width:34ch}
+.vb17 .lcDuo button{margin-top:1.55vw;pointer-events:auto}
+.vb17 .lcStickerNote h3{font-size:3.47vw}
+.vb17 .lcAdjust[hidden],.vb17 .lcChoices[hidden]{display:none}
+.vb17 .lcTextLink{scroll-margin-block:110px}
+.vb17 .lcSection :is(button,input,canvas):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vb17 .lcSection :is(.lcZoom,canvas):focus-visible{outline-offset:-6px}
+@media(min-width:761px) and (max-width:1080px){
+ .vb17 .lcDuo p{font-size:15px}
+ .vb17 .lcDuo h2{font-size:4.05vw}
+ .vb17 .lcSpin{padding-bottom:.05vw}
+}
+@media(max-width:760px){
+ .vb17 .lcHandoff{display:flex;flex-direction:column-reverse}
+ .vb17 .lcDuo{position:static;width:auto;transform:none;padding:9vw var(--edge) 5vw}
+ .vb17 .lcDuo h2{font-size:7.7vw}
+ .vb17 .lcDuo p{margin-top:4vw}
+ .vb17 .lcHandoff .lcZoom img{height:94vw;object-fit:cover;object-position:88% 50%}
+ .vb17 .lcStickerNote h3{font-size:7vw}
+}

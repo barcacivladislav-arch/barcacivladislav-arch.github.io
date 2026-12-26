@@ -1,0 +1,16 @@
+.motionPreview{position:absolute;inset:0;pointer-events:none;z-index:1;background:#07101a;opacity:0;overflow:hidden;transition:opacity .2s ease-out}
+.motionPreview.lit{opacity:1}
+.motionPreview video{display:block;width:100%;height:100%;max-width:none;object-fit:contain;pointer-events:none}
+:is(.fan .print,.plates,.focusArt,.arkPair a)>.motionPreview video{object-fit:cover;object-position:var(--grid,50%) center}
+.fan .print>.motionPreview video{object-position:var(--home,50%) center}
+:is(.opener,.grove)>.motionPreview{z-index:1}
+:is(.opener,.grove)>.motionPreview::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#010b1cc9,transparent 17%,transparent 80%,#010b1cef)}
+.opener:has(>.motionPreview.lit) .coverType,.grove:has(>.motionPreview.lit) h1,.plates:has(>.motionPreview) .meter{visibility:hidden}
+body.case :is(.opener .coverControls,.grove .byline){z-index:3}
+body.case:has(:is(.opener,.grove)>.motionPreview.lit) :is(header,header a,.opener .coverControls,.coverControls .down,.coverControls .play,.grove .byline){color:white!important}
+.nextrail>.motionPreview{inset:-6.25% 0;z-index:10;box-shadow:0 12px 40px #011b3630}
+.nextrail:has(>.motionPreview.lit) span{visibility:hidden}
+.files.isGrid #medicam3 .plates img[src*="/stills/"],.files .focusArt img[src*="/stills/"]{object-fit:cover;padding:0}
+.files.isGrid .entry#elite-homes .plates img[src*="/stills/"]{object-position:100% center!important}
+.files.isGrid .entry .plates img[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.motionPreview{display:none}}

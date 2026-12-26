@@ -1,0 +1,475 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow"><meta name="theme-color" content="#181819"><title>Capodopera 12 — Vladislav Barcaci</title><style>@font-face{font-family:Didot;src:url(media/Didot.ttf);font-display:swap}@font-face{font-family:DM;src:url(media/DM.ttf);font-weight:100 1000;font-display:swap}
+:root{--ink:#191818;--chalk:#faf9f7;--fog:#e9e9e8;--orange:#f67828;--burg:#661028;--g:max(5.35vw,(100vw - 1720px)/2);--v:clamp(72px,8.7vw,185px);--sep:clamp(10px,1.35vw,27px);scroll-behavior:smooth;scroll-padding-top:0}
+*{box-sizing:border-box}body{margin:0;background:var(--chalk);color:var(--ink);font:500 clamp(15px,1.15vw,22px)/1.32 DM,Arial,sans-serif;letter-spacing:-.022em}button,input,a,select{cursor:pointer;color:inherit;letter-spacing:inherit;background:none;border:0;text-decoration:none;padding:0;text-align:inherit;font:inherit;touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,div:focus-visible{outline:2px solid #fe8120;outline-offset:3px}img{width:100%;height:auto;display:block}button{display:block}h1,h2,h3,p{margin:0}h1,h2,h3,.intent h3{font:400 clamp(58px,7vw,146px)/.95 Didot,'Times New Roman',serif;letter-spacing:-.061em;text-wrap:balance}h3,.intent h3{font-size:clamp(36px,4.7vw,104px);letter-spacing:-.053em;line-height:1.04}p{font-size:clamp(17px,1.38vw,26px);font-weight:400;line-height:1.47;letter-spacing:-.02em;text-wrap:pretty}p+p{margin-top:1.2em}small,.caption,.eyebrow,.stops,.saletext{font-size:clamp(13px,1.04vw,20px);line-height:1.42;letter-spacing:-.015em}small,.eyebrow{display:block}.eyebrow{margin-bottom:1.8em}.caption,.controls,.dialogtop,.stops{display:flex;align-items:center;justify-content:space-between;gap:14px}.caption,.stops{margin-top:1.3em}.caption button,.controls button,.caption a,#turnleaf,#moving{border-bottom:1px solid;text-align:center;padding:3px 0}.wrap{padding-inline:var(--g)}.gap{padding-block:var(--v)}.dark{background:#141415;color:var(--chalk)}.ash{background:var(--fog)}
+header{display:flex;justify-content:space-between;align-items:center;position:absolute;top:0;left:0;right:0;color:white;z-index:5;padding:clamp(20px,2.4vw,47px) 3.5vw;font-size:clamp(16px,1.27vw,24px)}#contents{position:fixed;right:3.5vw;display:flex;align-items:center;gap:14px;background:#1111119e;padding:.61em 1.15em;border-radius:4em;backdrop-filter:blur(15px);color:white;transition:background .3s}#contents b{width:22px;height:7px;display:block;border-block:1px solid}
+#cover{position:relative;isolation:isolate;background:#252426;color:#fff;height:100svh;min-height:535px;overflow:hidden}.panels,.panels:after,.panels>div>img{position:absolute;inset:0}.panels{z-index:-1;display:grid;grid-template-columns:repeat(3,1fr)}.panels>div{overflow:hidden;position:relative;background:#322d29}.panels img{object-fit:cover;height:100%;animation:first 1.55s cubic-bezier(.12,.6,.28,1) both}.panels>div:nth-child(2) img{object-position:center 25%}.panels>div:first-child img{object-position:55% center}.panels:after{content:'';background:linear-gradient(180deg,#0b060952,transparent 23%,#0b070519 36%,#140e0b42 62%,#07050590 100%);pointer-events:none}
+@keyframes first{from{transform:scale(1.115)}to{transform:none}}.mast{position:absolute;top:54%;width:100%;transform:translateY(-50%);text-align:center;pointer-events:none;text-shadow:0 2px 40px #20130c40}.mast h1{font-size:17.65vw;line-height:1;letter-spacing:-.068em;white-space:nowrap;display:flex;align-items:flex-start;justify-content:center;animation:open .95s .1s both}.mast sup{font-size:.265em;line-height:1.45;letter-spacing:-.08em;margin-left:.11em}.mast p{margin:3.8vw auto 0;font-size:clamp(14px,1.23vw,25px);letter-spacing:-.01em;animation:open .85s .35s both}
+@keyframes open{from{opacity:0;transform:translateY(25px)}}.edge{position:absolute;inset:auto 3.5vw clamp(22px,2.65vw,60px);display:flex;justify-content:space-between;align-items:center}.pager,.play{display:flex;align-items:center;gap:clamp(10px,1.2vw,24px)}.pager span{font-variant-numeric:tabular-nums}.pager button,.down{font-size:clamp(26px,2vw,44px);line-height:1;padding:8px 0;font-weight:300}.play{font-size:clamp(16px,1.4vw,28px)}.play small{font-size:.7em;margin-top:3px}.down{position:absolute;left:50%;transform:translateX(-50%)}.disc{display:grid;place-items:center;aspect-ratio:1;width:clamp(46px,4vw,84px);border:1px solid #ffffffb0;border-radius:100%;font-size:.78em;padding-left:.2em;transition:.3s}
+.view,.mail{display:block;width:100%;position:relative;cursor:zoom-in}.view:after{content:'↗';font:400 23px/1 DM;letter-spacing:0;border-radius:50%;width:42px;aspect-ratio:1;background:var(--chalk);color:var(--ink);position:absolute;top:14px;right:14px;display:grid;place-items:center;pointer-events:none;opacity:0;box-shadow:0 3px 15px #16131223;transition:opacity .25s}.view img{width:100%;height:auto}.view[hidden],[hidden]{display:none!important}.opening,.headline,.note{display:grid;grid-template-columns:1.32fr 1fr;gap:9%;align-items:end;margin-bottom:clamp(36px,4.2vw,84px)}.opening{grid-template-columns:1.1fr 1fr}.credits,.spreads,.three,.sales,.mailset,.triptych,.septfloor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sep);align-items:start}.credits{padding:1.5em 0 calc(var(--v)*.64);border-top:1px solid #15131342;font-size:clamp(16px,1.38vw,30px)}.credits small{opacity:.64;margin-bottom:.6em}.spreads{gap:0;grid-template-columns:1.1fr 1fr .8fr;align-items:center}.spreads button:nth-child(2){transform:translateY(15%)}.spreads button:first-child{margin-bottom:8vw}.spreads button:nth-child(3){margin-bottom:7vw}#opening{padding-bottom:calc(var(--v) + 2.8vw)}
+.tabs{display:flex;gap:.7em 1.65em;flex-wrap:wrap;font-size:clamp(15px,1.24vw,25px);margin-bottom:2.2vw}.tabs button,#turnleaf,#moving{padding:4px 0 5px;border-bottom:1px solid transparent;transition:color .25s}.tabs button{color:color-mix(in srgb,currentColor 65%,transparent)}.tabs button[aria-pressed=true],#turnleaf,#moving{color:inherit;border-color:currentColor}#turnleaf,#moving{margin-top:1.3em}
+.devices{display:flex;justify-content:space-between;align-items:center;padding:4.7vw 4%;background:linear-gradient(128deg,#a39e9a,#d1cbc6 50%,#bdb4ad);box-shadow:inset 0 0 90px #6c665e15}.devices>div{height:min(41vw,788px);background:white;overflow-y:auto;scrollbar-width:none;box-shadow:0 .06vw .08vw .08vw #bfbfbe,0 1.28vw 2.95vw -1vw #16121167;border:.49vw solid #160f0c;border-radius:1vw;width:74%}.devices ::-webkit-scrollbar{display:none}.devices #mobile{width:22%;border-radius:2.75vw;border-width:.59vw;box-shadow:0 0 0 .11vw #c5c6c6,0 0 0 .18vw #696665,0 1vw 2.9vw -.75vw #180f0c99}
+.controls{margin:1.5em 0 2em;gap:2vw}#device{display:none}#seek{flex:1;min-width:50px;appearance:none;height:30px;background:linear-gradient(#958e89,#958e89) center/100% 1px no-repeat}#seek::-webkit-slider-thumb{appearance:none;display:block;width:17px;height:17px;border-radius:50%;background:#191818}#seek::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:#191818}.stops{font-weight:400}.stops small{white-space:nowrap}
+.pair{display:grid;grid-template-columns:2.15fr 1fr;overflow:hidden}.pair img{object-fit:cover;height:50vw}.pair button:nth-child(2) img{object-position:center 65%}.crops,.autumn{display:grid;grid-template-columns:2.65fr 1fr;align-items:center;gap:5%;padding:4vw 5vw;background:#e4e0db}.crops button,.autumn button,.loops button{box-shadow:0 14px 40px #1c161126}.crops>div:last-child{padding:0 6%}
+.contactsheet{display:grid;grid-template-columns:1.36fr 1fr;gap:6%;align-items:center}.chosen .view{height:clamp(390px,44vw,800px);background:#101010}.chosen .view img{object-fit:contain;height:100%}.chosen .caption button{font-size:24px;border:0;min-width:36px}.proofgrid{display:grid;grid-template-columns:repeat(5,1fr);align-items:center;gap:1.08vw}.proofgrid button{opacity:.61}.proofgrid button[aria-pressed=true]{opacity:1;outline:1px solid #fbf7f1;outline-offset:5px}.contactsheet+.caption{margin-top:3em;border-top:1px solid #ffffff38;padding-top:1.3em;color:#d0cdcb}
+.september{background:#252a26;color:#f8f2e7}.septgrid{display:grid;grid-template-columns:.73fr 1fr;gap:9%;align-items:center}.septgrid h2{font-size:clamp(69px,9vw,177px);line-height:.91}.septgrid p{margin:2em 0;max-width:38ch}.septfloor{margin-top:7vw;grid-template-columns:.84fr 1fr 1.2fr;align-items:center;gap:3.4vw}.septfloor>div{transform:rotate(5deg)}.septfloor>div .view,.stationery .view{box-shadow:0 15px 32px #0005,0 2px 0 #b8afa0,1px 5px 0 #eae5d9}.autumn{grid-template-columns:3.46fr 1fr;gap:2.1%;padding:0;background:none}.autumn button{box-shadow:none}.note{margin-top:var(--v);margin-bottom:3.2vw}.saletext{margin-top:1.5em}.winter,.printdesk{display:grid;grid-template-columns:.78fr 1.45fr;gap:8%;align-items:center;margin-top:var(--v)}.winter p,.printdesk p,.intent p{margin:1.5em 0}.loops{display:flex;flex-direction:column;align-items:center;gap:1.6vw;background:#f3e7df;padding:3vw}.loops button:last-child{width:46%}
+.friday{color:white;background:radial-gradient(ellipse at 93% 86%,#b5572f 0%,transparent 47%),radial-gradient(ellipse at 10% 18%,#64281f,transparent 45%),#150f17}.center{text-align:center}.center h2{font-size:clamp(72px,10.6vw,220px);line-height:.91}.center p{max-width:48ch;margin:2.2em auto 0}.fridaystage{display:grid;grid-template-columns:1fr 1.65fr 1fr;gap:7%;align-items:center;margin:6vw 0 4vw}.timing button{display:block;width:100%;padding:.88em 0;border-top:1px solid #faf9fa49;color:#e3d6d3;font-size:clamp(17px,1.55vw,34px)}.timing small{font-size:.62em;margin-bottom:.38em;opacity:.82}.timing button[aria-pressed=true]{color:white}.timing button[aria-pressed=true]:after{content:' ↗';color:#ff994c}.fridaymail .mailset{display:block}.fridaymail .window{box-shadow:0 1.7vw 4.3vw #12070656}.borderbtn{border:1px solid #ffffff80;border-radius:100px;padding:1em 2em;margin-inline:auto;transition:.25s}
+.holiday{color:#fff3e1;background:#630f23}.render{cursor:zoom-in}.mailart{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;margin-top:7vw}.stationery{rotate:-5deg}.stationery .caption{margin-top:2em}.stamps{display:grid;grid-template-columns:1.03fr 1fr 1fr;gap:1.8vw;align-items:center;justify-items:center}.stamps button{filter:drop-shadow(0 10px 12px #16070242);rotate:6deg}.stamps button:nth-child(2){rotate:-9deg}.stamps button:nth-child(3){rotate:16deg}.stamps button:nth-child(4){rotate:-7deg;margin-left:100%}.stamps button:nth-child(5){rotate:6deg;margin-left:125%;width:120%}.stories .note{margin-top:0}.triptych{gap:0}
+.mailset{row-gap:clamp(33px,4.6vw,90px);column-gap:2.65vw}.mailhint{margin:2.3em 0 1.6em}.window{display:block;width:100%;aspect-ratio:1/1.53;overflow:hidden;box-shadow:0 10px 30px #20171514;background:white}.window img{width:100%}.mail>span:last-child{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-top:1em;font-size:clamp(16px,1.41vw,28px)}.mail i{font-style:normal}.printpieces{display:flex;justify-content:center;align-items:center;gap:5%;padding:4vw 3vw;background:#dbd9d6;min-height:31vw}.printpieces button{width:46%;box-shadow:0 1vw 2.2vw #382b202c}.printpieces button:only-child,.printpieces button:has(+ [hidden]){width:68%}.printpieces img{object-fit:contain;max-height:37vw}.printdesk .tabs{margin:0}.printdesk h3{font-size:clamp(42px,4.25vw,85px)}
+footer{display:grid;grid-template-columns:1fr auto;align-items:center}footer>div:first-child a{font:400 clamp(44px,6.1vw,132px)/1.1 Didot;letter-spacing:-.06em}footer small{margin-top:1.6em}footer .caption{grid-column:1/-1;margin-top:7vw;padding-top:2vw;border-top:1px solid #ffffff55}
+body:has(dialog[open]){overflow:hidden}dialog{border:none;background:#141414;color:white;margin:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none;overflow:hidden}dialog::backdrop{background:#111}.dialogtop{height:64px;padding:0 3.5vw;font-size:clamp(16px,1.2vw,24px)}.dialogtop span{margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dialogtop button{padding:7px;white-space:nowrap}#menu{background:#191716}.menuinner{display:grid;grid-template-columns:1fr 1fr;height:calc(100% - 64px);overflow:auto;align-items:center;padding:3vh 6vw 6vh}nav a{font:400 min(5.7vw,8vh)/1.22 Didot;display:block;letter-spacing:-.052em;width:fit-content}.menuinner img{height:73vh;object-fit:cover}
+#viewer{height:calc(100% - 64px);overflow:auto;outline:none}#viewer.fit img,#viewer video{object-fit:contain;width:100%;height:100%;cursor:zoom-in}#viewer video{cursor:auto;display:block}#viewer.zoom img{width:auto;min-width:100%;height:auto;cursor:zoom-out}#viewer.page img,#viewer.email img{max-width:1440px;margin:auto}#viewer.email img{max-width:680px}#viewer.page img{cursor:zoom-in}
+@media(hover:hover){.view:hover:after{opacity:1}.tabs button:hover,.proofgrid button:hover{opacity:1;color:inherit}.play:hover .disc,.borderbtn:hover{color:var(--ink);background:white}.timing button:hover,.controls button:hover,.caption button:hover,.caption a:hover,nav a:hover,.pager button:hover{color:var(--orange)}.mail:hover i{transform:translate(1px,-2px)}#contents:hover{background:#111}}
+
+
+@media(max-width:980px){
+ .opening,.headline,.note{grid-template-columns:1fr 1fr;gap:6%}.contactsheet{grid-template-columns:1.2fr 1fr;gap:4%}.fridaystage{grid-template-columns:.94fr 1.5fr 1fr;gap:4%}.intent h3{font-size:37px}.intent p{font-size:16px}.tabs{gap:10px 19px;margin-bottom:24px}.winter,.printdesk{gap:5%;grid-template-columns:1fr 1.36fr}.stops{align-items:flex-start}.mailart{gap:5%}.stationery{rotate:-2deg}.caption{font-size:13px}.stamps{gap:1.5vw}.septgrid{gap:6%}.septgrid p{margin-block:1.45em}.triptych{gap:0}.printpieces{min-height:44vw}
+}
+@media(max-width:700px){
+ :root{--g:5.25vw;--v:66px}.name{font-size:15px}header{padding:26px var(--g)}#contents{font-size:14px;gap:10px;right:var(--g);padding:11px 16px}#contents b{width:18px}#cover{height:92svh;min-height:490px}.mast{top:53%}.mast h1{font-size:18.55vw;letter-spacing:-.071em}.mast p{font-size:12px;margin-top:8vw}.panels{grid-template-columns:24% 52% 24%}.panels>div:first-child img{object-position:58% center}.edge{inset:auto var(--g) 26px}.pager{gap:14px}.pager button{font-size:26px}.pager span{font-size:14px}.disc{width:40px}.play{font-size:14px}.edge .down{display:none}
+ h2{font-size:clamp(48px,12.4vw,85px);letter-spacing:-.06em}h3,.printdesk h3,.intent h3{font-size:clamp(37px,9vw,54px)}p{font-size:16px}.headline,.opening,.note,.winter,.printdesk,.mailart{display:flex;flex-direction:column;gap:24px;align-items:stretch}.headline,.opening,.note{margin-bottom:27px}.eyebrow{margin-bottom:1.3em}.credits{display:block;font-size:14px;padding-top:16px}.credits>span{display:flex;align-items:baseline;margin:6px 0;gap:7px}.credits small{width:20%;margin:0}.spreads{grid-template-columns:1fr .8fr;gap:0;align-items:start}.spreads button:nth-child(2){transform:translateY(45%)}.spreads button:last-child{margin:0 6vw;width:85%}.pair img{height:83vw}.pair{grid-template-columns:1.5fr 1fr}.pair .view:first-child img{object-position:36% center}.tabs{font-size:14px;gap:6px 16px}.tabs button{padding-block:6px}.devices{justify-content:center;padding:8vw 3vw}.devices #mobile{width:66%;height:min(120vw,65svh);border-radius:8vw;border-width:1.5vw}.devices #monitor,.devices.wide #mobile{display:none}.devices.wide #monitor{display:block;width:94%;height:100vw;border-width:3px;border-radius:6px}.controls{gap:12px;flex-wrap:wrap;font-size:14px;margin:17px 0 11px}#device{display:block}#seek{order:6;flex-basis:100%}.stops,.caption{font-size:12px;gap:12px}.stops{display:block;margin-top:0}.stops small{font-size:12px;margin-top:12px;opacity:.72}.crops,.autumn{display:flex;flex-direction:column;gap:6vw;padding:6vw 4vw}.crops>div:last-child{padding:0;width:58%}.caption span+span,.caption button{flex-shrink:0}.contactsheet{display:flex;flex-direction:column;gap:20px;align-items:stretch}.chosen .view{height:98vw}.chosen .caption{margin-top:5px}.proofgrid{display:flex;align-items:center;gap:12px;overflow-x:auto;padding:6px;scroll-padding:6px}.proofgrid button{flex:0 0 19%}.contactsheet+.caption{margin-top:16px}
+ .septgrid{display:flex;flex-direction:column-reverse;gap:20px}.septgrid>div:first-child{width:68%}.septfloor{grid-template-columns:.8fr 1fr;gap:15px;margin-top:24px}.septfloor>div{grid-column:span 2;width:77%;margin:26px auto 0}.autumn{padding:0;gap:14px}.autumn .view:last-child{width:70%}.sales,.triptych,.mailset{display:flex;align-items:start;gap:4vw;overflow:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);margin-inline:calc(-1 * var(--g));padding:0 var(--g) 16px;scrollbar-width:thin}.sales button,.triptych button,.shelf .mail{flex:0 0 81%;scroll-snap-align:center}.triptych button{flex-basis:72%}.winter p,.printdesk p{margin-block:1em}.loops{padding:6vw;gap:4vw}.loops button:last-child{width:61%}.center h2{font-size:13vw}.center p{margin-top:28px}.fridaystage{display:grid;grid-template-columns:1fr;gap:26px;margin:35px 0}.timing{display:grid;grid-template-columns:repeat(3,1fr);gap:0 2vw}.timing button{font-size:clamp(13px,3.55vw,18px);line-height:1.2;padding:13px 0}.timing small{font-size:.77em}.fridaymail .mailset{padding:0 6%;margin:0;overflow:visible}.intent p{margin:12px 0}.hoverhint{font-size:12px}.stamps{padding:4vw 7vw;gap:5vw}.stationery{rotate:0}.mailart{margin-top:48px;gap:35px}.mailhint{align-items:flex-start;flex-direction:column;margin-top:12px}.shelf .mail{flex-basis:73%}.mail>span:last-child{font-size:15px}.printpieces{min-height:70vw;padding:5vw}.printpieces img{max-height:62vw}.printdesk .tabs{margin-top:16px}.winter h3{max-width:12ch}footer{display:block}footer>div:first-child a{font-size:9.55vw}footer .play{margin-block:32px}.menuinner{display:block;padding:8vh var(--g)}nav a{font-size:min(10vw,6.6vh);line-height:1.41}.menuinner img{display:none}.dialogtop{gap:7px;font-size:14px}
+}
+@media(max-height:520px)and (orientation:landscape){#cover{height:115svh;min-height:395px}.mast h1{font-size:15vw}.mast p{margin-top:1.7em}nav a{font-size:7.2vh}.menuinner{display:grid;padding:2vh 6vw}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+h2{letter-spacing:-.05em}.mast h1{font-size:17.2vw;letter-spacing:-.044em}.mast sup{letter-spacing:-.054em}.panels:after{background:linear-gradient(180deg,#0b060977,transparent 23%,#0b07051a 34%,#140e0b56 56%,#07050599 100%)}.panels>div:nth-child(2) img{object-position:center top}.name{text-shadow:0 1px 9px #1117}
+#landmarks{display:flex;align-items:flex-start;gap:.45em 1.55em;flex-wrap:wrap;font-size:clamp(14px,1.08vw,21px);margin-top:2.4em}#landmarks button{padding:4px 0 6px;opacity:.66;border-bottom:1px solid transparent}#landmarks [aria-pressed=true]{border-bottom-color:currentColor;opacity:1}#landmarks button:hover{opacity:1}.stops{min-height:4.7em;font-size:clamp(15px,1.15vw,22px);align-items:flex-start;margin-top:1.05em}#webdesc button{display:inline-block;margin-left:.75em;text-decoration:underline;text-underline-offset:.18em}
+@media(min-width:1000px){.shelf .mailset:has(> :nth-child(7)),.shelf .mailset:has(> :nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr));column-gap:2vw}.shelf .mailset:has(> :nth-child(7):last-child) button:nth-child(n+5){margin-left:54%}.shelf .mail>span:last-child{font-size:clamp(16px,1.22vw,26px)}}
+@media(max-width:700px){.mast h1{font-size:17.84vw;letter-spacing:-.05em}.panels>div:nth-child(2) img{object-position:32% top}.panels>div:first-child img{object-position:39% center}.panels>div:nth-child(3) img{object-position:45% center}#landmarks{gap:.4em 1em;font-size:13px;margin-top:1.45em}.stops{font-size:14px;min-height:9em}.controls{gap:8px}#webdesc button{display:block;margin:.5em 0}.devices #mobile{height:min(133vw,71svh)}}
+@media(max-height:520px)and (orientation:landscape){.mast h1{font-size:14vw}}
+
+
+.postbox{position:relative;isolation:isolate}.stamptray{min-width:0}.stamptray .caption{margin-top:3em}.stamphelp{font-size:clamp(15px,1.2vw,24px);text-align:center;margin-top:3em}.stamps button{cursor:copy}.stamps button:after{content:'+'}.stamps button[aria-pressed=true]{filter:drop-shadow(0 1.15vw .7vw #21040f77);scale:1.09}.stamps button{transition:scale .28s}#placed{width:22%;position:absolute;transform:translate(-50%,-50%) rotate(9deg);filter:drop-shadow(.15vw .2vw .22vw #2a0a1155);cursor:grab;touch-action:none;user-select:none;z-index:2}#placed:active{cursor:grabbing;filter:drop-shadow(.58vw .91vw .55vw #32061068)}#placed img{pointer-events:none}#placed[data-shape="2"] img{clip-path:circle(48%)}#placed[data-shape="4"] img{clip-path:ellipse(49% 48%)}
+@media(max-width:700px){.stamphelp{margin-top:19px}.stamptray .caption{margin-top:10px}.mailart{gap:16px}.stationery .caption{margin-top:13px}.stamps button:after{font-size:16px;width:24px;top:-8px;right:-6px}.stamps{gap:4vw;padding:5vw 12vw}.stamps .view[aria-pressed=true]:after{opacity:1;content:'✓'}}
+
+</style><meta name="description" content="How I approached the storefront and email programme for Capodopera 12, a Bucharest boutique with over 80 designer labels and a point of view of its own.">
+<style>a.issueIndex{display:table;width:fit-content;margin-top:1em;font-size:clamp(15px,1.14vw,19px);font-weight:500;line-height:1.45;color:inherit;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px;letter-spacing:normal}a.issueIndex:hover{text-decoration-thickness:2px}</style><style>
+footer a.continueWork{display:table;max-width:100%;margin:2.1em 0 0 auto;padding:.3em 0;font:inherit;font-size:clamp(16px,1.3vw,24px);letter-spacing:-.02em;color:inherit;text-decoration:none;border:0;border-bottom:1px solid currentColor;line-height:1.35}footer a.continueWork:hover{text-decoration:underline;text-underline-offset:.2em}
+</style>
+<link rel="stylesheet" href="/assets/frame26/frame.css?v=e2181f8e7">
+<link rel="stylesheet" href="/assets/cases26/cases.css?v=a68ca81cb"><script defer src="/assets/cases26/cases.js?v=8cad16816"></script><link rel="stylesheet" href="/assets/showcase26/stage.css?v=92eb070b3"><script src="/assets/showcase26/stage.js?v=96ec42244" defer></script><link href="/assets/showcase26/fashion.css?v=8d0223cd0" rel="stylesheet"><style>@media(min-width:741px){.vb2 #cover .edge .capStops{position:static;transform:none;margin-left:auto}}</style><meta property="og:type" content="website"><meta property="og:title" content="Capodopera 12 — Vladislav Barcaci"><meta property="og:description" content="How I approached the storefront and email programme for Capodopera 12, a Bucharest boutique with over 80 designer labels and a point of view of its own."></head>
+<body class="vbProject vb2">
+<header><span class="vbEntry"><a href="/" class="vbHome" aria-label="Vladislav Barcaci, homepage"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 84 47"><path d="M0 1h14l8.4 31.7L33.5 1h13.8L29.4 46H14.6ZM50 1h18C78 1 83 5.3 83 12.4c0 6.1-3.7 10-9.2 11 4.2 1.2 6.8 4.2 6.8 9.1C80.6 41 74 46 63.5 46H32.1L50 1Zm9.7 9.8-3.3 8.3h8.4c3.4 0 5.7-1.6 5.7-4.6 0-2.5-1.8-3.7-5-3.7h-5.8Zm-6.8 17-3.4 8.4H62c3.7 0 6.2-1.8 6.2-4.8 0-2.4-1.6-3.6-5.3-3.6h-10Z" fill-rule="evenodd"></path></svg></a><a href="/work/#capodopera" class="index">All work <svg aria-hidden="true" fill="currentColor" height="20" viewBox="0 0 20 20" width="20"><path d="M1 1h8v8H1zM11 1h8v8h-8zM1 11h8v8H1zM11 11h8v8h-8z"></path></svg></a></span><button id="contents">Index <b></b></button></header>
+<main><section id="cover" aria-label="Cover">
+<div class="panels"><div><img src="media/w2.webp" width="1880" height="1880" alt="" fetchpriority="high"></div><div><img src="/assets/folio26/art/2-home13.webp" width="1170" height="2106" alt="" fetchpriority="high"></div><div><img src="media/w9.webp" width="1170" height="1935" alt="" fetchpriority="high"></div></div>
+<div class="mast"><h1>Capodopera<sup>12</sup></h1><p>Ecommerce &amp; email design &nbsp; / &nbsp; Bucharest</p></div>
+<div class="edge"><button data-film-hover="" data-feature="Capodopera 12 · The Edit · 01:12" data-reel="/assets/capodopera-edit/film.mp4?v=189cf63a5e" aria-label="Play Capodopera with sound, 1 minute 12 seconds" class="play"><span class="playSample" aria-hidden="true"><video loop muted playsinline preload="none" poster="/assets/showcase26/capodopera.jpg" data-mini="/assets/capodopera-edit/loop.mp4?v=f0493780d7"></video><i>▶</i></span><span>Play film &nbsp; 1:12</span></button>
+<div class="capStops"><a href="#shop">Explore the store ↓</a><a href="#letters">25 newsletters ↓</a></div>
+</div>
+</section>
+<section class="wrap gap" id="opening">
+<div class="opening"><div><span class="eyebrow">Capodopera 12, by Elis</span><h2>What would<br>the buyer pick?</h2></div>
+<div><p>The old homepage asked me to choose between men’s and women’s. Fair enough, but Capodopera 12 had already made a much more interesting choice. Of all the pieces available from over 80 international labels, these were the ones the boutique had picked for Bucharest.</p><p>I wanted that taste to come through online. I kept a direct route to each designer for regulars and built the rest of the homepage around outfits, bestsellers and editorial picks. That way you could discover a label you’d never have thought to search for.</p></div></div>
+<dl class="workFacts wideFacts"><div><dt>My role</dt><dd>Ecommerce &amp; campaign design</dd></div><div><dt>Scope</dt><dd>Storefront, paid media, email &amp; print</dd></div><div><dt>Period</dt><dd>Sep 2025 – Jul 2026</dd></div></dl>
+
+</section>
+<section id="shop" class="wrap gap ash">
+<div class="headline"><h2>A test in<br>white leather.</h2><p>I used a pair of white Santoni loafers to think through the redesign. Could someone who’d never heard of Santoni notice the shoes, see what else was in the collection and get to their size without learning how we’d organised the shop?</p></div>
+<div class="tabs" id="shopTabs"><button aria-pressed="true">Homepage</button><button aria-pressed="false">Men’s collection</button><button aria-pressed="false">Product detail</button></div>
+<div class="controls"><button id="tour">Play tour ▷</button><button id="device">Desktop</button><input id="seek" aria-label="Scroll through the layouts" type="range" min="0" max="1000" value="0"><button id="begin">Top ↑</button><button id="readsite">Full page ↗</button></div><div class="devices"><div id="monitor" tabindex="0" role="region" aria-label="Scroll the desktop design"><img src="media/a70.webp" width="2100" height="8577" alt="Homepage desktop design" loading="lazy"></div><div id="mobile" role="region" aria-label="Scroll the phone design" tabindex="0"><img src="/assets/folio26/art/2-a71.webp" width="780" height="13712" alt="Homepage phone design" loading="lazy"></div></div>
+
+<div id="landmarks"></div><div class="stops"><span id="webdesc">The homepage opens in the studio, with a choice of two collections.</span><small>Design layouts · 1440 and 390 px</small></div>
+</section>
+<section id="letters" class="wrap gap ash"><div class="capMail"><div class="headline"><h2>A smaller shop window.</h2><p>A newsletter let me be far more opinionated than I could be on the homepage. I could pick one combination I thought worked and spend the whole email making the case for wearing it. The challenge was knowing when a reader would welcome that and when they just needed a date.</p></div><div class="capFocus marketingGrid"><figure><button class="mail" data-mail="41"><span class="window"><img src="media/top41.webp" width="624" height="1074" alt="" loading="lazy"></span><span>Matching sets<i>↗</i></span></button><figcaption><b>Shop the look</b>Which piece is missing from your wardrobe?</figcaption></figure>
+<figure><button class="mail" data-mail="23"><span class="window"><img src="media/top23.webp" width="624" height="1073" alt="" loading="lazy"></span><span>72 hours<i>↗</i></span></button><figcaption><b>Start the clock</b>For regulars, the start time was the news.</figcaption></figure>
+<figure><button class="mail" data-mail="46"><span class="window"><img src="media/top46.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The Valentine’s guide<i>↗</i></span></button><figcaption><b>Raise the curtain</b>The curtain opens on a gift guide.</figcaption></figure></div><div class="capLibrary"><h3>25 newsletters</h3><a class="issueIndex" href="/newsletters/?client=capodopera#library">Browse all 25 Capodopera 12 emails ↗</a></div></div><div class="tabs" id="mailTabs"><button aria-pressed="true">Christmas</button><button aria-pressed="false">Valentine’s Day</button><button aria-pressed="false">Seasonal edits</button><button aria-pressed="false">Black Friday</button></div>
+<div class="caption mailhint"><span id="mailcopy">A delivery deadline, a guide for choosing and a gift card for late shoppers.</span><span class="hoverhint">Hover to scroll · Click to read</span></div>
+<div class="shelf"><div class="mailset"><button class="mail" data-mail="35"><span class="window"><img src="media/top35.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Order before Christmas<i>↗</i></span></button><button class="mail" data-mail="36"><span class="window"><img src="media/top36.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The gift guide<i>↗</i></span></button><button class="mail" data-mail="32"><span class="window"><img src="media/top32.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Gifts for her<i>↗</i></span></button><button class="mail" data-mail="33"><span class="window"><img src="media/top33.webp" width="624" height="1073" alt="" loading="lazy"></span><span>New arrivals<i>↗</i></span></button><button class="mail" data-mail="31"><span class="window"><img src="media/top31.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The last-minute gift<i>↗</i></span></button><button class="mail" data-mail="37"><span class="window"><img src="media/top37.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The welcome voucher<i>↗</i></span></button><button class="mail" data-mail="34"><span class="window"><img src="media/top34.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Christmas in the city<i>↗</i></span></button></div></div>
+<div class="shelf" hidden><div class="mailset"><button class="mail" data-mail="46"><span class="window"><img src="media/top46.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The Valentine’s guide<i>↗</i></span></button><button class="mail" data-mail="45"><span class="window"><img src="media/top45.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Gifts, centre stage<i>↗</i></span></button><button class="mail" data-mail="44"><span class="window"><img src="media/top44.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Treat yourself<i>↗</i></span></button><button class="mail" data-mail="47"><span class="window"><img src="media/top47.webp" width="624" height="1074" alt="" loading="lazy"></span><span>February arrivals<i>↗</i></span></button></div></div>
+<div class="shelf" hidden><div class="mailset"><button class="mail" data-mail="39"><span class="window"><img src="media/top39.webp" width="624" height="1074" alt="" loading="lazy"></span><span>Easter<i>↗</i></span></button><button class="mail" data-mail="41"><span class="window"><img src="media/top41.webp" width="624" height="1074" alt="" loading="lazy"></span><span>Matching sets<i>↗</i></span></button><button class="mail" data-mail="40"><span class="window"><img src="media/top40.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Summer basics<i>↗</i></span></button><button class="mail" data-mail="42"><span class="window"><img src="media/top42.webp" width="624" height="1073" alt="" loading="lazy"></span><span>New men’s shoes<i>↗</i></span></button><button class="mail" data-mail="43"><span class="window"><img src="media/top43.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Express delivery<i>↗</i></span></button><button class="mail" data-mail="38"><span class="window"><img src="media/top38.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The ambassador invite<i>↗</i></span></button></div></div>
+<div class="shelf" hidden><div class="mailset"><button class="mail" data-mail="23"><span class="window"><img src="media/top23.webp" width="624" height="1073" alt="" loading="lazy"></span><span>72 hours<i>↗</i></span></button><button class="mail" data-mail="27"><span class="window"><img src="media/top27.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The launch<i>↗</i></span></button><button class="mail" data-mail="28"><span class="window"><img src="media/top28.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Hottest sellers<i>↗</i></span></button><button class="mail" data-mail="29"><span class="window"><img src="media/top29.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The second edit<i>↗</i></span></button><button class="mail" data-mail="24"><span class="window"><img src="media/top24.webp" width="624" height="1073" alt="" loading="lazy"></span><span>The sneaker edit<i>↗</i></span></button><button class="mail" data-mail="25"><span class="window"><img src="media/top25.webp" width="624" height="1073" alt="" loading="lazy"></span><span>A cap with your order<i>↗</i></span></button><button class="mail" data-mail="30"><span class="window"><img src="media/top30.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Last chance<i>↗</i></span></button><button class="mail" data-mail="26"><span class="window"><img src="media/top26.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Until next time<i>↗</i></span></button></div></div></section>
+<section id="friday" class="friday gap wrap">
+<div class="center"><span class="eyebrow">7–30 November 2025</span><h2>Eight emails in November.</h2><p>My problem with a month-long sale is that the news is over on day one. I planned the rest of the sequence around what we’d know later. Which pieces were people choosing? What was still worth coming back for? A new selection earned another email. The deadline could wait.</p></div>
+<div class="fridaystage"><div class="timing"><button aria-pressed="true"><small>Before launch</small>72 hours</button><button aria-pressed="false"><small>7 November</small>Opening day</button><button aria-pressed="false"><small>Mid-campaign</small>Bestsellers</button><button aria-pressed="false"><small>Added incentive</small>The gift</button><button aria-pressed="false"><small>Final hours</small>Up to 60%</button><button aria-pressed="false"><small>Close</small>Until next time</button></div>
+<div class="fridaymail"><div class="mailset"><button class="mail" data-mail="23"><span class="window"><img src="media/top23.webp" width="624" height="1073" alt="" loading="lazy"></span><span>Early access<i>↗</i></span></button></div></div><div class="intent"><h3>Start the clock.</h3><p>The 72-hour line gets almost all the space above the fold. Below it, a grid of familiar designer names hints at what’s coming.</p><small class="hoverhint">Hover to scroll. Open to read in full.</small></div></div>
+<button class="borderbtn" id="allfriday">Browse all eight emails ↗</button>
+</section>
+<section id="styling"><div class="wrap gap"><div class="headline"><h2>Two pairs.<br>One detail.</h2><p>I liked the way the two Amiri colourways looked together. On my phone I could barely see the stitching. Giving up the comparison bought me a much better reason to look closely at the shoe.</p></div><div class="tabs" id="crops"><button aria-pressed="true">Sneakers</button><button aria-pressed="false">Denim</button><button aria-pressed="false">Bags</button><button aria-pressed="false">Caps</button><button aria-pressed="false">Knitwear</button><button aria-pressed="false">T-shirts</button><button aria-pressed="false">Womenswear</button><button aria-pressed="false">Off-White</button><button aria-pressed="false">Sale</button></div><div class="capFrames gallery"><div class="capSource"><small>01 &nbsp; Studio frame</small><button type="button" class="view " aria-label="View Amiri, two colourways"><img src="media/home3.webp" width="2400" height="1500" alt="Amiri, two colourways" loading="lazy"></button></div><div class="crops"><div><small>02 &nbsp; Desktop</small><button type="button" class="view " aria-label="View Sneakers · desktop"><img src="media/a49.webp" width="2100" height="1181" alt="Sneakers · desktop" loading="lazy"></button></div><div><small>03 &nbsp; Mobile</small><button type="button" class="view " aria-label="View Sneakers · mobile"><img src="media/a64.webp" width="1230" height="2126" alt="Sneakers · mobile" loading="lazy"></button></div></div></div><div class="caption"><span>Photography · Capodopera 12, by Elis archive</span><button id="raw">Both source frames ↗</button></div></div></section>
+<section id="studio" class="dark gap wrap">
+<div class="headline"><h2>The October shoot.</h2><p>These are the October proofs. When I’m choosing a frame for the shop, I try the phone crop early. A collar that sits beautifully in a portrait can be the first thing I lose when I make room for a headline.</p></div>
+<div class="spreads gallery"><button type="button" class="view " aria-label="View White poplin, Off-White"><img src="media/home14.webp" width="2160" height="2160" alt="White poplin, Off-White" loading="lazy"></button><button type="button" class="view " aria-label="View Amiri sneakers"><img src="media/m3.webp" width="1880" height="1880" alt="Amiri sneakers" loading="lazy"></button><button type="button" class="view " aria-label="View Fear of God Essentials"><img src="media/home8.webp" width="2160" height="2160" alt="Fear of God Essentials" loading="lazy"></button></div><div class="contactsheet"><div class="chosen"><button type="button" class="view " aria-label="View October shoot, frame 1271"><img src="media/shoot51.webp" width="1300" height="1733" alt="October shoot, frame 1271" loading="lazy"></button><div class="caption"><button id="shotPrev" aria-label="Previous frame">←</button><span id="frame">Frame 1271</span><button id="shotNext" aria-label="Next frame">→</button></div></div>
+<div class="proofgrid"><button aria-pressed="false" aria-label="Frame 0909"><img src="media/shoot0.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 0951"><img src="media/shoot5.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 0970"><img src="media/shoot11.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1023"><img src="media/shoot15.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1050"><img src="media/shoot19.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1074"><img src="media/shoot24.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1140"><img src="media/shoot28.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1177"><img src="media/shoot33.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1201"><img src="media/shoot38.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1228"><img src="media/shoot43.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1258"><img src="media/shoot47.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="true" aria-label="Frame 1271"><img src="media/shoot51.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1284"><img src="media/shoot55.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1298"><img src="media/shoot59.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1315"><img src="media/shoot64.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1332"><img src="media/shoot69.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1376"><img src="media/shoot75.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1400"><img src="media/shoot79.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1439"><img src="media/shoot84.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1511"><img src="media/shoot89.webp" width="1300" height="975" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1533"><img src="media/shoot94.webp" width="1300" height="1733" alt="" loading="lazy"></button><button aria-pressed="false" aria-label="Frame 1569"><img src="media/shoot99.webp" width="1300" height="1733" alt="" loading="lazy"></button></div></div>
+<div class="caption"><span>October 2025 studio shoot · Capodopera archive</span><span>Unretouched proofs</span></div>
+</section>
+<section id="campaigns">
+<div class="september gap wrap">
+<div class="septgrid"><div><button type="button" class="view " aria-label="View September Essentials · vertical ad"><img src="/assets/folio26/art/2-sep0.webp" width="1080" height="1920" alt="September Essentials · vertical ad" loading="lazy"></button></div><div><h2>Back to<br>Basics.</h2>
+<p>The September offer only applied if you bought two pieces. That shaped the whole idea. Going back to school or work gave us a reason to put an outfit together, so the second piece made sense before we even mentioned the 10% saving.</p><button type="button" class="view " aria-label="View September Essentials · landscape ad"><img src="media/sep4.webp" width="1200" height="628" alt="September Essentials · landscape ad" loading="lazy"></button></div></div>
+<div class="septfloor gallery"><button type="button" class="view " aria-label="View The September group portrait"><img src="media/sep2.webp" width="960" height="1200" alt="The September group portrait" loading="lazy"></button><button type="button" class="view " aria-label="View Amiri · September detail"><img src="media/sep3.webp" width="1200" height="1200" alt="Amiri · September detail" loading="lazy"></button><div><button type="button" class="view " aria-label="View Back to Basics · leaflet"><img src="media/leaf0.webp" width="1600" height="1119" alt="Back to Basics · leaflet" loading="lazy"></button><button id="turnleaf">Turn the leaflet ↻</button></div></div>
+</div>
+<div class="wrap gap">
+<div class="headline"><h2>Two seasons in one window.</h2><p>The new autumn pieces arrived while the summer sale was still running. Putting a discount next to everything would teach people to wait. I kept the two campaigns distinct, with the designer’s name doing the selling for the new season.</p></div>
+<div class="tabs" id="autumnTabs"><button aria-pressed="true">FW25</button><button aria-pressed="false">Moose Knuckles</button><button aria-pressed="false">Dsquared2</button><button aria-pressed="false">Multi-brand</button><button aria-pressed="false">Sale</button></div>
+<div class="autumn gallery"><button type="button" class="view " aria-label="View Autumn homepage banner"><img src="media/fw1.webp" width="1880" height="544" alt="Autumn homepage banner" loading="lazy"></button><button type="button" class="view " aria-label="View Autumn square campaign"><img src="media/a2.webp" width="1230" height="1230" alt="Autumn square campaign" loading="lazy"></button></div>
+<div class="note"><h3>From the lawn to the label.</h3><p>The closer someone was to a purchase, the less styling advice they needed from me. The early ads could sell a summer afternoon. By the time someone was comparing sneakers, I owed them a good look at the pair and its price.</p></div>
+<div class="tabs" id="saleTabs"><button aria-pressed="true">The occasion</button><button aria-pressed="false">The category</button><button aria-pressed="false">The product</button><button aria-pressed="false">The selection</button><button aria-pressed="false">Colour studies</button></div>
+<div class="gallery sales"><button type="button" class="view " aria-label="View Summer sale · 1"><img src="media/a9.webp" width="1081" height="1081" alt="Summer sale · 1" loading="lazy"></button><button type="button" class="view " aria-label="View Summer sale · 2"><img src="media/a10.webp" width="1081" height="1081" alt="Summer sale · 2" loading="lazy"></button><button type="button" class="view " aria-label="View Summer sale · 3"><img src="media/a15.webp" width="1081" height="1081" alt="Summer sale · 3" loading="lazy"></button></div>
+<p class="saletext">Outfits on a lawn introduce the sale through the idea of getting dressed for summer.</p>
+<div class="winter"><div><h3>Winter in motion.</h3><p>I wanted the winter banner to feel like browsing a rail. On a phone I could give each piece the full width for a moment, with the offer still in view.</p><button id="moving">Pause motion Ⅱ</button></div><div class="loops gallery"><button type="button" class="view " aria-label="View Winter sale · desktop animation"><img src="media/gif1.webp" width="1650" height="478" alt="Winter sale · desktop animation" loading="lazy"></button><button type="button" class="view " aria-label="View Winter sale · mobile animation"><img src="media/gif0.webp" width="1138" height="1138" alt="Winter sale · mobile animation" loading="lazy"></button></div></div>
+</div></section>
+<section id="gifting"><div class="holiday gap wrap">
+<div class="headline"><h2>A postcard in the parcel.</h2><p>A customer might spend a week choosing a present and only a few seconds opening the parcel. I wanted those seconds to feel like part of the campaign. The scalloped edge of the online gift guide gave me the outline of a postage stamp.</p></div>
+
+
+<div class="mailart"><div class="stationery"><div class="postbox"><button type="button" class="view " aria-label="View Christmas postcard · front"><img src="media/holiday0.webp" width="1600" height="1154" alt="Christmas postcard · front" loading="lazy"></button><div id="placed" role="group" aria-label="Move the selected stamp" hidden tabindex="0"><img src="media/sticker50.webp" width="511" height="420" alt="" loading="lazy"></div></div><div class="caption"><button id="flip">Turn the card ↻</button><button id="changeCard">See gift enclosure</button></div></div>
+<div class="stamptray"><div class="stamps"><button type="button" class="view " aria-label="View Christmas sticker · Tree on a truck"><img src="media/sticker50.webp" width="511" height="420" alt="Christmas sticker · Tree on a truck" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas sticker · Holiday postmark"><img src="media/sticker30.webp" width="511" height="567" alt="Christmas sticker · Holiday postmark" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas sticker · Reindeer"><img src="media/sticker20.webp" width="511" height="511" alt="Christmas sticker · Reindeer" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas sticker · Gift"><img src="media/sticker60.webp" width="511" height="451" alt="Christmas sticker · Gift" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas sticker · Delivery"><img src="media/sticker10.webp" width="681" height="454" alt="Christmas sticker · Delivery" loading="lazy"></button></div><div class="caption"><button id="sheets">View originals ↗</button><button id="remove" hidden>Remove stamp ×</button></div></div></div><p class="stamphelp" aria-live="polite">Choose a stamp to try it on the card.</p>
+</div>
+<div class="wrap gap stories">
+<div class="note"><h3>Three gift displays.</h3><p>Pale suede, black nylon and leather all had to stand out in the same narrow space. I changed the background for each and kept the price and saving in a fixed position.</p></div>
+<div class="gallery triptych"><button type="button" class="view " aria-label="View Christmas concept · 1"><img src="media/idea0.webp" width="1073" height="1907" alt="Christmas concept · 1" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas concept · 2"><img src="media/idea2.webp" width="1080" height="1920" alt="Christmas concept · 2" loading="lazy"></button><button type="button" class="view " aria-label="View Christmas concept · 3"><img src="media/idea5.webp" width="1080" height="1920" alt="Christmas concept · 3" loading="lazy"></button></div>
+</div></section>
+<section id="paper" class="wrap gap">
+<div class="headline"><h2>At number 12.</h2><p>The orange door on Bulevardul Unirii gave me something all those different labels had in common. I carried it onto the tag and the order card so there would still be a trace of the boutique in the parcel, even when the name on the garment belonged to somebody else.</p></div>
+<button type="button" class="view render" aria-label="View Order card and garment tag · presentation mockup"><img src="media/render0.webp" width="2300" height="1656" alt="Order card and garment tag · presentation mockup" loading="lazy"></button>
+<div class="caption"><span>Bulevardul Unirii 12, Bucharest</span><span>3D presentation study</span></div>
+<div class="printdesk"><div><h3>Keep the tag.</h3><p id="paperdesc">The front asks the customer to keep the seal attached. Care and return instructions fit on the reverse.</p>
+<div class="tabs" id="printTabs"><button aria-pressed="true">Tag</button><button aria-pressed="false">Order card</button><button aria-pressed="false">White</button><button aria-pressed="false">Orange</button><button aria-pressed="false">Warranty</button><button aria-pressed="false">Door sign</button><button aria-pressed="false">House rules</button></div></div>
+<div class="gallery printpieces"><button type="button" class="view " aria-label="View Garment tag · 1"><img src="media/tag0.webp" width="794" height="1225" alt="Garment tag · 1" loading="lazy"></button><button type="button" class="view " aria-label="View Garment tag · 2"><img src="media/tag1.webp" width="794" height="1225" alt="Garment tag · 2" loading="lazy"></button></div></div><div class="capParcel"><div class="headline"><h2>Wrapped at No. 12.</h2><p>I like that the shop gets the last word here. You choose a designer, order a gift and open an envelope from No. 12.</p></div><button type="button" class="view render" aria-label="View Christmas parcel · presentation mockup"><img src="media/render1.webp" width="2300" height="1656" alt="Christmas parcel · presentation mockup" loading="lazy"></button><div class="caption"><span>Christmas stationery</span><span>3D presentation study</span></div></div>
+</section></main>
+<footer class="dark wrap gap"><div><a href="mailto:barcacivladislav@gmail.com">Let’s work together ↗</a><small>barcacivladislav@gmail.com</small></div><button data-film-hover="" data-feature="Capodopera 12 · The Edit · 01:12" data-reel="/assets/capodopera-edit/film.mp4?v=189cf63a5e" aria-label="Play Capodopera with sound, 1 minute 12 seconds" class="play"><span class="disc">▶</span> Replay the film</button>
+<div class="caption"><span>Vladislav Barcaci &nbsp; / &nbsp; Capodopera 12</span><a href="#cover">Back to cover ↑</a></div></footer><a class="next" style="--nextbg:#ffb8d8;--nextfg:#211520" href="/work/sope/edition/"><div><span>Next project</span><h3>SOPE <svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.6" viewBox="0 0 32 22" width="32"><path d="M0 11H30 M20 1L30 11L20 21"></path></svg></h3></div><div class="nextrail"><span><img src="/assets/folio26/art/3-p26.webp" loading="lazy" alt="" style="object-position:50% 27%"></span><span><img src="/assets/folio26/art/cover3.webp" loading="lazy" alt="" style="object-position:50% 50%"></span><span><img src="/assets/folio26/art/3-p27.webp" loading="lazy" alt="" style="object-position:50% 50%"></span></div></a>
+<dialog id="menu"><div class="dialogtop"><span>Capodopera 12</span><button class="close">Close ×</button></div><div class="menuinner"><nav><a href="#shop" data-photo="home7">The storefront</a>
+<a href="#letters" data-photo="top46">The inbox</a>
+<a href="#friday" data-photo="top27">Black Friday</a>
+<a href="#styling" data-photo="w2">The crop</a>
+<a href="#studio" data-photo="m4">On set</a>
+<a href="#campaigns" data-photo="sep0">The campaigns</a>
+<a href="#gifting" data-photo="render1">Christmas</a>
+<a href="#paper" data-photo="render0">At the boutique</a></nav><div><img src="media/home7.webp" width="2400" height="1500" alt="" loading="lazy"></div></div></dialog>
+<dialog id="light"><div class="dialogtop"><span id="label"></span><button id="prev" aria-label="Previous artwork">←</button><button id="next" aria-label="Next artwork">→</button><button class="close">Close ×</button></div><div id="viewer" tabindex="0"></div></dialog>
+<script>const $=q=>document.querySelector(q),all=q=>[...document.querySelectorAll(q)],sharedAssets={"a23.webp":"/assets/folio26/mail/capodopera17-0.webp","a71.webp":"/assets/folio26/art/2-a71.webp","home13.webp":"/assets/folio26/art/2-home13.webp","sep0.webp":"/assets/folio26/art/2-sep0.webp","a35.webp":"/assets/folio26/mail/capodopera0-0.webp","a36.webp":"/assets/folio26/mail/capodopera1-0.webp","a47.webp":"/assets/folio26/mail/capodopera10-0.webp","a39.webp":"/assets/folio26/mail/capodopera11-0.webp","a41.webp":"/assets/folio26/mail/capodopera12-0.webp","a40.webp":"/assets/folio26/mail/capodopera13-0.webp","a42.webp":"/assets/folio26/mail/capodopera14-0.webp","a43.webp":"/assets/folio26/mail/capodopera15-0.webp","a38.webp":"/assets/folio26/mail/capodopera16-0.webp","a27.webp":"/assets/folio26/mail/capodopera18-0.webp","a28.webp":"/assets/folio26/mail/capodopera19-0.webp","a32.webp":"/assets/folio26/mail/capodopera2-0.webp","a29.webp":"/assets/folio26/mail/capodopera20-0.webp","a24.webp":"/assets/folio26/mail/capodopera21-0.webp","a25.webp":"/assets/folio26/mail/capodopera22-0.webp","a30.webp":"/assets/folio26/mail/capodopera23-0.webp","a26.webp":"/assets/folio26/mail/capodopera24-0.webp","a33.webp":"/assets/folio26/mail/capodopera3-0.webp","a31.webp":"/assets/folio26/mail/capodopera4-0.webp","a37.webp":"/assets/folio26/mail/capodopera5-0.webp","a34.webp":"/assets/folio26/mail/capodopera6-0.webp","a46.webp":"/assets/folio26/mail/capodopera7-0.webp","a45.webp":"/assets/folio26/mail/capodopera8-0.webp","a44.webp":"/assets/folio26/mail/capodopera9-0.webp"},media=n=>sharedAssets[n]||'media/'+n,src=k=>media(k+'.webp'),sizes={"a0": [1230, 1230], "a1": [1230, 1230], "a10": [1081, 1081], "a11": [1081, 1081], "a12": [1081, 1081], "a13": [1081, 1081], "a14": [1081, 1081], "a15": [1081, 1081], "a16": [1081, 1081], "a17": [1081, 1081], "a18": [1081, 1081], "a19": [1081, 1081], "a2": [1230, 1230], "a20": [1081, 1081], "a21": [1081, 1081], "a22": [1081, 1081], "a23": [920, 4454], "a24": [920, 8737], "a25": [920, 4921], "a26": [920, 3827], "a27": [920, 7743], "a28": [920, 9680], "a29": [920, 9295], "a3": [1230, 1230], "a30": [920, 2571], "a31": [920, 5345], "a32": [920, 7538], "a33": [920, 7569], "a34": [920, 1950], "a35": [920, 6544], "a36": [920, 6222], "a37": [920, 2905], "a38": [920, 5053], "a39": [920, 11729], "a4": [1230, 1230], "a40": [920, 5030], "a41": [920, 8927], "a42": [920, 9521], "a43": [920, 8201], "a44": [920, 6993], "a45": [920, 6852], "a46": [920, 8214], "a47": [920, 9590], "a48": [2100, 1181], "a49": [2100, 1181], "a5": [1081, 1081], "a50": [2100, 637], "a51": [2100, 637], "a52": [2100, 637], "a53": [2100, 1181], "a54": [2100, 637], "a55": [2100, 637], "a56": [2100, 1181], "a57": [2100, 637], "a58": [2100, 637], "a59": [1230, 1462], "a6": [1081, 1081], "a60": [1230, 1462], "a61": [1230, 1462], "a62": [1230, 2126], "a63": [1230, 2126], "a64": [1230, 2126], "a65": [1230, 1462], "a66": [1230, 1462], "a67": [1230, 2126], "a68": [1230, 1462], "a69": [1230, 1462], "a7": [1081, 1081], "a70": [2100, 8577], "a71": [780, 13712], "a72": [2100, 6504], "a73": [780, 9389], "a74": [2100, 5164], "a75": [780, 8957], "a8": [1081, 1081], "a9": [1081, 1081], "cert0": [1125, 1600], "cert1": [1125, 1600], "door0": [1509, 976], "fw1": [1880, 544], "fw2": [1880, 544], "fw3": [1880, 544], "fw4": [1880, 544], "fw5": [1880, 544], "gif0": [1138, 1138], "gif1": [1650, 478], "holiday0": [1600, 1154], "holiday1": [1600, 1154], "home0": [1170, 1170], "home1": [2400, 1500], "home10": [2400, 1500], "home11": [1170, 2106], "home12": [1170, 2106], "home13": [1170, 2106], "home14": [2160, 2160], "home15": [2400, 1500], "home16": [1170, 2106], "home2": [2400, 1500], "home3": [2400, 1500], "home4": [1170, 2106], "home5": [1170, 2106], "home6": [1170, 2106], "home7": [2400, 1500], "home8": [2160, 2160], "home9": [1170, 1170], "idea0": [1073, 1907], "idea2": [1080, 1920], "idea5": [1080, 1920], "leaf0": [1600, 1119], "leaf1": [1600, 1119], "m0": [1880, 914], "m1": [1170, 1935], "m10": [1080, 1080], "m11": [1080, 1080], "m2": [1880, 914], "m3": [1880, 1880], "m4": [1170, 1935], "m5": [1880, 914], "m6": [1880, 1880], "m7": [1170, 1935], "m8": [1880, 914], "m9": [1170, 1935], "plain0": [1600, 1154], "plain1": [1600, 1154], "render0": [2300, 1656], "render1": [2300, 1656], "rules0": [1132, 1600], "sep0": [1080, 1920], "sep2": [960, 1200], "sep3": [1200, 1200], "sep4": [1200, 628], "shoot0": [1300, 975], "shoot11": [1300, 1733], "shoot15": [1300, 975], "shoot19": [1300, 975], "shoot24": [1300, 1733], "shoot28": [1300, 975], "shoot33": [1300, 1733], "shoot38": [1300, 975], "shoot43": [1300, 1733], "shoot47": [1300, 975], "shoot5": [1300, 975], "shoot51": [1300, 1733], "shoot55": [1300, 975], "shoot59": [1300, 975], "shoot64": [1300, 975], "shoot69": [1300, 1733], "shoot75": [1300, 1733], "shoot79": [1300, 1733], "shoot84": [1300, 975], "shoot89": [1300, 975], "shoot94": [1300, 1733], "shoot99": [1300, 1733], "sticker10": [681, 454], "sticker20": [511, 511], "sticker30": [511, 567], "sticker50": [511, 420], "sticker60": [511, 451], "tag0": [794, 1225], "tag1": [794, 1225], "thanks0": [1600, 1050], "thanks1": [1600, 1050], "thanks2": [1600, 1050], "thanks3": [1600, 1050], "thanks4": [1600, 1050], "top23": [624, 1073], "top24": [624, 1073], "top25": [624, 1073], "top26": [624, 1073], "top27": [624, 1073], "top28": [624, 1073], "top29": [624, 1073], "top30": [624, 1073], "top31": [624, 1073], "top32": [624, 1073], "top33": [624, 1073], "top34": [624, 1073], "top35": [624, 1073], "top36": [624, 1073], "top37": [624, 1073], "top38": [624, 1073], "top39": [624, 1074], "top40": [624, 1073], "top41": [624, 1074], "top42": [624, 1073], "top43": [624, 1073], "top44": [624, 1073], "top45": [624, 1073], "top46": [624, 1073], "top47": [624, 1074], "w0": [1880, 914], "w1": [1880, 914], "w10": [1170, 1935], "w2": [1880, 1880], "w3": [1170, 1170], "w4": [1170, 1935], "w5": [1880, 914], "w7": [1170, 1170], "w9": [1170, 1935]}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,touch=matchMedia('(hover: none)').matches
+function setImage(im,k,text){
+ im.src=src(k);[im.width,im.height]=sizes[k];if(text)im.alt=text
+}
+function animate(el,frames,d=490,delay=0){
+ if(!reduce)return el.animate(frames,{duration:d,easing:'cubic-bezier(.15,.65,.25,1)',fill:'backwards',delay})
+}
+function blink(el){animate(el,[{opacity:.42},{opacity:1}])}
+function select(items,active){items.forEach((b,j)=>b.setAttribute('aria-pressed',j===active))}
+function tabs(q,fn){const buttons=all(q+' button');buttons.forEach((b,i)=>b.onclick=()=>{select(buttons,i);fn(i,b.textContent.trim())})}
+function swap(target,list,title){
+ const el=$(target),names=list.split(' ')
+ ;[...el.querySelectorAll('.view')].forEach((btn,i)=>{
+  btn.hidden=!names[i];if(btn.hidden)return
+  const label=title+(names.length>1?' · '+(i+1):'')
+  setImage(btn.querySelector('img'),names[i],label);btn.setAttribute('aria-label','View '+label)
+ })
+ el.scrollLeft=0;blink(el)
+}
+const light=$('#light'),reader=$('#viewer'),menu=$('#menu')
+let stepper=null
+$('#contents').onclick=()=>menu.showModal()
+all('.close').forEach(el=>el.onclick=()=>el.closest('dialog').close())
+all('nav a').forEach(link=>{
+ link.onclick=()=>menu.close()
+ link.onfocus=link.onmouseenter=()=>{if(innerWidth>700){setImage($('.menuinner img'),link.dataset.photo);blink($('.menuinner img'))}}
+})
+function show(content,title,cls,move=null){
+ reader.className=cls;$('#label').textContent=title
+ reader.replaceChildren(content);stepper=move
+ $('#prev').hidden=$('#next').hidden=!move
+ if(!light.open){light.showModal();$('#light .close').focus({preventScroll:true})}
+ reader.scrollTo(0,0)
+}
+light.onclose=()=>{reader.querySelector('video')?.pause();reader.replaceChildren();stepper=null}
+$('#prev').onclick=()=>stepper?.(-1);$('#next').onclick=()=>stepper?.(1)
+light.onkeydown=e=>{
+ if(stepper&&['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();stepper(e.key==='ArrowRight'?1:-1)}
+ if(stepper&&['PageUp','PageDown','Home','End','ArrowDown','ArrowUp'].includes(e.key))reader.focus({preventScroll:true})
+}
+function gallery(items,i=0,mode='fit'){
+ i=(i+items.length)%items.length
+ const item=items[i],im=new Image()
+ im.alt=item.alt;im.src=item.src
+ if(mode!=='email')im.onclick=e=>{
+  const zoom=reader.className!=='zoom',x=e.offsetX/im.clientWidth,y=e.offsetY/im.clientHeight
+  reader.className=zoom?'zoom':mode;reader.scrollTo(im.offsetWidth*x-reader.clientWidth*.5,im.offsetHeight*y-reader.clientHeight*.5)
+ }
+ show(im,item.alt,mode,items.length>1?d=>gallery(items,i+d,mode):null)
+}
+function swipe(el,cb){
+ let x,y
+ el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
+ el.addEventListener('touchend',e=>{const a=e.changedTouches[0].clientX-x,b=e.changedTouches[0].clientY-y;if(Math.abs(a)>55&&Math.abs(a)>Math.abs(b)*1.6)cb(a<0?1:-1)},{passive:true})
+}
+swipe(reader,n=>{if(reader.className==='fit')stepper?.(n)})
+all('.view').forEach(el=>el.onclick=()=>{
+ const parent=el.closest('.gallery'),im=el.querySelector('img')
+ const pics=parent?[...parent.querySelectorAll('.view:not([hidden]) img')]:[im]
+ gallery(pics,pics.indexOf(im))
+})
+all('.play').forEach(btn=>btn.onclick=()=>{
+ const v=document.createElement('video');v.src=document.querySelector('[data-feature]').dataset.reel;v.playsInline=true;v.controls=true;v.poster=src('home1');v.volume=1
+ show(v,'Capodopera 12 · Film','film');v.play().catch(()=>{})
+})
+const desk=$('#monitor'),phone=$('#mobile'),seek=$('#seek'),tour=$('#tour'),stage=$('.devices')
+const tours=[
+ [
+ ['The window',0,0,'The homepage opens in the studio, with a choice of two collections.'],
+ ['New arrivals',.68,2.01,'The white Santoni loafer is one of the first pieces on both screens. Open its product page to see how the detail view works.'],
+ ['86 brands',1.22,3.54,'A row of familiar names offers a shortcut into the full directory.'],
+ ['Collections',1.45,4.52,'Two portraits replace the product grid. On mobile the pair reads vertically.'],
+ ['Store finder',1.98,6.54,'Address, directions and a call button take the shopper from the site to a boutique.'],
+ ['Editorial',3,11.87,'An editorial strip closes the homepage. On a phone one story gets the width of the screen.'],
+ ['Footer',4.09,17.58,'The service links sit together above the footer.']
+ ],
+ [
+ ['Collection',0,0,'A close-up of the print on a Represent T-shirt introduces the collection.'],
+ ['New pieces',.37,1.56,'Outerwear fills the first row. The same selection can be browsed two pieces at a time on mobile.'],
+ ['Featured looks',1.0,3.38,'The two photographs give the eye a break between rows of products.'],
+ ['Categories',1.49,5.25,'One piece stands for each category, from caps to footwear.'],
+ ['Favourites',1.87,6.13,'The next selection mixes categories so the shopper can start putting an outfit together.'],
+ ['Footer',3.1,12.04,'Shipping, returns and ways to get in touch follow the last row of products.']
+ ],
+ [
+ ['Product',0,0,'The same white Santoni loafer from the homepage now has room for four views.'],
+ ['Ordering',.13,1.03,'On a phone, the size selector, price and order button sit together beneath the photograph.'],
+ ['Materials',.69,3.14,'The description and composition sit below the buying controls so they can be read separately.'],
+ ['More from Santoni',1.19,5.37,'A row of shoes from the same label keeps the next choice close to the original one.'],
+ ['Footer',2.45,11.48,'The last screen brings the reader back to customer service and navigation.']
+ ]
+]
+let webTab=0,webStop=-1,at=0,playing=0
+function mark(i){
+ if(webStop===i)return
+ webStop=i
+ const rows=tours[webTab]
+ select(all('#landmarks button'),i)
+ $('#webdesc').textContent=rows[i][3]
+ if(!webTab&&i===1){
+  const btn=document.createElement('button');btn.textContent='See the Santoni page ↗';btn.onclick=()=>{all('#shopTabs button')[2].click();stage.scrollIntoView({block:'center'})}
+  $('#webdesc').append(btn)
+ }
+}
+function makeStops(){
+ const bar=$('#landmarks');bar.replaceChildren();webStop=-1
+ const rows=tours[webTab]
+ rows.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v[0];b.onclick=()=>{stop();scrollBoth(i/(rows.length-1),true)};bar.append(b)})
+ mark(0)
+}
+function target(el,row){
+ return Math.max(0,Math.min(row[el===desk?1:2]*el.clientWidth,el.scrollHeight-el.clientHeight))
+}
+function scrollBoth(r,smooth=false){
+ const rows=tours[webTab];at=Math.min(1,Math.max(0,r));seek.value=at*1000
+ const f=at*(rows.length-1),j=Math.floor(f),p=f-j
+ mark(Math.round(f))
+ for(const el of [desk,phone]){
+  if(!el.clientWidth)continue
+  const to=target(el,rows[j])*(1-p)+p*target(el,rows[j+1]||rows[j])
+  el.scrollTo({top:to,behavior:smooth&&!reduce?'smooth':'instant'})
+ }
+}
+function stop(){cancelAnimationFrame(playing);playing=0;tour.textContent='Play tour ▷'}
+makeStops()
+tabs('#shopTabs',(i,title)=>{
+ stop()
+ ;[desk,phone].forEach((el,j)=>setImage(el.firstElementChild,'a'+(70+2*i+j),title+(j?' · mobile':' · desktop')))
+ webTab=i;makeStops();scrollBoth(0);blink(stage)
+})
+$('#begin').onclick=()=>{stop();scrollBoth(0,true)}
+$('#device').onclick=e=>{stop();e.target.textContent=stage.classList.toggle('wide')?'Mobile':'Desktop';scrollBoth(at)}
+$('#readsite').onclick=()=>{stop();gallery([(desk.clientWidth?desk:phone).firstElementChild],0,desk.clientWidth?'page':'email')}
+seek.oninput=()=>{stop();scrollBoth(seek.value/1000)}
+let manual=null
+for(const el of [desk,phone]){
+ for(const e of ['touchstart','pointerdown','wheel','keydown'])el.addEventListener(e,()=>{manual=el;stop()},{passive:true})
+ el.onscroll=()=>{
+  if(playing||el!==manual||!el.clientWidth)return
+  const rows=tours[webTab],y=el.scrollTop
+  const i=rows.findIndex(row=>target(el,row)>=y)
+  let f=0
+  if(i<0)f=rows.length-1
+  else if(i>0){
+   const a=target(el,rows[i-1])
+   f=i-1+Math.min(1,(y-a)/Math.max(1,target(el,rows[i])-a))
+  }
+  at=f/(rows.length-1);seek.value=at*1000;mark(Math.round(f))
+ }
+}
+for(const button of all('#shop button,#seek'))button.addEventListener('pointerdown',()=>{manual=null})
+$('#landmarks').addEventListener('click',()=>manual=null,true)
+tour.onclick=()=>{
+ if(playing)return stop()
+ if(at>.99)scrollBoth(0)
+ const max=tours[webTab].length-1,initial=at*max,time=performance.now()
+ tour.textContent='Pause Ⅱ'
+ function tick(now){
+  if(document.hidden||light.open||menu.open)return stop()
+  const t=(now-time)/3150+initial,p=Math.min(1,(t%1)*2.1)
+  scrollBoth((Math.floor(t)+p*p*(3-2*p))/max)
+  if(at<1)playing=requestAnimationFrame(tick);else stop()
+ }
+ playing=requestAnimationFrame(tick)
+}
+new IntersectionObserver(es=>{if(!es[0].isIntersecting)stop()}).observe(stage)
+addEventListener('resize',()=>{manual=null;scrollBoth(at)})
+
+const raw=['home3 home4','w0 w9','w1 w10','m5 m4','home10 home11','m2 m9','home1 home13','m8 m7','home15 home16']
+let chosen=0
+const cropHeadline=$('#styling h2'),cropNote=$('#styling p')
+const firstHeadline=cropHeadline.innerHTML, firstNote=cropNote.textContent
+tabs('#crops',(i,t)=>{
+ if(i){cropHeadline.textContent=t;cropNote.textContent='I chose a second frame for the phone banner. Open both source photographs to compare the framing before the type went in.'}
+ else{cropHeadline.innerHTML=firstHeadline;cropNote.textContent=firstNote}
+ chosen=i;swap('.capSource',raw[i].split(' ')[0],t+' · source photograph');swap('.crops',['a49 a64','a52 a61','a51 a60','a50 a59','a56 a67','a58 a69','a53 a62','a57 a68','a48 a63'][i],t)
+})
+$('#raw').onclick=()=>gallery(raw[chosen].split(' ').map((k,j)=>({src:src(k),alt:'Source photography · '+(j?'mobile':'desktop')})))
+const proofs=all('.proofgrid button'),shot=$('.chosen img')
+let current=proofs.findIndex(b=>b.getAttribute('aria-pressed')==='true')
+function choose(i){
+ current=(i+proofs.length)%proofs.length;const button=proofs[current]
+ select(proofs,current);shot.src=button.querySelector('img').src;shot.alt=$('#frame').textContent=button.getAttribute('aria-label')
+ blink(shot);const row=$('.proofgrid');if(row.scrollWidth>row.clientWidth+3)row.scrollLeft+=button.getBoundingClientRect().left-row.getBoundingClientRect().left-row.clientWidth/2+button.offsetWidth/2
+}
+const frames=proofs.map(e=>({src:e.firstElementChild.src,alt:e.getAttribute('aria-label')+' · Studio proof'}))
+proofs.forEach((b,i)=>b.onclick=()=>choose(i))
+$('.chosen .view').onclick=()=>gallery(frames,current)
+$('#shotPrev').onclick=()=>choose(current-1);$('#shotNext').onclick=()=>choose(current+1)
+swipe($('.chosen'),d=>choose(current+d))
+function flip(selector,key,title){
+ const el=$(selector)
+ setImage(el.querySelector('img'),key,title);el.setAttribute('aria-label','View '+title)
+ animate(el,[{transform:'perspective(900px) rotateY(-76deg)'},{transform:'perspective(900px) rotateY(0deg)'}],560)
+}
+let leaf=0,card=0,side=0
+$('#turnleaf').onclick=()=>{leaf=1-leaf;flip('.septfloor>div .view','leaf'+leaf,leaf?'September leaflet · message':'September leaflet · cover')}
+$('#flip').onclick=()=>{clearStamp();side=1-side;flip('.stationery .view',(card?'plain':'holiday')+side,'Christmas card · '+(side?'back':'front'))}
+$('#changeCard').onclick=e=>{clearStamp();card=1-card;side=0;flip('.stationery .view',card?'plain0':'holiday0',card?'Gift enclosure':'Christmas postcard');e.target.textContent=card?'See postcard':'See gift enclosure'}
+tabs('#autumnTabs',(i,title)=>swap('.autumn',['fw1 a2','fw3 a3','fw4 a0','fw5 a1','fw2 a4'][i],title))
+tabs('#saleTabs',(i,title)=>{
+ swap('.sales',['a9 a10 a15','a13 a14 a12','a5 a6 a8','a18 a19 a20','a16 a17 a22'][i],title)
+ $('.saletext').textContent=['Outfits on a lawn introduce the sale through the idea of getting dressed for summer.','A T-shirt on a line and sneakers against the sky give each category its own invitation.','A single piece carries the designer’s name, the discount and the price.','A bag, a T-shirt or a range of sneakers. Plain backgrounds make the remaining choices easy to compare.','A change from warm brown to cool blue picks up the colour of the garment. The final shoe stands on its own.'][i]
+})
+let paused=reduce
+function gifs(){all('.loops img').forEach((im,i)=>im.src=media('gif'+(1-i)+(paused?'.webp':'.gif')));$('#moving').textContent=paused?'Play motion ▷':'Pause motion Ⅱ'}
+$('#moving').onclick=()=>{paused=!paused;gifs()};gifs()
+tabs('#printTabs',(i,title)=>{
+ swap('.printpieces',['tag0 tag1','thanks0 thanks1','thanks2 thanks1','thanks3 thanks4','cert0 cert1','door0','rules0'][i],title)
+ $('.printdesk h3').textContent=['Keep the tag.','A word of thanks.','A white card.','An orange card.','After the sale.','Ring the bell.','Inside the shop.'][i]
+ $('#paperdesc').textContent=['The front asks the customer to keep the seal attached. Care and return instructions fit on the reverse.','A quiet front gives way to a note of thanks and two QR codes that lead back into the collections.','The white version repeats the print treatment on the garment tag. Two QR codes share a panel on the back.','On this version, orange fills the face of the card. The frame switches to black and the lettering to white.','Two sides separate warranty information from the symbols and instructions for garment care.','One oversized arrow does most of the work. The line above it explains how to reach the team inside.','A smaller illustration of the storefront anchors the opening hours and membership information.'][i]
+})
+
+
+const archives=all('.shelf'),mailer=$('.fridaymail .mail')
+const mailData=archives.map(el=>[...el.querySelectorAll('.mail')].map(btn=>({src:src('a'+btn.dataset.mail),alt:btn.lastElementChild.firstChild.textContent,id:btn.dataset.mail})))
+function readMail(btn){
+ if(btn.closest('.capFocus')){
+  const picks=all('.capFocus .mail').map(b=>mailData.flat().find(x=>x.id===b.dataset.mail))
+  gallery(picks,picks.findIndex(x=>x.id===btn.dataset.mail),'email');return
+ }
+ const g=btn===mailer?3:archives.indexOf(btn.closest('.shelf')),list=mailData[g]
+ gallery(list,list.findIndex(x=>x.id===btn.dataset.mail),'email')
+}
+if(touch)all('.hoverhint').forEach(el=>el.textContent='Tap an email to read in full.')
+const resets=new Map()
+all('.mail').forEach(btn=>{
+ const area=btn.firstElementChild,im=area.firstElementChild
+ let offset=0,delay,frame,entered,active=false
+ function halt(){clearTimeout(delay);cancelAnimationFrame(frame)}
+ function set(y){
+  const limit=im.offsetHeight-area.clientHeight
+  offset=Math.max(0,Math.min(limit,y));im.style.transform='translateY(-'+offset+'px)'
+  return offset<limit
+ }
+ function reset(){
+  halt();active=false
+  im.style.transition=reduce?'none':'transform .58s cubic-bezier(.16,.76,.27,1)'
+  set(0)
+ }
+ resets.set(btn,reset)
+ function load(){
+  const target='a'+btn.dataset.mail
+  if(im.src!==src(target)){im.loading='eager';setImage(im,target)}
+ }
+ btn.onmouseenter=()=>{
+  if(touch)return
+  entered=performance.now();halt();active=true;load()
+  if(reduce)return
+  delay=setTimeout(async()=>{
+   await im.decode().catch(()=>null)
+   if(!active)return
+   let last=performance.now()
+   im.style.transition='none'
+   function move(now){
+    if(light.open||menu.open||!active)return
+    let d=Math.min(60,now-last);last=now
+    if(set(offset+.099*d))frame=requestAnimationFrame(move)
+   }
+   frame=requestAnimationFrame(move)
+  },350)
+ }
+ btn.onmouseleave=reset
+ area.addEventListener('wheel',e=>{
+  if(e.ctrlKey||!e.deltaY||Math.abs(e.deltaX)>Math.abs(e.deltaY)||performance.now()-entered<320)return
+  halt();active=false;load()
+  if((e.deltaY<0&&offset<=0)||(e.deltaY>0&&offset>=im.offsetHeight-area.clientHeight-1))return
+  e.preventDefault();im.style.transition='none';set(offset+e.deltaY*(e.deltaMode===1?20:1))
+ },{passive:false})
+ btn.onclick=()=>{reset();readMail(btn)}
+})
+tabs('.timing',(i,t)=>{
+ const id=[23,27,28,25,30,26][i]
+ resets.get(mailer)();mailer.dataset.mail=id;setImage(mailer.querySelector('img'),'top'+id)
+ mailer.lastElementChild.firstChild.textContent=['Early access','Opening day','Hottest sellers','The cap offer','Last chance','Until next time'][i]
+ $('.intent h3').textContent=['Start the clock.','Open the doors.','Narrow the choice.','A cap with the order.','Name the deadline.','Leave the door open.'][i]
+ $('.intent p').textContent=['The 72-hour line gets almost all the space above the fold. Below it, a grid of familiar designer names hints at what’s coming.','The jacket becomes the first thing you see. Farther down, a simple two-column layout lets the reader move from the event to an individual piece.','The grid takes over the opening. A selection of popular styles gives returning readers a different way to browse the sale.','A Dsquared2 cap becomes the hero. The 3,000 RON basket threshold sits directly above the image, with qualifying ideas underneath.','In the final hours the percentage takes the place of a product photograph. There is one clear reason to open the store now.','The closing email slows down. A short goodbye leads into a small selection of pieces and an invitation to see new arrivals.'][i]
+ blink($('.fridaymail'));blink($('.intent'))
+})
+$('#allfriday').onclick=()=>gallery(mailData[3],0,'email')
+tabs('#mailTabs',(i)=>{
+ archives.forEach((shelf,j)=>{shelf.hidden=j!==i})
+ const active=archives[i];active.firstElementChild.scrollLeft=0;blink(active)
+ $('#mailcopy').textContent=['A delivery deadline, a guide for choosing and a gift card for late shoppers.','A spotlight, a curtain and a box of chocolates give the four February sends a common setting.','Between sales, the product edit does the work. Matching sets pair the clothes on a model with the pieces laid out separately.','Eight openings from the November campaign, from early access through the closing email.'][i]
+})
+
+
+
+const stamp=$('#placed'),tray=all('.stamps .view'),board=$('.postbox')
+let stampX=0,stampY=0
+function clearStamp(){
+ stamp.hidden=$('#remove').hidden=true
+ select(tray,-1);$('.stamphelp').textContent='Choose a stamp to try it on the card.'
+}
+function place(x,y){
+ stampX=Math.max(14,Math.min(x,86));stampY=Math.max(21,Math.min(y,79))
+ stamp.style.left=stampX+'%';stamp.style.top=stampY+'%'
+}
+tray.forEach((btn,i)=>{
+ const im=btn.querySelector('img')
+ btn.setAttribute('aria-label','Place '+im.alt);btn.setAttribute('aria-pressed','false')
+ btn.onclick=()=>{
+  const wasHidden=stamp.hidden
+  select(tray,i);stamp.hidden=$('#remove').hidden=false
+  stamp.dataset.shape=i
+  const mark=stamp.firstElementChild
+  mark.src=im.src;mark.width=im.width;mark.height=im.height;mark.alt=im.alt
+  if(wasHidden)place(82,25)
+  animate(mark,[{scale:1.5,opacity:.2},{scale:1,opacity:1}],330)
+  $('.stamphelp').textContent='Drag the stamp or use the arrow keys to position it. Open the card to see the original.'
+ }
+})
+$('#remove').onclick=clearStamp
+$('#sheets').onclick=()=>gallery(all('.stamps img'))
+let drag=null
+stamp.onpointerdown=e=>{
+ e.preventDefault();stamp.focus({preventScroll:true});stamp.setPointerCapture(e.pointerId)
+ drag={x:e.clientX,y:e.clientY,u:stampX,v:stampY}
+}
+stamp.onpointermove=e=>{
+ if(!drag||!stamp.hasPointerCapture(e.pointerId))return
+ const shape=getComputedStyle($('.stationery')).rotate
+ const angle=(parseFloat(shape)||0)*Math.PI/180
+ const x=e.clientX-drag.x,y=e.clientY-drag.y
+ place(drag.u+100*(x*Math.cos(angle)+y*Math.sin(angle))/board.offsetWidth,drag.v+100*(y*Math.cos(angle)-x*Math.sin(angle))/board.offsetHeight)
+}
+stamp.onlostpointercapture=()=>drag=null
+stamp.onkeydown=e=>{
+ let vec={ArrowUp:[0,-3],ArrowRight:[3,0],ArrowLeft:[-3,0],ArrowDown:[0,3]}[e.key]
+ if(vec){e.preventDefault();place(stampX+vec[0],stampY+vec[1])}
+ if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();clearStamp()}
+}
+
+</script><script defer src="/assets/motion26/seek.js?v=d5f81bb2a8"></script><script src="/assets/selection26/trail.js?v=cef791960" defer></script><script src="/assets/frame26/frame.js?v=3e42d5638" defer></script></body></html>

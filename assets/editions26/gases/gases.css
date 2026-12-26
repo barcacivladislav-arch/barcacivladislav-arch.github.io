@@ -1,0 +1,207 @@
+/* Intergasses • catalogue and handoff */
+.vbProject.vb7.case main :is(.igSection,.igBrief):not(#top){
+ --edge:5.25vw;--ink:#071c2a;--blue:#9ec5e5;--paper:#f4f7f9;--copy:clamp(16px,1.31vw,30px);--note:clamp(14px,1.07vw,23px);
+ color:var(--ink);background:var(--paper);margin:0;padding:0;max-width:none;isolation:isolate;
+ font:400 var(--copy)/1.44 Geist,Arial,sans-serif;letter-spacing:-.028em;overflow:clip
+}
+.vb7 :is(.igSection,.igBrief) *{min-width:0}
+.vb7 :is(.igSection,.igBrief) [hidden]{display:none!important}
+.vb7 :is(.igSection,.igBrief) :is(h2,h3){font:400 6.65vw/.95 Space,Arial,sans-serif;letter-spacing:-.079em;text-transform:none;text-wrap:initial;color:inherit;margin:0 0 0 -.044em}
+.vb7 :is(.igSection,.igBrief) h3{font-size:4.05vw;line-height:1;letter-spacing:-.061em}
+.vb7 :is(.igSection,.igBrief) p{max-width:39ch;margin:0;letter-spacing:inherit;text-wrap:pretty;font:inherit}
+.vb7 :is(.igSection,.igBrief) small,.vb7 .igSection .igFine{font:500 var(--note)/1.36 Geist,Arial,sans-serif;letter-spacing:-.018em;display:block}
+.vb7 :is(.igSection,.igBrief) small{margin-bottom:2vw}
+.vb7 .igSection :is(button,input){cursor:pointer;min-height:44px;color:inherit;font:inherit;letter-spacing:inherit;touch-action:manipulation}
+.vb7 :is(.igSection,.igBrief) :is(button,input,a):focus-visible{outline:3px solid #209cf5;outline-offset:3px}
+.vb7 :is(.igSection,.igBrief) .igZoom:focus-visible{outline-offset:-5px}
+.vb7 :is(.igSection,.igBrief) img{display:block;width:100%;height:auto;max-height:none;max-width:none}
+.vb7 :is(.igSection,.igBrief) .igZoom{display:block;position:relative;cursor:zoom-in;overflow:hidden;padding:0;margin:0;width:100%;color:inherit}
+.vb7 .igSection :is(.igPhoto,.igCoda) .igZoom::after,.vb7 .igSection :is(.igDetail,.igDesktop)::after{
+ content:'↗';position:absolute;bottom:1.55vw;right:1.55vw;display:grid;place-items:center;
+ color:white;background:#071c2a;border-radius:50%;width:clamp(38px,3.8vw,72px);aspect-ratio:1;font-size:clamp(19px,1.99vw,44px);
+ transition:transform .28s
+}
+.vb7 .igSection .igZoom:hover::after{transform:rotate(12deg) scale(1.09)}
+.vb7 .igSection .igIntro{display:grid;grid-template-columns:1.43fr 1fr;gap:4vw;align-items:end;padding:7.7vw var(--edge) 4vw}
+.vb7 .igSection .igIntro p{max-width:42ch;padding-bottom:.25vw}
+.vb7 .igSection .igTabs{display:flex;align-items:center;gap:2.1vw;font:500 var(--copy)/1.3 Geist,Arial,sans-serif;letter-spacing:-.028em}
+.vb7 .igSection .igTabs button{position:relative;min-height:46px;padding:0;opacity:.67;transition:opacity .25s}
+.vb7 .igSection .igTabs button::after{position:absolute;bottom:3px;left:0;right:0;height:2px;content:'';background:currentColor;transition:transform .25s;transform:scaleX(0);transform-origin:left}
+.vb7 .igSection .igTabs button:is([aria-pressed=true],:hover){opacity:1}
+.vb7 .igSection .igTabs button[aria-pressed=true]::after{transform:none}
+.vbProject.vb7.case main #context.igBrief{display:grid;align-items:center;position:relative;background:#d7e9f2;min-height:45vw}
+.vb7 #context.igBrief>div{padding:5vw 0 5vw var(--edge);position:relative;pointer-events:none}
+.vb7 .igBrief>div>*{pointer-events:auto;width:fit-content}
+.vb7 #context.igBrief h2{font-size:6.25vw}
+.vb7 #context.igBrief p{margin:2.4vw 0 4.1vw;width:34vw}
+.vb7 #context.igBrief small:last-child{margin:0}
+.vb7 #context.igBrief .igZoom{position:absolute;inset:0 0 0 auto;height:100%;width:64%;mask-image:linear-gradient(to right,transparent,#000 22%)}
+.vb7 #context.igBrief img{height:100%;object-fit:cover}
+.vb7 .igRoute{position:relative;background:#060809;color:#fff;display:flex;align-items:center;min-height:53vw;overflow:hidden}
+.vb7 .igRouteText{position:relative;padding:5.8vw 0 5.8vw var(--edge);pointer-events:none}
+.vb7 .igRouteText>*{pointer-events:auto;width:fit-content}
+.vb7 .igRouteText small{color:#abd8fc}
+.vb7 .igRoute .igRouteText h2{font-size:5.42vw}
+.vb7 .igRouteText p{width:29vw;max-width:38ch;min-height:6em}
+.vb7 .igRoute .igWays{margin:2.6vw 0 1.24vw}
+.vb7 .igRoute .igFollow{display:flex;align-items:center;gap:.7em;color:#acdeff;min-height:44px;margin-top:1.46vw;font-size:var(--note);font-weight:500;letter-spacing:-.015em}
+.vb7 .igFollow span{font-size:1.4em;transition:transform .2s}
+.vb7 .igFollow:hover span{transform:translate(.16em,.16em)}
+.vb7 .igBench{position:absolute;right:0;top:50%;width:69%;transform:translateY(-50%);mask-image:linear-gradient(to right,transparent,#000 22%)}
+.vb7 .igGlass{position:absolute;top:0;left:0;width:1440px;height:930px;transform-origin:0 0;opacity:0}
+.vb7 .igGlass .igLaptop{height:100%;background:#fafafa;border-radius:18px}
+.vb7 .igGlass img{position:absolute;top:0;left:0;transform-origin:center top;transform:scale(var(--mag,1)) translateY(var(--position,-15.13%));transition:transform .74s cubic-bezier(.19,.8,.2,1)}
+.vb7 .igGlass i{position:absolute;left:44%;top:-2px;background:#050505;width:11%;height:28px;border-radius:0 0 8px 8px;pointer-events:none}
+.vb7 .igGlass::after{position:absolute;inset:0;content:"";pointer-events:none;background:linear-gradient(116deg,#dfecfc33,transparent 58%,#e0e6f414);border-radius:16px}
+/* Rotary control and live display aligned with the machined panel. */
+.vb7 .igSection#website{container-type:inline-size}
+.vb7 .igDevice{position:relative;--deck:min(100vw,155svh);--deck:min(100cqw,155svh);--gutter:calc((100% - var(--deck)) / 2);background:#091724;color:white;padding:0 var(--gutter);scroll-margin-top:0}
+.vb7 .igConsole{position:relative;width:100%;aspect-ratio:10/5.6;overflow:hidden}
+.vb7 .igConsole>img{width:100%;height:100%}
+.vb7 .igPanel{width:32.55%;height:100%;position:absolute;left:0;top:0;text-align:center;color:#ecf6ff}
+.vb7 .igPanel .igWheel{position:absolute;width:52.6%;aspect-ratio:1;display:grid;place-items:center;top:49.286%;left:50.0768%;transform:translate(-50%,-50%);border-radius:50%;touch-action:none;cursor:grab;user-select:none;transition:box-shadow .3s;-webkit-tap-highlight-color:transparent}
+.vb7 .igPanel .igWheel:hover{box-shadow:0 0 2.4vw #4fbeff80}
+.vb7 .igPanel .igWheel:active{cursor:grabbing}
+.vb7 .igWheel b{font:400 calc(var(--deck)*.045)/1 Space,sans-serif;letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+.vb7 .igWheel i{position:absolute;inset:0;transform:rotate(var(--turn,-120deg));transition:transform .54s cubic-bezier(.2,.79,.24,1)}
+.vb7 .igWheel i:after{content:'';display:block;background:white;width:2.35%;height:13%;position:absolute;left:48.82%;top:5%;border-radius:1vw;box-shadow:0 0 9px #bdefff}
+.vb7 .igSignal{position:absolute;top:10.88%;left:41.47%;width:17.2%}
+.vb7 .igSignal i{position:absolute;left:var(--signal,0%);width:9%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#7cf7ff;box-shadow:0 0 7px 2px #1bbdff}
+.vb7 .igReadout{position:absolute;width:100%;top:18%;transform:translateY(-50%);font:400 calc(var(--deck)*.028)/1 Space,sans-serif;letter-spacing:-.03em}
+.vb7 .igWheel[data-moving] i{transition:none}
+.vb7 .igHint{position:absolute;top:69%;width:100%;font-size:var(--note);color:#c3e6ff}
+.vb7 .igSection .igTrack{display:flex;align-items:center;font-size:var(--note);gap:1vw;letter-spacing:-.018em;font-weight:500}
+.vb7 .igSection .igTrack output{font-variant-numeric:tabular-nums;text-align:right;width:3.3em}
+.vb7 .igSection .igTrack input{appearance:none;display:block;width:100%;margin:0;min-height:44px;background:linear-gradient(to right,currentColor var(--pct,0%),#91aaba80 0) 0 center/100% 3px no-repeat;flex:1}
+.vb7 .igSection .igTrack input::-webkit-slider-thumb{appearance:none;background:currentColor;border-radius:50%;width:18px;height:18px;cursor:grab}
+.vb7 .igSection .igTrack input::-moz-range-thumb{background:currentColor;border-radius:50%;width:18px;height:18px;border:0}
+.vb7 .igPanel .igDepth{position:absolute;top:79%;width:70%;left:15%;display:grid;grid-template-columns:auto auto;gap:0;justify-content:space-between}
+.vb7 .igDepth input{grid-area:2/1/3/3;color:#98d5ff}
+.vb7 .igDevice .igDesktop{position:absolute;top:calc(var(--deck)*.0861);left:calc(var(--gutter) + var(--deck)*.356);width:calc(var(--deck)*.598);height:calc(var(--deck)*.3878);border-radius:calc(var(--deck)*.0043);background:#f8f8f8;isolation:isolate;transform:translateZ(0)}
+.vb7 .igDevice .igDesktop::after{width:clamp(32px,3vw,52px);font-size:clamp(17px,1.5vw,36px);right:1vw;bottom:1vw}
+.vb7 .igSection :is(.igDesktop,.igHandset) img{position:absolute;top:0;left:0;transform:translateY(calc(-1 * var(--scroll,0%) + var(--offset,0px)))}
+.vb7 .igDevice .igSwitch{padding:2.2vw var(--edge) 1.45vw}
+.vb7 .igDevice .igSelect{gap:3.1vw}
+.vb7 .igCaption{display:flex;justify-content:space-between;align-items:flex-start;gap:2em;padding:0 var(--edge) 3.65vw;color:#d9e3ed}
+.vb7 .igCaption p{max-width:52ch}
+.vb7 .igSection .mobileScreen:not(:focus-visible){outline:none}
+.vb7 .igSection .igFull{width:fit-content;border-radius:0;flex:none;display:flex;align-items:center;border-bottom:1px solid currentColor;font-size:var(--note);font-weight:500;overflow:visible}
+.vb7 .igSection .igFull::before,.vb7 .igSection .igFull::after{display:none}
+.vb7 .igSection .igFull:hover{border-color:transparent}
+.vb7 .igSection .igDoc:hover{text-decoration:underline;text-underline-offset:.18em}
+
+/* Handsets in a fluted enamel set. */
+.vb7 .igNarrow{background:#d6e8f6;padding-bottom:1px}
+.vb7 .igPhones{overflow:hidden}
+.vb7 .igRow{width:100%;aspect-ratio:10/5.6;position:relative}
+.vb7 .igRow .igHandset{width:20%;height:77.143%;position:absolute;top:11.4285%;left:40%;border-radius:14.65%/6.78%;background:#fff;isolation:isolate;transform:translateZ(0)}
+.vb7 .igRow .igHandset:first-of-type{transform:rotate(-.117rad);top:12.1428%;left:11.3%}
+.vb7 .igRow .igHandset:last-of-type{transform:rotate(.117rad);top:12.1428%;left:68.7%}
+.vb7 .igPhoneBar{display:flex;align-items:center;justify-content:space-between;margin:1.55vw var(--edge);font-size:var(--note)}
+.vb7 .igPhoneBar .igSync{width:42%}
+.vb7 .igPhoneBar .igPick{display:none}
+.vb7 .igSection .igPath{padding:0 var(--edge) 2vw;margin-top:-1.6vw}
+.vb7 .igPhoto .igZoom{height:55vw}
+.vb7 .igPhoto .igZoom.igOffer{height:auto}
+.vb7 .igPhoto .igZoom img{height:100%;object-fit:cover;object-position:center 34%}
+.vb7 #checkout-tour{padding:4vw var(--edge) 6.7vw}
+.vb7 .igSection .igSteps{margin-bottom:2.5vw}
+.vb7 :is(.igOrder,.igQuestion){display:grid;grid-template-columns:30% 64%;align-items:center;justify-content:space-between}
+.vb7 .igCopy p{margin:1.5vw 0}
+.vb7 .igSection .igDetail{aspect-ratio:1.52;background:white;box-shadow:0 12px 40px #042c4a16;border-radius:.75vw}
+.vb7 .igSection .igDetail img{height:100%;object-fit:cover;object-position:center top}
+.vb7 .igQuestion .igDetail img{object-position:center 75.5%}
+.vb7 .igSection .igDetail[data-kind=art]{aspect-ratio:2400/1433}
+.vb7 .igPurchase .igFine{margin-top:2.8vw}
+.vb7 .igSample{border-top:1px solid #163b5550;border-bottom:1px solid #163b5550;padding:1.2vw 0;margin:1.8vw 0}
+.vb7 .igSection .igSample small{margin:0 0 .45vw}
+.vb7 .igSample :is(div,output){display:flex;align-items:center;justify-content:space-between}
+.vb7 .igSample>div>div{border:1px solid #17395166;border-radius:2em}
+.vb7 .igSample button{width:44px;font-size:21px;border-radius:100%;display:grid;place-items:center;text-align:center}
+.vb7 .igSample button:disabled{opacity:.42;cursor:default}
+.vb7 .igSample button:enabled:hover{background:#9ec5e5}
+.vb7 .igSample output{padding:0 .25em;font-variant-numeric:tabular-nums}
+.vb7 .igSample>div>output{padding:0;font:400 clamp(18px,2.25vw,48px)/1 Space,Arial,sans-serif;letter-spacing:-.05em}
+.vbProject.vb7.case main #components.igSection{background:#06141e;color:#f6fafb}
+.vb7 .igSpecs{display:grid;grid-template-columns:55% 1fr;gap:6.5vw;padding:0 var(--edge) 7.5vw;align-items:stretch}
+.vb7 .igSwatch{color:#071c2a;display:grid;grid-template-rows:1fr auto;min-height:31vw}
+.vb7 .igInk{padding:2.4vw;background:var(--swatch,#9ec5e5);position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:background .3s,color .3s}
+.vb7 .igSwatch>div:last-child{display:flex}
+.vb7 .igSwatch button{position:relative;flex:1;background:var(--blue);min-height:5.7vw;text-align:left;padding:1.5vw;font-size:var(--note)}
+.vb7 .igSwatch button:nth-child(n+4){color:white}
+.vb7 .igSwatch button:is([aria-pressed=true],:hover):after{content:'';position:absolute;bottom:0;left:0;right:0;height:5px;background:currentColor}
+.vb7 .igValue b{display:block;font:400 5.3vw/1 Space,Arial,sans-serif;letter-spacing:-.076em}
+.vb7 .igValue span{font:400 1.65vw/1.6 monospace;letter-spacing:0}
+.vb7 .igDocs{align-self:center}
+.vb7 .igSection .igDoc{display:flex;justify-content:space-between;align-items:center;font:400 2.45vw/1.06 Space,Arial,sans-serif;letter-spacing:-.052em;border-bottom:1px solid #e6f4ff4d;padding:.92vw 0}
+.vb7 .igDoc span{font:400 1.58vw Geist;color:#9ec5e5;transition:transform .28s}
+.vb7 .igDoc:hover span{transform:translate(.1em,-.1em)}
+.vb7 .igCoda .igZoom:after{top:auto;bottom:1.55vw}
+@media(min-width:761px) and (max-width:1024px){
+ .vb7 .igRoute .igRouteText p{width:30.5vw}
+ .vb7 .igCopy .igSample button{width:37px}
+ .vb7 .igSection :is(.igOrder,.igQuestion){grid-template-columns:34% 61%}
+ .vb7 .igPanel .igDepth{width:76%;left:12%;top:77%}
+}
+@media(max-width:760px){
+ .vbProject.vb7.case main :is(.igSection,.igBrief):not(#top){--edge:5.25vw;--copy:clamp(16px,3.8vw,22px);--note:clamp(14px,3.4vw,18px)}
+ .vb7 :is(.igSection,.igBrief) small{margin-bottom:5vw}
+ .vb7 .igSection :is(h2,h3),.vb7 #context.igBrief h2,.vb7 .igRoute .igRouteText h2{font-size:11.65vw}
+ .vb7 .igSection h3{font-size:9vw}
+ .vb7 .igSection .igIntro{display:block;padding:13.6vw var(--edge) 7vw}
+ .vb7 .igSection .igIntro p{margin-top:5vw}
+ .vb7 .igSection .igTabs{gap:5vw;font-size:clamp(14px,3.9vw,20px)}
+ .vb7 .igSection .igTabs button{min-height:44px}
+ .vb7 #context.igBrief>div{padding:11vw var(--edge) 0}
+ .vb7 #context.igBrief p{margin:5vw 0 6vw;width:auto}
+ .vb7 #context.igBrief .igZoom{position:relative;grid-row:2;height:auto;width:100%;mask-image:linear-gradient(transparent,#000 22%);padding-top:2vw}
+ .vb7 .igRoute{flex-direction:column-reverse;align-items:stretch}
+ .vb7 .igRouteText{padding:12vw var(--edge) 0;z-index:1}
+ .vb7 .igRouteText p{width:auto;min-height:6em}
+ .vb7 .igRoute .igWays{margin:6vw 0 3vw}
+ .vb7 .igBench{position:relative;width:109%;top:auto;right:4%;transform:none;mask-image:linear-gradient(transparent,#000 7%)}
+ .vb7 .igRoute .igFollow{margin-top:0}
+ .vb7 .igDevice{--deck:100vw;--deck:100cqw;padding:0;--gutter:0px}
+ .vb7 .igConsole{aspect-ratio:auto;height:107cqw;background:#192a3d}
+ .vb7 .igConsole>img{position:absolute;width:151%;height:auto;left:-48.9%;top:-9.2cqw;clip-path:inset(0 0 11.6% 0)}
+ .vb7 .igDevice .igDesktop{top:3.8cqw;left:4.85%;width:90.3%;height:58.56cqw;border-radius:1vw}
+ .vb7 .igDevice .igDesktop::after{right:2vw;bottom:2vw}
+ .vb7 .igPanel{width:100%;height:41cqw;top:auto;bottom:0;border-top:1px solid #070f19;background:linear-gradient(168deg,#34485f,#1f3044 80%);box-shadow:inset 0 2px #556477}
+ .vb7 .igPanel:before{content:'';position:absolute;inset:0 auto 0 0;width:41cqw;background:url(Console.webp) no-repeat;background-size:140cqw 78.4cqw;background-position:-2.32cqw -18.3cqw;mask-image:radial-gradient(closest-side,#000 84%,transparent 100%)}
+ .vb7 .igPanel .igWheel{width:24cqw;top:calc(20.34cqw - 1px);left:20.5cqw}
+ .vb7 .igWheel b{font-size:6.7vw}
+ .vb7 .igPanel .igReadout{width:auto;left:43%;top:23%;font-size:5.6vw}
+ .vb7 .igHint{left:43%;width:auto;top:33%;font-size:var(--note)}
+ .vb7 .igSignal{display:none}
+ .vb7 .igPanel .igDepth{width:52%;left:43%;top:54%;font-size:clamp(12px,3.3vw,16px)}
+ .vb7 .igPanel .igDepth input{margin-top:-1vw}
+ .vb7 .igDevice .igSwitch{padding:4vw var(--edge) 4vw}
+ .vb7 .igDevice .igSelect{gap:0;justify-content:space-between;font-size:clamp(12px,3.4vw,21px)}
+ .vb7 .igCaption{display:block;padding-bottom:8vw}
+ .vb7 .igSection .igFull{margin-top:2vw}
+ .vb7 .igRow{width:244%;transition:transform .62s cubic-bezier(.17,.8,.18,1);transform:translateX(var(--snap,-29.5082%))}
+ .vb7 .igPhones{touch-action:pan-y}
+ .vb7 .igPhoneBar{display:block;margin:4vw var(--edge) 6vw}
+ .vb7 .igPhoneBar .igPick{display:flex;justify-content:space-between}
+ .vb7 .igPhoneBar .igSync{width:100%;margin:2vw 0;gap:4vw}
+ .vb7 .igSection .igPath{margin-top:-4vw;padding-bottom:5vw}
+ .vb7 .igPhoto .igZoom{height:auto}
+ .vb7 #checkout-tour{padding:7vw var(--edge) 12vw}
+ .vb7 .igSection .igSteps{margin-bottom:6vw;justify-content:space-between;gap:1vw}
+ .vb7 :is(.igOrder,.igQuestion){display:flex;flex-direction:column-reverse;align-items:stretch;gap:7vw}
+ .vb7 .igCopy p{margin:4vw 0}
+ .vb7 .igSample{margin:5vw 0;padding:4vw 0}
+ .vb7 .igSection .igSample small{margin-bottom:2vw}
+ .vb7 .igSample>div>output{font-size:7vw}
+ .vb7 .igPurchase .igFine{margin-top:5vw}
+ .vb7 .igSpecs{display:block;padding-bottom:13vw}
+ .vb7 .igSwatch{min-height:66vw}
+ .vb7 .igInk{padding:5vw}
+ .vb7 .igValue b{font-size:10vw}
+ .vb7 .igValue span,.vb7 .igSection .igDoc span{font-size:5vw}
+ .vb7 .igSwatch button{padding:3vw;height:13vw}
+ .vb7 .igDocs{margin-top:9vw}
+ .vb7 .igSection .igDoc{font-size:6.7vw;padding:3.5vw 0}
+}
+@media(prefers-reduced-motion:reduce){.vb7 .igSection *{transition:none!important;animation:none!important}}
+

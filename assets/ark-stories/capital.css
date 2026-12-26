@@ -1,0 +1,244 @@
+@font-face{font-family:ACAnton;src:url(Anton.woff2) format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:ACInter;src:url(Inter.woff2) format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+body.vbProject.vb18 .acScene{--a:#d2421a;--b:#1b1816;--w:#f6f6f1;--g:5vw;--sub:clamp(14px,1.08vw,23px);--easeAC:cubic-bezier(.25,.68,.24,1);padding:0!important;margin:0;max-width:none;border:0!important;color:var(--b);background:var(--w);font:440 var(--sub)/1.32 ACInter,sans-serif;letter-spacing:-.03em}
+.vbProject.vb18 .acScene :is(h2,h3){font:400 clamp(58px,7.77vw,190px)/1.015 ACAnton,Impact,sans-serif;letter-spacing:-.032em;text-transform:uppercase;margin:0 0 0 -.024em;color:inherit;text-wrap:balance}
+.vbProject.vb18 .acScene h3{font-size:clamp(48px,5.75vw,156px)}
+.vbProject.vb18 .acScene p{font:440 clamp(16px,1.365vw,32px)/1.46 ACInter,Arial,sans-serif;max-width:38ch;letter-spacing:-.026em;margin:0;text-wrap:pretty;color:inherit}
+.vbProject.vb18 .acScene small{display:block;font:555 var(--sub)/1.35 ACInter,sans-serif;letter-spacing:-.024em;text-transform:none;margin:0 0 2.4vw}
+.vb18 .acScene [hidden]{display:none!important}
+.vb18 .acScene :is(button,input){touch-action:manipulation}
+.vb18 .acScene button{font:inherit;letter-spacing:inherit;text-transform:none;cursor:pointer}
+.vb18 .acScene img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.vb18 .acScene :is(button,a,input,[tabindex]):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vb18 .acScene .acZoom{display:block;width:100%;cursor:zoom-in;position:relative;overflow:hidden;border:0;isolation:isolate;touch-action:pan-y pinch-zoom}
+.acZoom:after{content:"+";position:absolute;right:1.55vw;top:1.55vw;display:grid;place-items:center;width:clamp(42px,3.55vw,80px);aspect-ratio:1;border-radius:100%;font:400 clamp(22px,1.91vw,42px)/1 ACInter,sans-serif;background:var(--w);color:var(--b);box-shadow:0 .2vw 1.2vw #12100d24;transition:opacity .28s}
+@media (hover:hover) and (pointer:fine){.acZoom:after{opacity:0}.acZoom:is(:hover,:focus-visible):after{opacity:1}}
+.acHead{padding:7.6vw var(--g) 4.65vw;display:grid;grid-template-columns:58% auto;align-items:end}
+.acHead p{padding:0 0 .2em}
+.vbProject.vb18 .acScene .acLink,.vbProject.vb18 #context #compare-ark{display:inline-flex;gap:.45em;min-height:44px;align-items:center;font:520 var(--sub)/1.4 ACInter,sans-serif;color:inherit;text-decoration:underline;text-underline-offset:.36em;letter-spacing:-.025em}
+.vbProject.vb18 .acScene .acLink:hover,.vbProject.vb18 #context #compare-ark:hover{opacity:.76}
+.acScene .acLink span{display:inline-block;text-decoration:none}
+.vbProject.vb18 #evening.acFacade{position:relative;isolation:isolate;display:flex;align-items:center;min-height:56vw;color:var(--w);background:#100f0f;--ac-night:1}
+.acSky,.acSky:after,.vb18 #evening .acSky img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%}
+.acSky{z-index:-1}
+.acSky:after{content:"";background:linear-gradient(90deg,rgba(8,7,5,.88),rgba(8,7,5,.56) 33%,transparent 53%)}
+.acSky img+img{opacity:var(--ac-night)}
+.acFade .acSky img+img{transition:opacity .55s}
+.acStory{width:48%;padding:5.7vw 4.95vw 5vw var(--g)}
+.vbProject.vb18 .acStory h2{font-size:8.1vw;margin-bottom:2.5vw}
+.vbProject.vb18 .acStory p{max-width:36ch}
+.acStory p+p{padding-top:.88em}
+.vbProject.vb18 #context #compare-ark{margin-top:1.7vw}
+.acLight{position:absolute;bottom:2.35vw;right:var(--g);display:flex;gap:1.55vw;align-items:center;width:28vw}
+.vb18 .acScene :is(.acBreak,.acLight) button{font-weight:550;min-height:44px;white-space:nowrap;letter-spacing:-.03em}
+.acLight button[aria-pressed=false]{opacity:.79}
+.vb18 .acScene input[type=range]{appearance:none;display:block;margin:0;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat;color:inherit;border:0;cursor:ew-resize;height:44px;border-radius:0;width:100%;min-width:32px;accent-color:currentColor;touch-action:pan-y}
+.acScene input[type=range]::-webkit-slider-thumb{appearance:none;display:block;width:17px;height:17px;border-radius:50%;background:currentColor;border:0}
+.acScene input[type=range]::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:currentColor;border:0}
+.acWalk{position:relative;margin-inline:var(--g);scroll-margin-top:1.25vw}
+.acWall{position:relative;aspect-ratio:2.25;overflow:hidden;touch-action:pan-y pinch-zoom;cursor:zoom-in;background:#211e1a;isolation:isolate}
+.vb18 .acScene .acWall img{position:absolute;left:var(--ac-position,50%);top:50%;transform:translate(calc(-1 * var(--ac-position,50%)),-56%);height:190%;width:100%;object-fit:cover;max-width:none;transform-origin:var(--ac-position,50%) 56%;transition:transform .91s var(--easeAC),left .91s var(--easeAC),transform-origin .91s var(--easeAC)}
+.vb18 .acScene .acWall.acClose{cursor:zoom-out}
+.vb18 .acScene .acWall.acClose img{transform:translate(calc(-1 * var(--ac-position)),-56%) scale(1.35)}
+.vb18 .acScene .acWalk>.acLink,.vb18 .acScene .acCards .acLink{position:absolute;top:1.4vw;right:1.4vw;padding:.22em 1.2em;background:var(--w);border-radius:8em;text-decoration:none;color:var(--b)}
+.acTour,.acRail{display:flex;align-items:center;justify-content:space-between;gap:2vw;padding:1.38vw 0}
+.acTabs{display:flex;align-items:center;gap:2.34vw}
+.vb18 .acScene .acTabs button,.vb18 .acScene .acGo{position:relative;font-size:clamp(15px,1.3vw,27px);min-height:44px;font-weight:540;line-height:1.2}
+.vb18 .acScene .acTabs button:after{content:"";position:absolute;bottom:.41em;inset-inline:0;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--easeAC)}
+.vb18 .acScene .acTabs button:is([aria-pressed=true],:hover):after{transform:scaleX(1)}
+.vb18 .acScene .acTabs button[aria-pressed=true]{color:#b7330c}
+.vb18 .acScene .acGo{display:flex;align-items:center;gap:.8em}
+.vb18 .acScene .acGo span{font-size:.79em;display:inline-grid;place-items:center;background:var(--b);color:white;width:2.82em;aspect-ratio:1;border-radius:50%}
+.vb18 .acScene .acNotes{padding:1.65vw 0 4.5vw;border-top:1px solid #1b181637;min-height:12.5vw}
+.vbProject.vb18 .acNotes p{max-width:50ch}
+.acRoad,.acSign{display:grid;grid-template-columns:38% 62%;align-items:center;background:var(--b);color:var(--w)}
+.acNote{padding:4.7vw 4vw 4.7vw var(--g)}
+.vb18 .acScene .acNote p{margin-top:1.9vw}
+.acRoad .acTabs{margin-top:2.2vw;gap:2vw}
+.vb18 .acRoad .acTabs button{font-size:var(--sub)}
+.vb18 .acRoad .acTabs button[aria-pressed=true]{color:#ff835e}
+.acRoadVisual,.acSign>.acZoom{align-self:stretch}
+.vb18 .acScene .acRoadVisual :is(.acPanel,.acZoom,img),.vb18 .acScene .acSign img{height:100%;object-fit:cover}
+.acRoadVisual{touch-action:pan-y pinch-zoom}
+.acStreet{display:grid;grid-template-columns:1fr 1fr}
+.vbProject.vb18 .acScene#identity{background:var(--b);color:var(--w)}
+.vbProject.vb18 .acScene#identity h2{color:#f56f4a}
+.acLab{display:grid;grid-template-columns:1fr 1fr}
+.acWheel{background:var(--a);color:var(--w);display:grid;place-items:center;position:relative;aspect-ratio:1.08;isolation:isolate}
+.acWheel svg{width:68%;fill:currentColor}
+.acLines{stroke:currentColor;stroke-width:1;fill:none;opacity:0;transition:opacity .4s}
+.acParts g{transform-origin:0 0;transition:opacity .4s,translate .42s var(--easeAC)}
+.acParts g.acEmpty{opacity:.105;translate:0 -4px}
+.acWheel.acDraw{background:var(--w);color:var(--a)}
+.acDraw .acLines{stroke:var(--b);opacity:.28}
+.acDraw .acParts{fill:transparent;stroke:currentColor;stroke-width:2.6px}
+.acBreak{position:absolute;inset:auto 7% 3.5%;display:flex;align-items:center;gap:1.6vw}
+.vb18 .acWheel output,.vb18 .acWheel .acGuides{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:.8em;min-height:44px;position:absolute;top:3.85%;font-weight:520}
+.acWheel .acGuides{right:7%}
+.acGuides span{font-size:1.4em}
+.acWheel output{left:7%}
+.vb18 .acLoop{position:relative;overflow:hidden;background:#272221}
+.vb18 .acLoop button.asset{position:absolute;inset:0;height:100%;width:100%;background:#272221}
+.vb18 .acLoop button.asset :is(video,img){width:100%;height:100%;object-fit:cover}
+.vb18 .acBook{padding:0 var(--g) 5.2vw}
+.vb18 .acRail{border-top:1px solid #1b181638}
+.acArrows{display:flex;align-items:center;gap:1.3em;font-variant-numeric:tabular-nums}
+.vb18 .acArrows button{display:grid;place-items:center;aspect-ratio:1;width:clamp(44px,3.45vw,80px);border:1px solid;border-radius:50%;font-size:1.46em}
+.vb18 .acArrows button:hover{background:var(--b);color:var(--w)}
+.acLeaves{touch-action:pan-y pinch-zoom;background:#b94121}
+.acLegend .acPanel{padding:1.9vw 0;display:flex;justify-content:space-between;align-items:start;gap:2vw}
+.vb18 .acScene .acLegend p{max-width:46ch}
+.acLegend .acPanel>div{display:flex;gap:2em}
+.vbProject.vb18 .acScene#objects{background:var(--b);color:var(--w)}
+.acCards{position:relative}
+.vb18 .acScene .acCards .acZoom:after{display:none}
+.vb18 .acScene .acSign h3{font-size:5.01vw}
+.acEnd{display:grid;grid-template-columns:33% 67%;align-items:center}
+.acShelter{display:grid;grid-template-columns:1fr 1fr;min-width:0}
+.acStop,.acHandset{aspect-ratio:.774;position:relative;overflow:hidden}
+.vb18 .acScene .acStop img{width:200%;height:100%;max-width:none;object-fit:cover;object-position:26% center}
+.acHandset{background:repeating-linear-gradient(125deg,#d2441d 0 5%,#dc4b21 5% 10%);display:flex;justify-content:center;align-items:flex-end;container-type:inline-size}
+.acPhone{position:absolute;width:83%;top:14%;background:linear-gradient(100deg,#181818,#8d827a 5%,#292829 9%,#a5a4a4 80%,#343333 95%);border-radius:13cqw;padding:1.25cqw;box-shadow:2cqw .8cqw 0 #3f3735,3cqw 2cqw 1cqw #49180255,10cqw 9cqw 10cqw #641c02a1;transform:rotate(-6deg)}
+.acLock{background:#242222;border:1.96cqw solid #090909;border-radius:11.9cqw;aspect-ratio:.481;position:relative;isolation:isolate;overflow:hidden}
+.vb18 .acScene .acLock>img{width:290%;max-width:none;height:115%;position:absolute;bottom:-25%;right:0;object-fit:cover;object-position:90% center;z-index:-1;mask-image:linear-gradient(transparent 8%,black 39%)}
+.acIsland{width:29%;margin:2.7cqw auto 0;background:#030303;border-radius:4cqw;height:6.8cqw}
+.acClock{font:530 22cqw/1 ACInter,sans-serif;text-align:center;letter-spacing:-.08em;color:white;margin:5cqw 0 11cqw}
+.acPush{font:470 2.82cqw/1.26 ACInter,sans-serif;margin:0 2.7cqw;letter-spacing:-.02em;color:white;backdrop-filter:blur(19px);background:#1b1816bd;box-shadow:inset 0 0 0 1px #fff3,0 1em 4em #1114;border-radius:4.25cqw;overflow:hidden}
+.vb18 .acPush button{display:grid;grid-template-columns:10cqw 1fr auto;align-items:center;gap:2.3cqw;padding:3.29cqw 2.5cqw;width:100%;text-align:left;color:white;letter-spacing:-.013em}
+.vb18 .acPush strong{display:block;font-weight:650;font-size:1.11em}
+.acPush i{align-self:start;opacity:.72;font-style:normal}
+.acIcon{background:var(--a);display:block;border-radius:2.1cqw}
+.acIcon svg{fill:white;width:100%;display:block}
+#acUpdate{padding:1cqw 3.5cqw 4cqw}
+#acUpdate strong,#acUpdate a{display:block}
+#acUpdate a{margin-top:2.2cqw;text-decoration:underline;text-underline-offset:.29em}
+@media(prefers-reduced-motion:no-preference){.acPanel:not([hidden]),#acUpdate:not([hidden]){animation:acAppear .36s var(--easeAC) both}}
+@keyframes acAppear{from{opacity:.35}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.vb18 .acScene *{transition:none!important;animation:none!important}}
+@media(min-width:741px) and (max-width:1100px){
+ .acStory{padding:4vw 1.8vw 4vw 4vw;width:48%}
+ .vbProject.vb18 .acScene .acStory p{font-size:clamp(15px,1.66vw,18px)}
+ .vbProject.vb18 #evening .acSky img{object-position:55% 50%}
+ .acLight{width:37vw}
+ .vbProject.vb18 .acScene .acNote p{font-size:16px}
+ .acRoad,.acSign{grid-template-columns:42% 58%}
+ .acRoad .acNote,.acSign .acNote{padding:4vw}
+ .acRoadVisual{align-self:center}
+ .vb18 .acScene .acRoadVisual :is(.acPanel,.acZoom,img){height:auto}
+ .acEnd{display:block}
+ .acEnd .acNote{display:grid;grid-template-columns:1fr 1fr}
+ .acEnd .acNote small{grid-column:span 2}
+ .acWheel{aspect-ratio:1}
+ .acWheel svg{width:66%}
+}
+@media(max-width:740px){
+ .vbProject.vb18 .acScene{--g:5.1vw}
+ .vbProject.vb18 #evening.acFacade{display:flex;flex-direction:column;align-items:stretch}
+ .acStory{padding:11vw var(--g) 6.5vw;width:100%;order:-1}
+ .vbProject.vb18 .acScene small{margin-bottom:5.5vw}
+ .vbProject.vb18 .acScene h2,.vbProject.vb18 .acScene .acStory h2{font-size:clamp(51px,13.8vw,91px);margin-bottom:5.8vw}
+ .vbProject.vb18 .acScene h3,.vbProject.vb18 .acScene .acSign h3{font-size:clamp(45px,11vw,72px)}
+ .vbProject.vb18 .acScene p{max-width:46ch}
+ .vbProject.vb18 #context #compare-ark{margin-top:3vw}
+ .acSky{position:relative;inset:auto;height:97vw}
+ .vbProject.vb18 #evening .acSky img{object-position:100% center}
+ .acSky:after{background:linear-gradient(transparent 78%,#100f0faa)}
+ .acLight{position:static;width:auto;gap:6vw;padding:2vw var(--g) 4vw}
+ .acHead{padding:12vw var(--g) 8.5vw;display:block}
+ .acWalk{margin-inline:0;display:grid;grid-template-columns:1fr 1fr}
+ .acWalk .acWall{grid-row:2;grid-column:span 2}
+ .acWalk .acNotes{grid-row:4;grid-column:span 2}
+ .acWalk .acStops{grid-column:span 2;grid-row:3;padding:1.4vw var(--g)}
+ .acWalk .acTour{display:contents}
+ .vbProject.vb18 .acScene .acWalk>.acLink{position:static;grid-column:2;grid-row:1;justify-self:end;align-self:center;padding:0;margin-right:var(--g);min-height:44px;background:transparent;font-size:14px;text-decoration:underline}
+ .acWall{aspect-ratio:1.55}
+ .vb18 .acScene .acWall img{height:auto;transform-origin:0 56%;left:0;transform:translate(0,-56%)}
+ .vb18 .acScene .acWall.acClose img{transform:translate(var(--ac-small),-56%) scale(1.95)}
+
+ .vb18 .acScene .acWalk>.acLink,.vb18 .acScene .acCards .acLink{top:3vw;right:3vw;font-size:12px;min-height:36px}
+ .acWalk .acNotes{margin-inline:var(--g)}
+ .acTour,.acRail{display:block;padding:2vw 0}
+ .acTour{position:relative;padding-bottom:0}
+ .acTour .acTabs{width:100%;justify-content:space-between;gap:1vw}
+ .vb18 .acScene .acStops button{font-size:clamp(11.5px,3.35vw,16px)}
+ .vb18 .acScene .acGo{position:static;grid-row:1;grid-column:1;justify-self:start;margin:0 0 0 var(--g);padding:0;gap:.6em;font-size:14px;min-height:48px}
+ .vb18 .acScene .acNotes{padding:4vw 0 7.5vw;min-height:9.6em}
+ .vb18 .acScene .acGo span{width:2.55em}
+ .acRoad,.acLab,.acStreet,.acEnd,.acSign{display:block}
+ .acNote{padding:10vw var(--g) 7vw}
+ .vb18 .acScene .acNote p{margin-top:5vw}
+ .acRoad .acTabs{gap:7vw;margin-top:5vw}
+ .acRoad .acNote{padding-bottom:3vw}
+ .acZoom:after{top:3vw;right:3vw;width:38px}
+ .acWheel{aspect-ratio:1}
+ .acBreak{gap:5vw}
+ .acWheel svg{width:63%}
+ .acLoop{aspect-ratio:1.75}
+ .vb18 .acScene .acLoop img,.vb18 .acScene .acLoop video{object-fit:contain}
+ .vb18 .acBook{padding:0 0 5vw}
+ .acRail{margin-inline:var(--g);display:grid;grid-template-columns:1fr auto;gap:2.2vw}
+ .acRail .acTabs{gap:3vw}
+ .vb18 .acScene .acIndex button{font-size:clamp(12.4px,3.55vw,16px)}
+ .acArrows{gap:1vw}
+ .acArrows output{display:none}
+ .vb18 .acArrows button{width:clamp(34px,10.9vw,44px);font-size:18px}
+ .acLegend .acPanel{padding:6vw var(--g) 2vw;display:block}
+ .acLegend .acPanel>div{margin-top:.65em}
+ .acCards .acLink{transform:scale(.9);transform-origin:top right}
+ .vb18 .acScene .acSign img{height:auto}
+ .acShelter{display:block}
+ .acStop{aspect-ratio:1/1}
+ .acHandset{aspect-ratio:1.05}
+ .acPhone{width:69%;top:9%;border-radius:11cqw}
+ .acLock{border-radius:10cqw}
+ .acClock{font-size:18cqw;margin:4cqw 0 8cqw}
+ .acPush{font-size:2.95cqw}
+ .vb18 .acPush button{padding:3cqw 2.7cqw;grid-template-columns:9cqw 1fr}
+ .acPush i{display:none}
+}
+@media(max-width:370px){
+ .acRail .acTabs{gap:2.3vw}
+ .vb18 .acScene .acIndex button{font-size:12px}
+ .vb18 .acScene .acStops button{font-size:11.2px}
+ .acArrows button{font-size:16px}
+}
+.acFocus{display:none}
+@media(min-width:741px){
+ .vb18 .acScene .acWall img{left:0;transform-origin:0 56%;transform:translate(0,-56%);transition:transform .8s var(--easeAC)}
+ .vb18 .acScene .acWall.acClose img{transform:translate(var(--ac-from),-56%) scale(1.37)}
+ .vb18 .acScene .acWall .acFocus{position:absolute;inset:0 0 0 var(--ac-to,100%);display:flex;align-items:center;color:var(--w);background:var(--b);overflow:hidden;transition:left .77s var(--easeAC)}
+ .acFocus>div{min-width:50vw;padding:4vw 6vw}
+ .vb18 .acScene .acFocus h3{margin-bottom:2vw;color:#ff835e}
+ .vb18 .acScene .acFocus small{margin-bottom:1.75vw}
+ .vb18 .acScene .acFocus p{max-width:34ch}
+ .vbProject.vb18 .acWalk .acNotes{padding-bottom:5vw;min-height:0}
+ .vb18 .acClose~.acNotes .acPanel p{position:absolute;width:1px;white-space:nowrap;overflow:hidden;clip-path:inset(50%)}
+ .vb18 .acClose~.acNotes{padding-bottom:2.1vw}
+
+}
+@media(min-width:601px) and (max-width:740px){
+ .vb18.case nav#project-contents-list{gap:1.5vw}
+ .vb18.case nav#project-contents-list>div{gap:1.9vw}
+ .vb18.case nav#project-contents-list :is(a,button){font-size:13px;width:auto}
+}
+@media(max-width:600px){
+ body.vbProject.vb18 nav#project-contents-list{display:flex;align-items:center;justify-content:space-between;gap:8px}
+ body.vbProject.vb18 nav#project-contents-list :is(a.up,button.pause,button.toggleChapters){display:flex;align-items:center;font-size:clamp(12px,3.55vw,15px)!important;width:auto;flex:none;margin:0;letter-spacing:-.03em}
+ body.vbProject.vb18 nav a.up:before,body.vbProject.vb18 nav button.pause:before,body.vbProject.vb18 nav button.pause:after{display:none}
+ .acRail{display:block}
+ .acRail .acTabs{justify-content:space-between;gap:1em}
+ .vb18 .acScene .acIndex button{font-size:clamp(13px,3.62vw,17px)}
+ .acRail .acArrows{position:absolute;left:var(--g);right:var(--g);top:calc(56vw + 44px + 6vw);justify-content:space-between}
+ .acRail .acArrows output{display:block}
+ .acBook{position:relative}
+ .acLegend .acPanel{padding-top:calc(10vw + 44px)}
+ .acLegend .acPanel>div{gap:1.25em}
+ .vbProject.vb18 .acScene .acStory h2 br{display:none}
+ .vbProject.vb18 .acScene .acStory h2{font-size:clamp(42px,12.05vw,68px)}
+ .vbProject.vb18 .acScene .acStory{padding-top:9vw;padding-bottom:4vw}
+
+
+}
+@media(prefers-reduced-motion:reduce){.vb18 .acScene .acWall :is(img,.acFocus){transition:none!important}}
+.vbProject.vb18 .acWalk>.acLink{z-index:6!important}
+.vbProject.vb18 .acWalk .acWall:focus-visible{z-index:0!important}

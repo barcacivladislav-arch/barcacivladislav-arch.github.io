@@ -1,0 +1,59 @@
+.vb0 #guide .variantstage {
+ --tone:#e3c4de;position:relative;isolation:isolate;overflow:hidden;
+ display:grid;grid-template-columns:1.55fr 1fr;gap:4.7%;align-items:center;
+ padding:clamp(34px,3.8vw,90px) 5% clamp(34px,3.8vw,90px) 2%;
+ background-color:color-mix(in srgb,var(--tone) 61%,#f9f4e9);
+ background-image:radial-gradient(ellipse at 38% 36%,#fffdf3b8,transparent 58%),linear-gradient(112deg,#85684921,transparent 30%,#fffcf430 70%);transition:background-color .42s ease;
+}
+.vb0 #guide .variantstage:before {content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,transparent 55%,#fffdf23c 71%,#fffae76b 77%,#fffdf008 100%)}
+.vb0 #guide .variantstage .twopumps {
+ display:flex;align-items:center;justify-content:center;position:relative;
+ height:auto;width:100%;aspect-ratio:1.26;max-height:none;gap:0;container-type:inline-size;
+ touch-action:pan-y pinch-zoom;user-select:none;isolation:isolate;
+}
+.vb0 #guide .twopumps button[hidden] {display:none!important}
+.vb0 #guide .variantstage .twopumps button {
+ position:absolute;display:block;top:3%;left:0;transform:none;
+ padding:0;margin:0;height:85%;width:32.4%;overflow:visible;isolation:isolate;cursor:pointer
+}
+.vb0 #guide .variantstage .twopumps .pumpRight {left:auto;right:0}
+.vb0 #guide .variantstage .twopumps .pumpHero,.vb0 #guide .variantstage .twopumps .pumpSoap {cursor:zoom-in;z-index:1;left:30.3%;top:-2%;height:104%;width:39.4%}
+.vb0 #guide .variantstage.pairing .twopumps .pumpHero {left:12%}
+.vb0 #guide .variantstage.pairing .twopumps .pumpSoap {left:auto;right:12%}
+.vb0 #guide .variantstage .twopumps button:before,.vb0 #guide .variantstage .twopumps button:after {content:"";position:absolute;pointer-events:none;border-radius:50%;z-index:-1}
+.vb0 #guide .variantstage .twopumps button:before {bottom:3.5%;left:15%;width:74%;height:4%;background:#45291670;filter:blur(.56cqw)}
+.vb0 #guide .variantstage .twopumps button:after {bottom:1%;left:16%;width:104%;height:10%;transform:rotate(-5deg);background:#5a36272c;filter:blur(1.7cqw)}
+.vb0 #guide .variantstage .twopumps button img {display:block;width:100%;height:100%;pointer-events:none;object-fit:contain;filter:none;transition:transform .35s ease;transform-origin:50% 95%}
+.vb0 #guide .variantstage .twopumps button:is(:hover,:focus-visible) img {transform:scale(1.026)}
+.vb0 #guide .colourpanel {min-width:0}
+.vb0 #guide #pumpMode {display:flex;align-items:center;gap:clamp(18px,2vw,40px);margin-bottom:clamp(14px,2.1vw,48px)}
+.vb0 #guide #pumpMode button {min-height:44px;font:400 clamp(15px,1.22vw,24px)/1.2 VBText,Arial,sans-serif;letter-spacing:-.03em;padding:0}
+.vb0 #pumpMode button:is([aria-pressed=true],:hover){text-decoration:underline;text-underline-offset:.36em}
+.vb0 #guide #scent {font-size:clamp(62px,6.6vw,158px);margin:.1em 0;line-height:1.13}
+.vb0 #guide #scent.longName {font-size:clamp(40px,3.5vw,86px);text-wrap:balance}
+.vb0 #guide #swatches {gap:clamp(7px,.87vw,19px);margin-top:5px}
+.vb0 #guide .colourpanel p {font:400 var(--vb-note)/1.4 VBText,Arial,sans-serif;margin:1.4em 0;max-width:31ch}
+.vb0 #guide #labels.photoLabel .zoom:last-child {aspect-ratio:609/351;align-self:center;background:#f0ede7}
+.vb0 #guide #labels.photoLabel .zoom:last-child img {width:100%;height:100%;object-fit:contain}
+.vb0 #guide .sourceLine {text-align:left}
+@media(max-width:900px){
+ .vb0 #guide .variantstage {grid-template-columns:1fr;padding:20px var(--vb-margin) 32px;gap:24px}
+ .vb0 #guide .variantstage .twopumps {width:min(100%,560px);margin:auto}
+ .vb0 #guide .colourpanel {position:relative;width:min(100%,560px);margin:auto}
+ .vb0 #guide #pumpMode {gap:18px;margin-bottom:12px}
+ .vb0 #guide #pumpMode button {font-size:16px}
+ .vb0 #guide #scent {font-size:clamp(51px,13vw,74px);margin:7px 0}
+ .vb0 #guide #scent.longName {font-size:clamp(35px,8.75vw,57px)}
+ .vb0 #guide .colourpanel .actions {position:absolute;top:0;right:0;gap:6px}
+ .vb0 #guide .colourpanel .actions button {width:42px;height:42px}
+ .vb0 #guide .colourpanel p {margin-bottom:0}
+ .vb0 #guide #swatches {gap:2.6%;padding-block:10px 15px}
+}
+@media(max-width:380px){
+ .vb0 #guide #pumpMode {gap:13px}
+ .vb0 #guide #pumpMode button {font-size:14px}
+ .vb0 #guide .colourpanel .actions button {width:38px;height:38px}
+}
+@media(prefers-reduced-motion:reduce){
+ .vb0 #guide .variantstage,.vb0 #guide .variantstage .twopumps button img {transition:none}
+}

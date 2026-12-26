@@ -1,0 +1,199 @@
+/* CoreLeaf — packaging, type and art direction */
+.vb10.leaf #context{display:grid;grid-template-columns:45% 55%;align-items:center;color:var(--ink);background:var(--paper)}
+.vb10 .clBrief{padding:5vw 4vw 5vw var(--inset)}
+.vb10 .clBrief h2{font-size:clamp(60px,7vw,185px);line-height:.92;letter-spacing:-.059em;margin:2.55vw 0 2.4vw -.038em}
+.vb10 .clBrief p+p{margin-top:1em}
+.vb10 .clPlate{position:relative;align-self:stretch;isolation:isolate;min-width:0;background:linear-gradient(140deg,#ffffffad,transparent 58%,#34280b30),color-mix(in srgb,var(--label) 34%,#f3edc2);display:flex;flex-direction:column;transition:background-color .42s;overflow:hidden}
+.clStage{display:grid;place-items:center;min-height:0;flex:1;position:relative;cursor:grab;user-select:none;touch-action:pan-y;isolation:isolate;overflow:hidden}
+.clStage:active{cursor:grabbing}
+.clStage:before,.clStage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none}
+.clStage:before{top:10%;width:77%;margin:auto;border-radius:60vw 60vw 0 0;background:linear-gradient(153deg,#21160035 5%,#38250214 41%,#fffbc343 95%);box-shadow:inset 1.8vw 1.9vw 3vw #16200626,-1px -1px 3px #fffed372}
+.clStage:after{background:linear-gradient(125deg,#2c320322,transparent 16%,transparent 23%,#fccd9c26 40%,transparent 42% 77%,#3334131e 88%);mix-blend-mode:multiply}
+.clSpin{width:clamp(249px,25.9vw,845px);aspect-ratio:10/17;margin:3vw auto 2.5vw;position:relative;transform:rotate(11deg);filter:drop-shadow(1vw 1.5vw .7vw #35200536) drop-shadow(2.9vw 3vw 2.6vw #342a1054);pointer-events:none}
+.clSpin img,.clSpin canvas{position:absolute;inset:0;width:100%;height:100%}
+.clSpin.clDrawn img{opacity:0}
+.clRuler{position:absolute;left:50%;border-left:2px dashed #fffdd1;inset-block:0;filter:drop-shadow(0 1px 2px #191a0e);opacity:0}
+.clAligned .clRuler{opacity:1}
+.vb10 .clAxis{position:absolute;right:4%;top:4%;font:500 var(--minor)/1.2 Geist,Arial,sans-serif;letter-spacing:-.02em;color:var(--ink);background:var(--paper);height:clamp(44px,3.8vw,78px);padding:0 1.15em;border-radius:6em;display:flex;align-items:center;gap:1em}
+.clAxis span,.clPair span{font-size:1.35em}
+.clAxis[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.vb10 .clTools{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr) auto;align-items:center;padding:1.35vw 3.1vw 1vw;gap:3vw;background:var(--ink);color:var(--paper)}
+.clTools label{min-width:0;display:grid;align-content:center;line-height:1.25}
+.clTools label>span{font-size:var(--minor);color:#c3d79a;letter-spacing:-.023em}
+.clTools select{width:100%;display:block;cursor:pointer;background:transparent;color:inherit;border:0;text-overflow:ellipsis;min-height:44px;font:500 clamp(18px,1.89vw,47px)/1.1 Finlandica;padding:0;letter-spacing:-.03em}
+.clTools select option{background:var(--ink);color:var(--paper)}
+.vb10 :is(.clWeight,.clTools) input{width:100%;height:44px;min-width:0;appearance:none;-webkit-appearance:none;display:block;margin:0;cursor:ew-resize;background:linear-gradient(#f7fbe099,#f7fbe099) center/100% 1px no-repeat;accent-color:var(--paper)}
+.vb10 :is(.clWeight,.clTools) input::-webkit-slider-thumb{appearance:none;background:var(--paper);width:17px;height:17px;border-radius:50%;border:none}
+.vb10 :is(.clWeight,.clTools) input::-moz-range-thumb{background:var(--paper);width:17px;height:17px;border-radius:50%;border:none}
+.vb10 .clReset{border:1px solid #f7fbe066;border-radius:50%;width:clamp(44px,3.35vw,76px);aspect-ratio:1;display:grid;place-items:center}
+.clReset svg{width:51%}
+.clReset:hover{background:#ffffff1a}
+.clFallback :is(.clTools,.clAxis){display:none}
+.vb10 button.clZoom{width:100%;display:block;position:relative;cursor:zoom-in;overflow:hidden;isolation:isolate}
+.clZoom img{display:block;width:100%;height:auto;object-fit:cover}
+.vb10 .clZoom:after{content:"+";font:400 clamp(22px,2.1vw,48px)/1 Geist,sans-serif;position:absolute;top:1.65vw;right:1.65vw;display:grid;place-items:center;width:clamp(40px,3.65vw,80px);aspect-ratio:1;background:var(--paper);color:var(--ink);border-radius:50%;transition:opacity .3s}
+.clCut{position:relative;isolation:isolate;display:grid;align-items:center;min-height:56vw}
+.vb10 .clCut .clZoom{position:absolute;inset:0;height:100%}
+.clCut img{height:100%}
+.clCut .clBrief{position:relative;z-index:1;width:42%;pointer-events:none}
+.vb10 .clCut h2{color:#eaf69f}
+.clCut .clBrief p{max-width:29ch}
+.clType{padding:4.5vw var(--inset) 4vw}
+.vb10 :is(.clType label,.clWeight,.clShelfNote,.clStudyBand){font:500 var(--minor)/1.25 Geist,sans-serif;letter-spacing:-.02em;display:flex;align-items:center;justify-content:space-between;gap:1em}
+.clType output{font-variant-numeric:tabular-nums}
+.clLetters{text-align:center;color:#b9da61;white-space:nowrap;font:500 17.45vw/1 Finlandica,Arial,sans-serif;letter-spacing:-.07em;margin:-.05em 0 .23em}
+.clWeight{gap:2em}
+.clWeight strong{font-weight:700}
+.clCollection{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.clCollection>.clZoom img{height:100%;object-position:center}
+.clCollection .print-spread{grid-template-columns:100%}
+.clCollection .print-spread .asset{aspect-ratio:1.59}
+.vb10 .clStudyBand,.vb10 .clShelfNote{margin:0 var(--space);border-top:1px solid #011b1038;padding:.83vw 0}
+.clStudyBand button,.clShelfNote button{display:inline-flex;gap:.65em;align-items:center;min-height:44px;font-weight:inherit}
+.clStudyBand button:hover,.clShelfNote button:hover{text-decoration:underline;text-underline-offset:.25em}
+.clProof[hidden]{display:none}
+.vb10 .clComparing{display:flex;flex-direction:column;align-items:stretch}
+.clComparing .study-media{order:1}
+.clComparing #study-photo{display:none}
+.clComparing .tones{position:static;background:transparent;box-shadow:none;padding-block:.3em}
+.clComparing .study-choices{order:2;padding:1vw 3.5vw 2vw}
+.clComparing .directions{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5vw}
+.clComparing .directions button{font-size:1.85vw;border-top:0}
+.clComparing .directions em{display:none}
+.clComparing .description{min-height:0}
+.clComparing .description p{max-width:63ch}
+.vb10 .clProof{grid-template-columns:1fr 1fr;gap:1px}
+.vb10 .clProof:not([hidden]){display:grid}
+.clProof figure{position:relative;margin:0;overflow:hidden}
+.clProof figcaption{position:absolute;z-index:1;left:5%;top:6%;pointer-events:none}
+.clProof img{aspect-ratio:1.12}
+.vb10 .clShelf{position:relative}
+.clShelf img{display:block;width:100%;height:auto}
+.vb10 .clPick{position:absolute;transform:translate(-50%,-50%);width:12.9%;height:35%;cursor:pointer;color:var(--ink);display:flex;justify-content:center;align-items:flex-end}
+.clPick span{font-size:clamp(1.1rem,1.95vw,3rem);display:grid;place-items:center;aspect-ratio:1;width:2em;border-radius:50%;background:var(--paper);box-shadow:0 .5em 1em #1113;transition:opacity .2s,translate .2s;opacity:0;translate:0 20%}
+.clPick:is(:hover,:focus-visible) span{opacity:1;translate:0}
+.vb10 .clShelfNote{border:0}
+.vb10 #range .picker{margin-bottom:0}
+.vb10 #sets{background:var(--ink);color:var(--paper)}
+.vb10 #sets .leafShift{width:auto;margin:0}
+.leaf #sets .leafLegend{margin:0 var(--space);padding-top:.6em}
+.vb10 #sets .leafWipe{aspect-ratio:1.82}
+.clNote{margin:0 var(--inset);padding:6.25vw 0 3.95vw;display:grid;grid-template-columns:56% auto;align-items:center}
+.vb10 .clNote h3{font-size:4.6vw;line-height:1;max-width:12ch;letter-spacing:-.046em}
+.vb10 #sets .duet{margin:0;padding:0 var(--space) 5.5vw}
+.vb10 #applications .public{background:var(--paper);color:var(--ink)}
+.vb10 .inuse .asset:first-child{aspect-ratio:1.69}
+@media (hover:hover) and (pointer:fine){
+ .clZoom:after{opacity:0}
+ .clZoom:is(:hover,:focus-visible):after{opacity:1}
+}
+@media (max-width:980px){
+ .vb10 .clBrief h2{font-size:6.87vw}
+ .vb10 .clBrief{padding-inline:var(--space)}
+ .clCut .clBrief{width:44%}
+ .vb10 .clTools{padding:16px 3vw 12px;gap:2vw}
+ .clSpin{margin-block:4.5vw}
+}
+@media(max-width:720px){
+ .vb10.leaf #context{display:block}
+ .vb10 .clBrief{padding:11vw var(--space) 8vw}
+ .vb10 .clBrief h2{font-size:13.6vw;margin-top:1.5rem;margin-bottom:1.4rem}
+ .vb10 .clBrief h2 br{display:none}
+ .vb10 .clBrief h2 br:after{content:' '}
+ .vb10 .clBrief p{max-width:44ch}
+ .vb10 .clPlate{display:block}
+ .clSpin{width:min(52vw,36svh);margin:7vw auto 5vw}
+ .vb10 .clAxis{font-size:13px;padding:0 .92em;gap:.6em}
+ .vb10 .clTools{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;padding:15px 4vw 9px;gap:4vw}
+ .clTools label>span{font-size:13px}
+ .clTools select{font-size:clamp(16px,4.35vw,22px)}
+ .clCut{display:flex;flex-direction:column-reverse}
+ .vb10 .clCut .clZoom{width:100%;position:relative;aspect-ratio:1.23}
+ .clCut img{object-position:90% center}
+ .clCut .clBrief{width:100%}
+ .clCut .clBrief h2,.vb10 .clBrief h2{line-height:.96}
+ .clType{padding:9vw var(--space) 6vw}
+ .clLetters{margin:.16em 0 .28em;font-size:19.1vw}
+ .clCollection{display:block}
+ .clCollection .print-spread{grid-template-columns:1fr 1fr}
+ .clCollection .print-spread .asset{aspect-ratio:1}
+ .clCollection>.clZoom img{height:auto}
+ .vb10 .clStudyBand{justify-content:flex-end}
+ .clStudyBand>span{display:none}
+ .clComparing .study-choices{padding:4vw var(--space) 5vw}
+ .clComparing .directions{display:block}
+ .clComparing .directions button{font-size:6vw}
+ .clComparing .directions em{display:inline}
+ .clProof figcaption{position:static;padding:11px 1vw 10px 4vw;font-size:12px;min-height:4em}
+ .clProof img{aspect-ratio:1}
+ .clProof .clZoom:after{display:none}
+ .vb10 .clZoom:after{top:4vw;right:4vw}
+ .vb10 .clShelfNote{font-size:clamp(12px,3.26vw,16px);gap:.5em;padding:1.8vw 0}
+ .clShelfNote button{white-space:nowrap;gap:.36em}
+ .clNote{display:block;padding:11vw 0 7vw;margin-inline:var(--space)}
+ .vb10 .clNote h3{font-size:9.2vw;max-width:none;margin-bottom:1.1rem}
+ .vb10 #sets .leafWipe{aspect-ratio:1.08}
+ .vb10 #sets .duet{padding-bottom:12vw;gap:6vw}
+ .vb10 .inuse .asset:first-child{aspect-ratio:1.36}
+}
+/* Keep the artwork at its designed scale even on wide displays. */
+.vbProject.vb10.leaf main .chapter:is(#identity,#range,#formats,#sets,#applications){padding:0!important}
+.vbProject.vb10.leaf #identity .clCut{min-height:56vw}
+.vb10 .clCollection{grid-template-columns:1.75fr 1fr}
+.vb10 .clCollection .print-spread .asset{aspect-ratio:1.78}
+.vb10 .clCollection .clZoom{min-height:0}
+.vb10 .clCollection .clZoom img{position:absolute;inset:0}
+.vbProject.vb10.leaf .clStudyBand,.vbProject.vb10.leaf .studies{margin-inline:var(--space)}
+.vbProject.vb10.leaf #range .leadtext{padding-top:7vw}
+.vbProject.vb10.leaf #range{padding-bottom:var(--space)!important}
+.vbProject.vb10.leaf #range :is(.clShelf,.picker){margin-inline:var(--space)}
+.vbProject.vb10.leaf #range .picker{scroll-margin-top:.6vw}
+.vbProject.vb10.leaf .leadtext h2{font-size:clamp(54px,6.82vw,168px)}
+.vbProject.vb10.leaf .clCut .clBrief{padding-right:2vw}
+.vb10.leaf #formats .description p{max-width:37ch}
+.vb10.leaf #formats .clComparing .description p{max-width:61ch}
+.vb10.leaf #formats .clComparing .directions button{padding-block:.8em;border-bottom:1px solid #011b1040}
+.vb10.leaf #formats .clComparing .directions button[aria-pressed=true]{border-bottom-color:currentColor}
+.vbProject.vb10.leaf #sets .leafShift{margin-inline:var(--space)}
+.vb10.leaf #sets .leafLegend{margin:0}
+.vb10.leaf .inuse .asset:first-child{aspect-ratio:1.77}
+.vb10.leaf .inuse .asset:first-child img{object-position:center 55%}
+.vb10.leaf nav .up:before{content:none!important}
+@media(min-width:721px) and (max-width:1100px){
+ .vbProject.vb10.leaf .clCut .clBrief p{max-width:30ch}
+ .vb10 .clBrief h2{font-size:6.42vw}
+ .vb10 .clCut img{object-position:70% 50%}
+}
+@media(max-width:720px){
+ .vb10 .clBrief h2 br{display:initial}
+ .vb10 .clBrief h2 br:after{content:none}
+ .vb10 .clCut .clBrief{padding:10vw var(--space) 7vw}
+ .vb10 .clBrief{padding:9vw var(--space) 7.5vw}
+ .vb10 .clBrief h2{margin-top:5vw;margin-bottom:5vw}
+ .vb10.leaf .clCollection .clZoom{aspect-ratio:1920/1228}
+ .vb10.leaf .clCollection .print-spread .asset{aspect-ratio:1}
+ .vbProject.vb10.leaf .leadtext h2{font-size:12vw}
+ .vbProject.vb10.leaf .leadtext,.vbProject.vb10.leaf #range .leadtext{padding:12vw var(--space) 8vw}
+ .vbProject.vb10.leaf #range :is(.clShelf,.picker),.vbProject.vb10.leaf .studies,.vbProject.vb10.leaf #sets .leafShift{margin-inline:0}
+ .vb10.leaf #sets .leafLegend{margin-inline:var(--space)}
+ .vb10.leaf .inuse .asset:first-child{aspect-ratio:1.37}
+ .vb10.leaf #formats .clComparing .directions{display:grid;grid-template-columns:1fr 1.4fr}
+ .vb10.leaf #formats .clComparing .directions button{font-size:4.7vw;padding-block:.62em;text-align:left}
+ .vb10.leaf #formats .clComparing .directions em{display:none}
+ .vb10 .clShelfNote button,.vb10 .clShelfNote span{font-size:inherit}
+ .vbProject.vb10.leaf #range{padding-bottom:0!important}
+}
+@media(min-width:981px) and (min-aspect-ratio:5/3){
+ .vb10 .clSpin{width:clamp(235px,calc((100svh - 17.1vw) / 1.7),25.9vw);margin-block:2.55vw 2.25vw}
+ .vb10 .clBrief{padding-block:3.5vw}
+ .vb10 .clStage:before{width:min(77%,79svh)}
+ .vb10 .clTools{padding-block:.98vw .75vw}
+ .vb10.leaf #sets .leafWipe{aspect-ratio:1.955}
+}
+@media(min-width:981px) and (min-aspect-ratio:2/1){
+ .vb10 .clBrief h2{font-size:5.7vw;margin-block:1.7vw}
+ .vb10 .clBrief p{font-size:clamp(16px,1.19vw,27px)}
+}
+.vb10.leaf .clPick:focus-visible{outline:3px solid var(--ink);outline-offset:.25em}
+.vb10 .clStage,.vb10 .clTools select,.vb10 .clTools input{touch-action:pan-y pinch-zoom}
+@media(prefers-reduced-motion:reduce){.vb10 .clPlate,.vb10 .clPick span{transition:none}}

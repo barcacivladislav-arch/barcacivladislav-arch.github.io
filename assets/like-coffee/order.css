@@ -1,0 +1,128 @@
+.vb17 #context.lcBrief{
+ --surface:#0e1428;display:grid;grid-template-columns:49% 51%;align-content:center;
+ min-height:48vw;overflow:hidden;scroll-margin-top:-60px
+}
+.vb17 .brewLead{padding:6.4vw 0 2.3vw var(--edge);color:var(--ice);position:relative;z-index:2;align-self:end}
+.vb17 #context .brewLead small{margin-bottom:3vw}
+.vb17 .lcBrief .brewLead h2{color:inherit;transform:none;font-size:5.82vw;line-height:1.04;letter-spacing:-.046em;white-space:nowrap;margin-bottom:2.3vw}
+.vb17 .brewLead em{color:var(--gold);font:inherit}
+.vb17 .brewLead em+br+em,.vb17 .brewLead em:last-child{color:#ff5a23}
+.vb17 .lcBrief .brewLead p{max-width:34ch}
+.vb17 .brewPair{grid-column:2;grid-row:1/3;position:relative;align-self:center;aspect-ratio:1.07;isolation:isolate}
+.vb17 .brewPair svg{width:91%;position:absolute;left:1.2%;top:12%;color:var(--red);transform:rotate(-8deg)}
+.vb17 .brewCup{display:block;position:absolute;left:-9%;width:67%;top:1%;aspect-ratio:824/1060;background:none;color:white;cursor:pointer;touch-action:manipulation;filter:drop-shadow(.8vw 1.6vw 1.45vw #1b070c50);padding:0}
+.vb17 .brewCup:last-child{left:34%;top:-2%}
+.vb17 .brewCup img,.vb17 .brewFrames{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.vb17 .brewFrames{background-size:500% 500%;background-repeat:no-repeat;visibility:hidden}
+.vb17 .brewCup.moving .brewFrames{visibility:visible}
+.vb17 .brewCup.moving img{visibility:hidden}
+.vb17 .brewLift{display:inline-flex;align-items:center;color:var(--ice);margin:0 0 6vw var(--edge);justify-self:start;align-self:start;gap:.88em;font-size:var(--note);letter-spacing:-.015em;min-height:44px}
+.vb17 .brewLift b{font-weight:500;letter-spacing:inherit}
+.vb17 .brewLift span,.vb17 .brewPlay i{display:grid;place-items:center;aspect-ratio:1;width:clamp(39px,3.55vw,72px);border:1px solid currentColor;border-radius:50%;transition:background .22s}
+.vb17 .brewLift span{font-size:1.44em}
+.vb17 .brewLift:hover span,.vb17 .brewPlay:hover i{background:#ffffff24}
+.vb17 .lcBrief button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.vb17 .brewCup:focus-visible{outline-offset:-3vw;border-radius:4vw}
+.vb17 .brewScene{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9}
+.vb17 .brewScene video,.vb17 .brewScene img,.vb17 .brewScene .lcZoom{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vb17 .brewScene video{opacity:0;pointer-events:none}
+.vb17 .brewScene video.visible{opacity:1}
+.vb17 .brewScene .lcZoom:after{z-index:2}
+.vb17 .lcSection .brewPlay{font:500 var(--note)/1.2 Geist,Arial;color:inherit;display:inline-flex;align-items:center;gap:.9em;letter-spacing:-.023em;white-space:nowrap;min-height:44px}
+.vb17 .brewPlay i:before{content:'';display:block;width:.76em;height:.88em;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor;margin-left:.14em}
+.vb17 .brewPlay.running i:before{margin-left:0;clip-path:polygon(0 0,34% 0,34% 100%,66% 100%,66% 0,100% 0,100% 100%,0 100%)}
+.vb17 .brewPlay[aria-busy=true] i{border-color:transparent var(--gold) var(--gold)}
+.vb17 .lcShelf figcaption,.vb17 .brewBar{background:var(--navy);color:var(--ice);padding:1.24vw var(--edge);font-size:var(--note);border-block:1px solid #ffffff27}
+.vb17 .brewRoll{display:grid;grid-template-columns:37% 63%;background:#fff5e4}
+.vb17 .brewNote{align-self:center;padding:4.3vw 3.4vw 4.3vw var(--edge)}
+.vb17 .lcSection .brewNote h3{margin-bottom:1.7vw;font-size:3.58vw}
+.vb17 .brewNote small{margin-bottom:1.3vw}
+.vb17 .brewNote .brewPlay{margin-block:2.2vw .65vw}
+.vb17 .brewNote .brewPlay:hover i{background:#ff921240}
+.vb17 .brewRoll .brewScene{height:100%;width:100%;aspect-ratio:auto}
+.vb17 .brewRoll .brewScene video{object-fit:contain;background:var(--navy)}
+.vb17 .lcRoast .lcHead{padding-block:5.1vw 4.6vw}
+.vb17 .lcRoast .brewScene img{aspect-ratio:auto}
+.vb17 .brewBar,.vb17 .brewStops,.vb17 .brewLinks{display:flex;align-items:center;justify-content:space-between;gap:2.2vw}
+.vb17 .brewBar :is(.brewPost,[data-frame]){min-height:44px;color:inherit;letter-spacing:-.012em;font-size:inherit;white-space:nowrap}
+.vb17 .brewBar :is(.brewPost,[data-frame]):hover,.vb17 .brewStops button[aria-pressed=true]{color:var(--gold);text-decoration:underline;text-underline-offset:.4em}
+.vb17 #social.lcSection{--surface:var(--navy)}
+.vb17 #social.lcSection .lcHead{color:var(--ice)}
+.vb17 #social.lcSection h2{color:var(--gold);font-size:5.25vw}
+.vb17 #social .brewScene{touch-action:manipulation;user-select:none;cursor:pointer}
+.vb17 .brewCarrier{background:#fff4e0}
+.vb17 .brewCarrier .lcHead{padding-block:5.4vw 4.1vw}
+.vb17 .brewCarrier .brewScene,.vb17 .brewCarrier .brewScene .lcZoom{cursor:grab;touch-action:pan-y pinch-zoom;user-select:none}
+.vb17 .brewCarrier .brewScene .lcZoom:active{cursor:grabbing}
+.vb17 .brewCarrier .brewBar{display:grid;grid-template-columns:26% 1fr 26%;padding-block:1.9vw}
+.vb17 .brewCarrier .brewPlay{justify-self:start}
+.vb17 .brewCarrier .lcTextLink{color:inherit;justify-self:end}
+.vb17 .brewTrack input{appearance:none;display:block;cursor:ew-resize;margin:0;height:40px;width:100%;background:linear-gradient(to right,#ff9212 var(--turn,57%),#ffffff55 var(--turn,57%)) center/100% 2px no-repeat}
+.vb17 .brewTrack input::-webkit-slider-thumb{appearance:none;background:#ff9212;width:18px;height:18px;border-radius:50%}
+.vb17 .brewTrack input::-moz-range-thumb{background:#ff9212;width:18px;height:18px;border-radius:50%}
+.vb17 .brewTrack div{position:relative;display:flex;align-items:center;justify-content:space-between;margin-top:-5px}
+.vb17 .brewTrack button:nth-child(2){position:absolute;left:62%;transform:translateX(-50%)}
+.vb17 .brewTrack button[aria-pressed=true]{color:var(--gold)}
+@media(min-width:761px) and (max-width:1090px){
+ .vb17 .brewLead{padding-block:4.4vw 1.75vw}
+ .vb17 .brewLift{margin-bottom:4vw}
+ .vb17 .lcBrief .brewLead p{max-width:31ch}
+ .vb17 .brewNote{padding:4vw 2.8vw}
+ .vb17 .brewRoll{grid-template-columns:40% 60%}
+ .vb17 .brewNote p{font-size:15px}
+ .vb17 .brewCarrier .brewBar{grid-template-columns:25% 1fr 29%}
+ .vb17 .brewBar,.vb17 .brewBar .brewPlay,.vb17 .brewBar .lcTextLink{font-size:13px}
+}
+@media(max-width:760px){
+ .vb17 #context.lcBrief{display:flex;flex-direction:column;align-items:stretch}
+ .vb17 .brewLead{padding:10vw var(--edge) 0;align-self:stretch}
+ .vb17 #context .brewLead small{margin-bottom:5.5vw}
+ .vb17 .lcBrief .brewLead h2{font-size:11.5vw;margin-bottom:5vw}
+ .vb17 .lcBrief .brewLead p{max-width:41ch}
+ .vb17 .brewPair{width:min(97vw,530px);margin-top:3vw}
+ .vb17 .brewLift{margin:-1vw auto 7vw;position:relative}
+ .vb17 .lcShelf .brewScene{aspect-ratio:1.5}
+ .vb17 .lcShelf figcaption{align-items:center;gap:1em;padding-block:2vw}
+ .vb17 .lcShelf figcaption>span{max-width:34%;text-align:right}
+ .vb17 .brewPlay span{font-size:clamp(12px,3.3vw,15px)}
+ .vb17 .brewRoll{display:flex;flex-direction:column}
+ .vb17 .brewNote{padding:9vw var(--edge) 6vw;align-self:stretch}
+ .vb17 .brewNote small{margin-bottom:4vw}
+ .vb17 .lcSection .brewNote h3{font-size:8vw;margin-bottom:4vw}
+ .vb17 .brewNote .brewPlay{margin-block:4.8vw 0;margin-right:4vw}
+ .vb17 .brewNote .lcTextLink{margin-top:1.5vw}
+ .vb17 .brewRoll .brewScene{aspect-ratio:16/9;height:auto}
+ .vb17 .lcRoast .lcHead{padding-block:9vw 7vw}
+ .vb17 .brewBar{flex-direction:column;align-items:start;gap:2vw;padding:3vw var(--edge)}
+ .vb17 .brewStops,.vb17 .brewLinks{width:100%;gap:0;justify-content:space-between}
+ .vb17 .brewBar :is(.brewPost,[data-frame]){font-size:clamp(11.5px,3.25vw,15px)}
+ .vb17 .brewSocial,.vb17 .brewBlends{display:flex;flex-direction:column-reverse}
+ .vb17 .brewBar{border:0}
+ .vb17 #social.lcSection h2{font-size:8.7vw}
+ .vb17 #social .lcHead{padding-bottom:3vw}
+ .vb17 .brewCarrier .lcHead{padding:10vw var(--edge) 7vw}
+ .vb17 .brewCarrier .brewScene{aspect-ratio:1.05}
+ .vb17 .brewCarrier .brewBar{display:flex;padding-block:4vw;align-items:stretch}
+ .vb17 .brewCarrier .lcTextLink{align-self:start}
+ .vb17 .brewCarrier .brewPlay{align-self:start}
+}
+@media(max-width:360px){
+ .vb17 .brewLinks button{font-size:11px}
+ .vb17 .brewCarrier .brewBar{gap:0}
+ .vb17 .lcShelf figcaption>span{max-width:30%}
+}
+
+
+.vb17 .brewSocial .brewScene .brewLike{position:absolute;width:15%;top:48%;color:white;filter:drop-shadow(0 .55vw .9vw #450e0655);transform:translate(-50%,-50%);pointer-events:none;z-index:3}
+.vb17 .brewScene video{z-index:1}
+.vb17 .brewScene .lcZoom{z-index:0}
+.vb17 .brewScene .lcZoom:focus-visible{z-index:2}
+.vb17 .brewScene .lcZoom:focus-visible img{opacity:0}
+.vb17 .brewScene .lcZoom:focus-visible:has(+video:not(.visible)) img{opacity:1}
+.vb17 .brewTrack{width:100%;min-width:0}
+.vb17 .lcBrief .brewCup{cursor:pointer}
+.vb17 .lcBrief .brewCup:focus-visible{outline:2px solid #fff}
+@media(min-width:761px) and (max-width:920px){
+ .vb17 .brewCarrier .brewBar{grid-template-columns:24% 1fr 30%;gap:1.6vw}
+ .vb17 .brewCarrier .brewPlay,.vb17 .brewCarrier .lcTextLink{font-size:12px}
+}

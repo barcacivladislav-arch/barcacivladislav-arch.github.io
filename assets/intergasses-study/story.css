@@ -1,0 +1,111 @@
+/* Two Ways In */
+body.case.p7{--field:#060b0f;--shade:linear-gradient(180deg,#03090f77,transparent 21%,transparent 77%,#02060cb3)}
+body.case.p7 #pressure{background:#060b0f;color:#f6fafc}
+body.case.p7 #pressure .cinemaScene{inset:0 -4% 0 auto;width:70%;height:100%;mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
+body.case.p7 #pressure .cinemaScene img{object-fit:cover;object-position:49% 42%}
+body.case.p7 #pressure .coverType h1{font-size:min(7.5vw,14vh);color:#e6f4ff}
+body.case.p7 #pressure .coverType p{font-size:clamp(16px,1.35vw,30px);letter-spacing:-.03em}
+.vb7 #context .igCredit{max-width:38ch;color:#204460}
+.vb7 #context.igBrief p{margin-bottom:2.4vw}
+.vb7 .igSection .sceneCue{display:flex;align-items:center;width:fit-content;gap:.56em;font:500 var(--note)/1.2 Geist,Arial,sans-serif;letter-spacing:-.02em;margin-top:1.55vw}
+.vb7 .sceneCue i{display:grid;place-items:center;width:2.45em;height:2.45em;border-radius:50%;border:1px solid;transition:transform .28s}
+.vb7 .sceneCue i:after{content:'';border-left:.57em solid currentColor;border-block:.38em solid transparent;margin-left:.14em}
+.vb7 .sceneCue:hover i{transform:scale(1.13)}
+.vb7 .sceneCue span{opacity:.76;font-variant-numeric:tabular-nums}
+.vb7 .sceneCue[aria-busy=true]{cursor:progress;opacity:.65}
+.vb7 .fork{display:grid;grid-template-columns:42% 54%;align-items:center;justify-content:space-between;padding:6.5vw var(--edge);background:radial-gradient(ellipse at 92% 70%,#145179,transparent 65%),#041b2e;color:white}
+.vb7 .fork small{color:#abe2ff}
+.vb7 .fork h2{font-size:5.7vw;color:#e3f7ff}
+.vb7 .ask .igWays{margin:2vw 0 1.15vw}
+.vb7 .answer p{max-width:35ch;min-height:6em}
+.vb7 .answer .igFollow{display:inline-flex;align-items:center;gap:.5em;min-height:44px;margin-top:1.45vw;font-size:var(--note);color:#91ecff;border-bottom:1px solid #91ecff88}
+.vb7 .answer .sceneCue{display:inline-flex;margin:1.45vw 0 0 2vw}
+.vb7 .routeStage{display:grid;gap:1.5vw}
+.vb7 .query{display:flex;justify-content:space-between;align-items:center;gap:1em;width:100%;padding:.4em .4em .4em 1.45em;font:400 clamp(18px,2.1vw,54px)/1.15 Space,Arial,sans-serif;letter-spacing:-.05em;color:#051b2e;background:#f4fcff;border-radius:3em}
+.vb7 .query i{height:2em;width:2em;background:#2579b5;border-radius:50%;position:relative}
+.vb7 .query i::before,.vb7 .query i::after{content:'';position:absolute;left:28%;top:26%;width:30%;height:30%;border:2px solid white;border-radius:100%}
+.vb7 .query i::after{left:60%;top:59%;width:20%;height:2px;border:none;background:white;transform-origin:0 50%;transform:rotate(45deg);border-radius:0}
+.vb7 .routeWindow{aspect-ratio:2288/1538;border-radius:1vw;overflow:hidden;box-shadow:0 2vw 6vw #020a1552;background:#f2f4f6;display:grid;place-items:center}
+.vb7 .routeWindow img:last-child{clip-path:inset(0 0 26%);transform:translateY(13%)}
+.vb7 .locationShot .igZoom{height:53vw}
+.vb7 .locationShot .igZoom img{height:100%;object-fit:cover;object-position:50% 49%}
+.vb7 .query:hover i{background:#041b2e}
+.vb7 .shopReader{background:linear-gradient(140deg,#dceefa,#a5cce4);padding:1vw var(--edge) 3vw;scroll-margin-top:55px}
+.vb7 .readerBar,.vb7 .shopReader .igCaption{display:flex;align-items:center;justify-content:space-between;gap:1vw}
+.vb7 .readerBar{padding-top:.6vw}
+.vb7 .readerBar .sizes{font-size:var(--note);gap:1.2vw}
+.vb7 .shopReader .igDepth{margin:0 0 .95vw;gap:1.2em}
+.vb7 .shopReader .igDesktop{width:100%;height:min(48vw,66svh);margin:auto;border-radius:8px;box-shadow:0 1vw 3.2vw #05395733,0 0 0 1px #ffffffbb;background:white}
+.vb7 .shopReader .phoneMode .igDesktop{height:min(48vw,66svh);width:auto;aspect-ratio:460/944;border-radius:1.5vw;outline:6px solid #071c2a}
+.vb7 .shopReader .igCaption{color:#041b2e;padding:2.4vw 0 0;align-items:baseline}
+.vb7 .shopReader .igCaption p{max-width:62ch}
+.vb7 .shopReader .igCaption small{margin:0;white-space:nowrap}
+.vb7 #checkout .igIntro .sceneCue{display:inline-flex;margin-right:1em}
+.vb7 .igOrders{display:grid;grid-template-columns:36% 57%;justify-content:space-between;align-items:center}
+.vb7 #checkout .igOrder{display:block}
+.vb7 .igOrder .igCopy .igFull{display:inline-flex;margin-right:1em}
+.vb7 .sampleOrder{background:#fff;color:#041b2e;box-shadow:0 1.5vw 4vw #16497416;padding:3.3vw;border-radius:1vw}
+.vb7 .lineItem,.vb7 .sampleEnd{display:flex;align-items:center;justify-content:space-between;gap:1vw}
+.vb7 .lineItem{justify-content:flex-start;gap:2.2vw}
+.vb7 .lineItem img{width:17%}
+.vb7 .lineItem h3{font-size:3.1vw;margin-bottom:.3em}
+.vb7 .lineItem small{margin:0 0 1em;color:#275c83}
+.vb7 .sampleEnd{font-size:var(--note)}
+.vb7 .sampleEnd button{background:#216f9e;color:white;line-height:1.1;border-radius:4em;padding:.6em 1.2em}
+.vb7 .sampleEnd button:hover{background:#041b2e}
+.vb7 .reviewLine{display:none}
+.vb7 .sampleOrder[data-step="2"] .reviewLine{display:flex;justify-content:space-between;margin-top:1.75em}
+.vb7 .sampleOrder[data-step="2"] .igSample>div>div{display:none}
+.vb7 .sampleOrder[data-step="2"] .igSample{display:flex;align-items:center;justify-content:space-between}
+.vb7 .sampleOrder[data-step="2"] .igSample small{font-size:var(--copy);margin:0}
+.vb7 .igSection .igDepth input{color:#176396}
+.vb7 .igSection .igFollow{text-decoration:none}
+.vb7 .finish{display:flex;align-items:center;justify-content:space-between;padding:2vw var(--edge);font-size:var(--note)}
+.vb7 .finish .sceneCue{margin:0}
+.vb7 .igSection .igPhoto .igZoom.igOffer{height:55vw}
+.vb7 .igSection .igPhoto .igZoom.igOffer img{object-position:center}
+@media(min-aspect-ratio:19/10){body.case.p7 #pressure .cinemaScene{width:64%;right:0}body.case.p7 #pressure .cinemaScene img{object-position:50% 32%}}
+@media(max-aspect-ratio:6/5) and (min-height:501px){
+ body.case.p7 #pressure .cinemaScene{width:100%;inset:29% 0 auto;height:65%;mask-image:linear-gradient(transparent,#000 14%,#000 82%,transparent)}
+ body.case.p7 #pressure .cinemaScene img{object-fit:cover;object-position:center}
+ body.case.p7 #pressure .coverType h1{font-size:min(16vw,11svh)}
+ body.case.p7 #pressure .coverType p{font-size:clamp(15px,3.8vw,22px)}
+}
+@media(max-aspect-ratio:7/10) and (min-height:501px){
+ body.case.p7 #pressure .cinemaScene{top:29%;height:min(60%,110vw);mask-image:linear-gradient(transparent,#000 13%,#000 85%,transparent)}
+ body.case.p7 #pressure .coverType{margin-top:3vw}
+}
+@media(max-width:760px){
+ .vb7 .igSection .fork h2{font-size:11.65vw}
+ .vb7 .answer p{min-height:0}
+ .vb7 #context.igBrief p{margin-bottom:6vw}
+ .vb7 #context .igCredit{max-width:32ch}
+ .vb7 .fork{display:block;padding:13vw var(--edge) 10vw}
+ .vb7 .ask .igWays{margin:5vw 0 4vw}
+ .vb7 .answer .sceneCue{margin:4vw 0 0 5vw}
+ .vb7 .answer .igFollow{margin-top:4vw}
+ .vb7 .routeStage{margin-top:7vw;gap:4vw}
+ .vb7 .routeWindow{border-radius:2vw}
+ .vb7 .locationShot .igZoom,.vb7 .igSection .igPhoto .igZoom.igOffer,.vb7 .igPhoto .igZoom{height:80vw}
+ .vb7 .igSection .sceneCue{margin-top:4vw}
+ .vb7 .shopReader{padding:4vw var(--edge) 8vw}
+ .vb7 .readerBar,.vb7 .shopReader .igCaption{display:block}
+ .vb7 .readerBar .igTabs{justify-content:space-between;gap:0;font-size:clamp(13px,3.65vw,20px)}
+ .vb7 .readerBar .sizes{justify-content:flex-start;gap:5vw}
+ .vb7 .shopReader .igDepth{margin-bottom:4vw}
+ .vb7 .shopReader .igDesktop{height:60vw}
+ .vb7 .shopReader .phoneMode .igDesktop{height:min(125vw,56svh);border-radius:5vw}
+ .vb7 .shopReader .igCaption{padding-top:6vw}
+ .vb7 .shopReader .igCaption small{margin-top:3vw}
+ .vb7 .igOrders{display:flex;flex-direction:column;align-items:stretch;gap:6vw}
+ .vb7 .sampleOrder{padding:5vw;border-radius:3vw}
+ .vb7 .lineItem{gap:4vw}
+ .vb7 .lineItem small{margin-bottom:.55em}
+ .vb7 .lineItem h3{font-size:6.75vw}
+ .vb7 .sampleEnd{gap:3vw}
+ .vb7 .sampleEnd>*{max-width:50%}
+ .vb7 .finish{padding-block:6vw;gap:4vw}
+ .vb7 .finish>span{font-size:0}
+ .vb7 .finish>span:before{content:'Two Ways In';font-size:var(--note)}
+ .vb7 .finish .sceneCue{margin:0;flex-shrink:0}
+}

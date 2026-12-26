@@ -1,0 +1,83 @@
+body.vbProject.vb13 #context.cmPrologue{display:grid;grid-template-columns:45fr 55fr;align-items:stretch;background:#293b31;color:#f8edd9;scroll-margin-top:0}
+.cmIntro{box-sizing:border-box;min-width:0;width:100%;padding:5.7vw 4.5vw 5vw var(--inset);align-self:center}
+body.vb13 .cm .cmIntro h2{color:#f2d3a7;line-height:.91;font-size:5.82vw;margin:0 0 2vw;letter-spacing:-.05em;text-wrap:pretty}
+body.vb13 .cmIntro p{max-width:33ch;margin-top:1em;font-size:clamp(16px,1.31vw,26px)}
+.cmMacro,.cmTrack{position:relative;overflow:hidden;isolation:isolate}
+.cmMacro{min-height:50vw;background:#2a3c32}
+body.vb13 .cm :is(.cmMacro,.cmTrack) :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cm :is(.cmMacro,.cmTrack) video:not(.visible){opacity:0}
+.cmPlayer,.cmVisit,.cmLinePlay,.cmVisit button{display:flex;align-items:center;font-size:var(--label);gap:1em}
+.cmPlayer{margin-top:3vw;gap:1.55vw;color:#f2d3a7}
+.cmPlayer input{width:0;flex:1;min-width:0;height:44px;background:transparent;appearance:none;cursor:ew-resize}
+.cmPlayer input::-webkit-slider-runnable-track{height:1px;background:#ffedc976}
+.cmPlayer input::-webkit-slider-thumb{appearance:none;width:14px;height:14px;margin-top:-7px;border-radius:100%;background:#f2d3a7}
+.cmLinePlay,.cmVisit button{white-space:nowrap;gap:.8em}
+.cmLinePlay i,.cmVisit i{width:clamp(44px,3.8vw,72px);aspect-ratio:1;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center}
+.cmLinePlay i:after,.cmVisit i:after{content:'';border-block:.36em solid transparent;border-left:.58em solid currentColor;transform:translateX(10%)}
+.cm :is(.cmLinePlay,.cmVisit button).moving i:after{transform:none;width:.33em;height:.75em;border:0;border-inline:.15em solid currentColor;box-sizing:content-box}
+.cmLinePlay:hover i{color:var(--pine);background:#f2d3a7}
+.cmVisit{justify-content:space-between;margin:0 var(--inset);padding:1vw 0 1.5vw;border-top:1px solid #273d2e33}
+.cmVisit i{width:44px}
+.cmVisit button:hover i{background:var(--pine);color:#fff7e7}
+.cmPaper{position:relative;line-height:0}
+.cmPaper img{background:#eee9e2}
+.cm .cmHit.focusPiece{outline:2px solid #fff9db;box-shadow:0 0 0 4px #35473588,0 0 0 100vw #14211745;z-index:1}
+.cmPage{scrollbar-gutter:auto}
+.cm .cmMini img{transform:none}
+.cm .cmMini:nth-child(2) img{clip-path:none}
+.cm .cmFan .cmMini:nth-child(n+2)>span::before{background-image:url('bar-517.webp')}
+.cm .cmRoutes{background:radial-gradient(ellipse at 68% -12%,#67566d,transparent 71%),linear-gradient(112deg,#30273d 22%,#372e44)}
+.cmMedia>.cmPane:nth-child(1) .cmSocial{background:#272e3a}
+.cmMedia>.cmPane:nth-child(2) .cmSocial{background:#673521}
+.cmMedia>.cmPane:nth-child(3) .cmSocial{background:#243832}
+.cm .cmPost{width:min(20vw,342px);box-shadow:1vw 1.4vw 3vw #12090655}
+.cmRail{background:#261c17;color:#f8ecdc}
+.cmRailHead{display:grid;grid-template-columns:1.4fr 1fr;gap:3vw;padding:5.2vw var(--inset) 4vw;align-items:center}
+body.vb13 .cmRailHead h2{font-size:6.25vw;color:#f7d8ac}
+body.vb13 .cmRailHead p{max-width:36ch;justify-self:end}
+.cmTrack{aspect-ratio:16/9;touch-action:pan-y}
+.cmSwatches{position:absolute;bottom:3%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;padding:6px;border-radius:80px;background:#1a110ed9;color:#fff4e8;font-size:var(--label);backdrop-filter:blur(16px)}
+.cmSwatches button{display:flex;align-items:center;gap:.6em;min-height:46px;padding:.66em 1.05em;border-radius:80px;font:inherit}
+.cmSwatches button:before{content:'';width:1.32em;aspect-ratio:1;border-radius:50%;background:var(--felt);box-shadow:inset 0 0 0 1px #ffedc844}
+.cmSwatches button[aria-pressed=true]{color:#231c16;background:#f8ead4}
+.cmSwatches button:hover:not([aria-pressed=true]){background:#fff2}
+body.vb13 .cm .cmEnd h3{color:#efc992}
+@media(min-width:701px) and (max-width:1030px){
+ .cmIntro{padding:4vw}
+ body.vb13 .cm .cmIntro h2{font-size:5.95vw}
+ .cm .cmPick.cmRoute{gap:2vw}
+ .cm .cmDevice button{padding-inline:1em}
+ .cm .cmMacro{min-height:0}
+ body.vb13 .cm .cmMacro :is(img,video){object-fit:contain}
+}
+@media(max-width:700px){
+ body.vbProject.vb13 #context.cmPrologue{display:flex;flex-direction:column}
+ .cmIntro{padding:10vw var(--inset) 6vw}
+ body.vb13 .cm .cmIntro h2{font-size:11.8vw;margin-bottom:6vw;text-wrap:balance}
+ body.vb13 .cmIntro p{font-size:17px;max-width:none}
+ .cmPlayer{gap:6vw;margin-top:7vw}
+ .cmMacro{aspect-ratio:1.1}
+ .cm .cmPick.cmRoute{gap:4vw}
+ .cmVisit{padding:3vw 0 4vw}
+ .cmVisit>span{font-size:13px}
+ .cm .cmPost{width:100%}
+ .cmRailHead{display:block;padding:11vw var(--inset) 7vw}
+ body.vb13 .cmRailHead h2{font-size:11.5vw}
+ body.vb13 .cmRailHead p{max-width:none;margin-top:5vw}
+ .cmTrack{aspect-ratio:auto;height:calc(87vw + 84px)}
+ body.vb13 .cm .cmTrack :is(img,video){height:87vw;object-position:var(--pan,44%) 50%}
+ .cmSwatches{bottom:13px}
+ .cmSwatches button{font-size:14px;gap:.4em;padding:0 3vw}
+}
+@media(max-width:365px){
+ .cm .cmPick.cmRoute{font-size:13px;gap:3.3vw}
+ .cmVisit>span{display:none}
+ .cmVisit{justify-content:center}
+ .cmSwatches button{padding:0 2.4vw;font-size:13px}
+}
+
+
+.cmPlayer .cmLinePlay span{min-width:8.6em}
+.cmTrack video,.cmMacro video{display:block}
+@media(min-width:701px){.cmTrack .cmSwatches{left:var(--inset);transform:none;bottom:6%}}
+@media(max-width:365px){.cmPlayer .cmLinePlay span{min-width:8.3em}}

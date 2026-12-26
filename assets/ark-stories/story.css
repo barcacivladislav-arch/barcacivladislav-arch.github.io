@@ -1,0 +1,207 @@
+@font-face{font-family:ArkDisplay;src:url(Anton.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:ArkBody;src:url(Inter.woff2) format("woff2");font-weight:400 600;font-display:swap}
+body:is(.vb9,.vb18){--ad-ink:#0a1a28;--ad-paper:#f6f6f2;--ad-orange:#fa6337}
+.arkArt,.arkObject,.acLeaves,.acRoadVisual,.adBanner,.adRoof,.adInside{display:block;position:relative;overflow:hidden;isolation:isolate}
+.arkArt{padding:0;width:100%;cursor:zoom-in}
+.arkArt i{display:grid;place-items:center;position:absolute;z-index:2;right:1.6vw;top:1.6vw;background:#f9f8f2;color:#151c21;width:clamp(39px,3.55vw,66px);aspect-ratio:1;border-radius:50%;font:400 25px/1 Geist;opacity:0;transition:opacity .2s}
+.arkArt:is(:hover,:focus-visible) i{opacity:1}
+.vbProject :is(.arkArt,.arkPlay,.adSteps button,.adDial button,.adDial input):focus-visible{outline:3px solid #ff7444;outline-offset:-4px}
+body :is(.adStory,.acScene) video[data-take]{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;z-index:2}
+body :is(.adStory,.acScene) video.visible[data-take]{opacity:1}
+.vbProject :is(.adStory,.acScene) .arkPlay{position:relative;display:inline-flex;align-items:center;gap:.8em;min-height:44px;z-index:3;white-space:nowrap;letter-spacing:-.02em;color:white;font:500 clamp(14px,1.15vw,24px)/1.2 ArkBody,sans-serif}
+.arkPlay b{font-weight:500;letter-spacing:-.025em}
+.arkPlay span{display:grid;place-items:center;width:clamp(42px,3.7vw,72px);aspect-ratio:1;border:1px solid #ffffffac;border-radius:50%;transition:background .22s}
+.arkPlay span:before{content:"";width:.65em;height:.8em;margin-left:.11em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+.arkPlay.running span:before{margin-left:0;clip-path:polygon(0 0,32% 0,32% 100%,68% 100%,68% 0,100% 0,100% 100%,0 100%)}
+.arkPlay:hover span{background:#ffffff2e}
+.vbProject :is(.adBanner,.arkObject)>.arkPlay{position:absolute;left:2vw;bottom:2vw;background:#07101bd9;border-radius:5em;padding:5px 1.3em 5px 5px}
+.vbProject .arkObject>.arkPlay{background:#171411dc}
+.vbProject .acRoad .arkPlay{margin-top:1.35vw}
+.vbProject .acRoad .arkPlay span{width:37px}
+.vb18 .acRoadVisual video[data-take]{object-fit:contain;background:var(--b)}
+.vb18 .acRoadVisual.is-playing .acPanel{visibility:hidden}
+.vb18 #identity .acLab{display:grid;grid-template-columns:41% 59%;align-items:stretch}
+.vb18 #identity .acWheel{width:100%;aspect-ratio:1.03}
+.vb18 #identity .acWheel svg{width:61%}
+.vb18 #identity .arkObject{background:#25211e}
+.vb18 #identity .arkObject img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vb18 #identity .arkSignature{display:grid;grid-template-columns:46% 54%;align-items:stretch}
+.vb18 #identity .arkSignature img{height:100%;object-fit:cover}
+.vb18 #identity .arkSignature button:first-child{background:#282423}
+.vb18 #identity .arkSignature button:first-child img{object-fit:contain}
+.vb18 .acLeaves .acPanel:not([hidden]){animation:none}
+.vb18 .acLeaves .acPanel img,.vb18 .acLeaves video{aspect-ratio:16/9}
+.vb18 .acSky img[data-src]{visibility:hidden}
+.vb18 #guide .acHead h2{font-size:clamp(58px,6.65vw,170px)}
+.vb18 #guide .acHead h2 br{display:block}
+.vb18 .acScene .acRoad .acNote{padding-block:3.6vw}
+/* Development */
+.vbProject.vb9 :is(.adDawn,.adIntro,.adStory){font:440 clamp(16px,1.38vw,30px)/1.48 ArkBody,Arial,sans-serif;letter-spacing:-.024em}
+.vbProject.vb9 .adDawn{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:47vw;background:var(--ad-ink);color:var(--ad-paper);margin:0;padding:5vw}
+.vb9 .adDawn img,.vb9 .adDawn:after{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-1}
+.vb9 .adDawn:after{content:"";background:linear-gradient(90deg,rgba(8,15,24,.87),rgba(8,15,24,.38) 46%,transparent 75%),linear-gradient(transparent 62%,rgba(5,14,24,.5))}
+.vbProject.vb9 .adDawn h2,.vbProject.vb9 .adStory .arkHead :is(h2,h3),.vbProject.vb9 .adInside h3{margin:0;color:inherit;text-wrap:balance;font:400 clamp(56px,6.15vw,164px)/1.015 ArkDisplay,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.025em}
+.vbProject.vb9 .adDawn h2{font-size:7vw;text-wrap:initial}
+.vbProject.vb9 .adIntro{background:var(--ad-ink);color:var(--ad-paper);display:grid;grid-template-columns:38% auto;padding:5.7vw 5vw 6.7vw}
+.vb9 .adIntro>div:first-child{color:#ffa082}
+.vbProject.vb9 .adIntro p{font-size:clamp(25px,2.4vw,55px);max-width:37ch;line-height:1.22;letter-spacing:-.043em;text-wrap:pretty;margin:0}
+.vb9 .adIntro a{display:inline-block}
+.vbProject.vb9 main :is(#street,#identity,#crew,#system).adStory{margin:0;border:0;padding:0;max-width:none;width:100%;color:var(--ad-ink);background:var(--ad-paper)}
+.vbProject.vb9 .adStory .arkHead{display:grid;align-items:end;grid-template-columns:51% 42%;gap:7%;padding:6.7vw 5vw 4.2vw}
+.vbProject.vb9 .adStory .arkHead p,.vbProject.vb9 #street .walkText p{margin:0;color:inherit;font:inherit;max-width:39ch;text-wrap:pretty}
+.vbProject.vb9 #street .arkWalk{margin:0 5vw 6vw}
+.vbProject.vb9 #street .arkWalk .bays{aspect-ratio:2.24;isolation:isolate}
+.vbProject.vb9 .bays img{object-fit:cover;object-position:50% 87%}
+.vbProject.vb9 .arkWalk .bays b{width:clamp(36px,3.05vw,62px);font-size:clamp(14px,1.1vw,21px);top:9%}
+.vbProject.vb9 .arkWalk .walkText{align-items:start;grid-template-columns:35% 45% auto;min-height:9em;padding-top:2.2vw}
+.vb9 .walkText .resetArk{justify-self:end;min-height:44px}
+.vb9 .adDrive,.vb9 .adPosters,.vb9 .adManual,.vb9 .adTower{background:var(--ad-ink);color:var(--ad-paper)}
+.vbProject.vb9 .adDrive .arkHead h3,.vbProject.vb9 .adManual .arkHead h3{color:#ff734b}
+.vb9 :is(.adStory,.adIntro) [hidden]{display:none!important}
+.vb9 .adStory img{display:block;height:auto;width:100%}
+.vb9 .adBanner .arkArt,.vb9 .adSign .arkArt,.vb9 .adPrint .arkArt{aspect-ratio:2.388}
+.vb9 :is(.adOutdoors,.adPairs,.adHat,.adWear,.adTower){display:grid;grid-template-columns:1fr 1fr}
+.vb9 .adTower{grid-template-columns:37% 63%}
+.vb9 .adWear{grid-template-columns:37% 63%}
+.vb9 .adStory .arkArt img,.vb9 .adInside img,.vb9 .adRoof img{display:block;object-fit:cover;width:100%;height:100%}
+.vb9 .adPairs .arkArt:first-child{background:#d85d36}
+.vb9 .adPairs .arkArt:first-child img{object-fit:contain}
+.vb9 .adOutdoors .arkArt,.vb9 .adPairs .arkArt{aspect-ratio:1.75}
+.vb9 .adHat{grid-template-columns:34% 66%}
+.vb9 .adHat button{aspect-ratio:auto}
+.vb9 .adHat button:first-child img{object-position:39% center}
+.vb9 .adPosters{display:grid;grid-template-columns:35% 65%;align-items:center}
+.vbProject.vb9 .adPosters .arkHead{display:block;padding:4vw 4vw 4vw 5vw}
+.vbProject.vb9 .adPosters .arkHead h3{margin-bottom:2vw;color:#ff794c}
+.vb9 .adRow,.vb9 .adReader{display:flex;flex-direction:column-reverse}
+.vb9 .adRow{flex-direction:column}
+.vb9 .adSteps{display:flex;gap:2.4vw;align-items:center;padding:1.05vw 0;font-size:clamp(15px,1.25vw,24px)}
+.vb9 .adSteps button{min-height:44px;text-align:center;white-space:nowrap}
+.vb9 .adSteps button[aria-pressed=true]{color:#ff8a60;text-decoration:underline;text-underline-offset:.45em}
+.vb9 .adSteps button:hover{color:#ffba94}
+.vb9 .adRow .arkArt{aspect-ratio:1.83}
+.vb9 .adRow .arkArt img{object-position:50% 50%}
+.vb9 .adTower .adRoof{aspect-ratio:1.62;background:#0b141f}
+.vb9 .adInside img{position:absolute;inset:0;object-position:65% 50%}
+.vbProject.vb9 .adInside h3{position:absolute;inset:auto 0 0;padding:10vw 3vw 3vw 5vw;background:linear-gradient(transparent,#030c16e6);font-size:5.4vw}
+.vb9 .adDial{display:flex;align-items:center;gap:1.6vw;position:absolute;inset:auto 0 0;z-index:3;padding:3.7vw 3vw 2vw;background:linear-gradient(transparent,#020a16d9);font-size:clamp(14px,1.15vw,23px)}
+.vb9 .adDial .adTop{white-space:nowrap;min-height:44px}
+.vb9 .adDial input{display:block;flex:1;min-width:40px;height:44px;accent-color:var(--ad-orange);cursor:ew-resize}
+.vb9 .adManual{padding:0 5vw 6vw}
+.vbProject.vb9 .adManual .arkHead{padding-inline:0;padding-bottom:2vw}
+.vb9 .adReader .pane{display:grid;place-items:center;background:#101b28;height:min(51vw,85vh)}
+.vb9 .adReader .arkArt{height:100%;width:100%;min-height:0}
+.vb9 .adReader .arkArt img{height:100%;object-fit:contain}
+.vb9 .adReader .pane:first-child img{object-fit:cover}
+.vb9 .adReader .adSteps{border-top:1px solid #ffffff47}
+@media(min-width:761px){.vb9 .adReader .pane:not([hidden]),.vb9 .adRow .pane:not([hidden]){animation:arkIn .38s ease-out}}
+@keyframes arkIn{from{opacity:.54}to{opacity:1}}
+@media(max-width:980px){
+ .vbProject.vb9 .adStory .arkHead :is(h2,h3){font-size:5.8vw}
+ .vbProject.vb9 .adStory .arkHead{grid-template-columns:44% 51%;gap:5%}
+ .vbProject.vb9 .adPosters .arkHead h3{font-size:5vw}
+ .vb9 .adPosters{grid-template-columns:40% 60%}
+ .vb9 .adTower{grid-template-columns:33% 67%}
+ .vb9 .adDial{gap:1.1vw;padding-inline:1.6vw}
+ .vb18 .acScene .acRoad .acNote{padding-block:4.7vw}
+}
+@media(max-width:760px){
+ .vb18 #identity .acLab,.vb18 #identity .arkSignature{display:block}
+ .vb18 #identity .acLab{display:flex;flex-direction:column-reverse}
+ .vb18 #identity .acWheel{aspect-ratio:1.14}
+ .vb18 .arkObject{aspect-ratio:1.43}
+ .vb18 #identity .arkSignature button:first-child{aspect-ratio:2.45}
+ .vb18 #identity .arkSignature button:first-child img{object-fit:cover}
+ .vb18 #identity .arkSignature button:last-child{aspect-ratio:2}
+ .vb18 #guide .acHead h2{font-size:clamp(38px,11vw,74px)}
+ .vb18 .acScene .acRoad .acNote{padding-block:12vw 5vw}
+ .vbProject .acRoad .arkPlay{margin-top:2vw}
+ .vbProject.vb9 .adDawn{min-height:115vw;padding:9vw 5vw}
+ .vb9 .adDawn img{object-position:70% 50%}
+ .vb9 .adDawn:after{background:linear-gradient(transparent 19%,#050d1940 38%,#050d19db 100%)}
+ .vbProject.vb9 .adDawn h2{font-size:11.2vw}
+ .vbProject.vb9 .adIntro{display:block;padding:10vw 5vw 13vw}
+ .vb9 .adIntro>div:first-child{font-size:14px;margin-bottom:7vw}
+ .vbProject.vb9 .adIntro p{font-size:clamp(21px,5.75vw,32px)}
+ .vbProject.vb9 .adStory .arkHead{display:block;padding:13vw 5vw 7vw}
+ .vbProject.vb9 .adStory .arkHead :is(h2,h3),.vbProject.vb9 .adPosters .arkHead h3{font-size:clamp(40px,11.3vw,75px);margin-bottom:5vw}
+ .vbProject.vb9 #street .arkWalk .bays{width:100%;margin-inline:0;aspect-ratio:1.75}
+ .vbProject.vb9 .arkWalk .bays b{top:16%;width:32px}
+ .vbProject.vb9 .arkWalk .walkText{grid-template-columns:1fr auto;padding-top:2vw;min-height:160px;gap:2vw}
+ .vbProject.vb9 #street .walkText p{grid-column:span 2}
+ .vb9 :is(.adOutdoors,.adPosters,.adPairs,.adTower){display:block}
+ .vbProject.vb9 .adPosters .arkHead{padding:12vw 5vw 6vw}
+ .vb9 .adBanner .arkArt,.vb9 .adBanner video[data-take]{aspect-ratio:1.77}
+ .vb9 .adBanner{padding-bottom:68px}
+ .vbProject.vb9 .adBanner video[data-take]{height:calc(100% - 68px);object-fit:contain;background:#0b1924}
+ .vb9 .adBanner .arkArt img{object-position:42% 50%}
+ .vbProject .adBanner>.arkPlay{left:4vw;bottom:8px;background:transparent}
+ .vbProject .arkObject>.arkPlay{left:3vw;bottom:3vw;font-size:13px}
+ .vb9 .adSteps{padding:3vw 4vw 4vw;gap:5vw;font-size:14px;justify-content:space-between}
+ .vb9 .adInside{height:72vw}
+ .vbProject.vb9 .adInside h3{font-size:11vw;padding-inline:5vw;padding-bottom:7vw}
+ .vb9 .adTower .adRoof{aspect-ratio:1.28}
+ .vb9 .adDial{padding:6vw 3.5vw 2vw;gap:2vw;font-size:13px}
+ .vbProject .adDial .arkPlay{font-size:13px;gap:6px}
+ .vbProject .adDial .arkPlay span{width:35px}
+ .vb9 .adSign .arkArt{aspect-ratio:2.1}
+ .vb9 .adHat{display:flex;flex-direction:column-reverse}
+ .vb9 .adHat .arkArt:first-child{aspect-ratio:2.65}
+ .vb9 .adHat .arkArt:last-child{aspect-ratio:1.65}
+ .vb9 .adWear{display:block}
+ .vb9 .adPrint .arkArt{aspect-ratio:1.78}
+ .vb9 .adManual{padding:0 0 10vw}
+ .vb9 .adReader .adSteps{gap:0;padding-inline:4vw;font-size:clamp(12px,3.6vw,16px)}
+ .vb9 .adReader .pane{height:72vw}
+ .vb9 .adReader .pane:first-child img{object-fit:contain}
+}
+@media(prefers-reduced-motion:reduce){.vb9 .adStory *,.vb18 .acScene *{transition:none!important;animation:none!important}}
+
+/* Campaign opening and the closing light study */
+.vbProject.vb18 #context.arkBacking{display:grid;grid-template-columns:46% 54%;align-items:stretch;background:#201c1a;color:var(--w)}
+.vb18 #context.arkBacking .acStory{width:auto;padding:6vw 3.8vw 6vw 5vw;align-self:center}
+.vb18 .arkBacking .arkPoster{position:relative;overflow:hidden;min-height:51vw;background:#c45430}
+.vb18 .arkBacking .arkPoster img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;object-position:90% center}
+.vbProject.vb18 #evening.acFacade .acStory h2{color:var(--w)}
+.vb18 #objects .acFacade .acStory{max-width:44%}
+.vb18 #objects .acFacade .acStory p{max-width:29ch}
+.vbProject.vb9 #street .arkWalk .bays{aspect-ratio:2.38}
+.vbProject.vb9 #street .arkWalk .bays img{position:absolute;height:100%;inset:0;object-fit:cover;object-position:50%}
+.vbProject.vb9 .arkWalk .bays b{top:12%;border:1px solid #ffffff40;box-shadow:0 2px 12px #0001}
+.vb9 .adReader .pane{height:44vw}
+.vb9 .adReader .pane:first-child img{object-fit:cover}
+.vb9 .adHat button:first-child img{object-position:53% center}
+.vb9 .adInside h3{text-shadow:0 .04em .42em #08172099}
+.vb9 .adRow .arkArt{aspect-ratio:1.75}
+@media(max-width:940px){
+ .vb18 .arkBacking .arkPoster img{object-position:95% center}
+}
+@media(max-width:760px){
+ .vbProject.vb18 #context.arkBacking{display:flex;flex-direction:column}
+ .vbProject.vb18 #context.arkBacking .acStory{padding:10vw 5vw 6vw}
+ .vb18 .arkBacking .arkPoster{min-height:80vw}
+ .vb18 .arkBacking .arkPoster img{object-position:96% 50%}
+ .vb18 #objects .acFacade .acStory{max-width:100%}
+ .vb18 #objects .acFacade .acStory p{max-width:39ch}
+ .vbProject.vb9 .arkWalk .bays b{top:9%;width:23px;font-size:11px;background:#fafaf9}
+ .vbProject.vb9 .arkWalk .bays button[aria-pressed=true] b{background:#ff7444}
+ .vb9 .adReader .pane{height:58vw}
+ .vb9 .adReader .pane:first-child img{object-fit:contain}
+ .vb9 .adReader .pane:first-child{height:42vw}
+ .vb9 .adReader{flex-direction:column-reverse}
+ .vb9 .adHat button:first-child img{object-position:center}
+}
+
+
+@media(max-width:760px){
+ .vbProject.vb9 #street .bayDetail:not([hidden]){display:block;width:min(61vw,230px);overflow:hidden;margin:22px auto 2px;position:relative}
+ .vbProject.vb9 #street .bayDetail img{position:absolute;width:var(--factor);height:auto;left:var(--start);top:-18%;max-width:none}
+}
+@media(max-width:600px){
+ .vb18 .acBook{display:flex;flex-direction:column}
+ .vb18 .acRail{display:contents}
+ .vb18 .acRail .acIndex{margin:2vw var(--g)}
+ .vb18 .acRail .acArrows{position:static;order:2;margin:4vw var(--g) 0}
+ .vb18 .acLegend{order:3}
+ .vb18 .acLegend .acPanel{padding-top:4vw}
+}

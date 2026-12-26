@@ -1,0 +1,131 @@
+.vb8 #context.snBrief{--surface:#d6cee6;min-height:max(555px,52vw);grid-template-columns:45% 55%;align-content:center;scroll-margin-top:-60px;position:relative}
+.vb8 #context.snBrief>.dsStack{position:absolute;inset:0 auto 0 17%;width:103%;padding:0;pointer-events:auto;z-index:0;touch-action:pan-y pinch-zoom;user-select:none;cursor:ew-resize}
+.vb8 .dsStack:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#d6cee6 0%,#d6cee6ce 11%,transparent 35%)}
+.vb8 .dsStack :is(img,video){position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.vb8 #context.snBrief>.dsPitch{padding:5vw 0 0 var(--edge);grid-column:1;align-self:end}
+.vb8 #context .dsPitch h2{font-size:5.72vw;line-height:1;margin-bottom:2vw}
+.vb8 #context .dsPitch p{max-width:33ch}
+.vb8 #context.snBrief>.dsCamera{grid-column:1;padding:2.6vw 0 4vw var(--edge);width:84%;pointer-events:auto;align-self:start}
+.vb8 :is(.snSection,.snBrief) :is(.dsOpen,.dsPlay){display:inline-flex;font:500 var(--meta)/1.2 Geist,Arial;color:inherit;gap:.87em;align-items:center;min-height:44px;white-space:nowrap;letter-spacing:-.025em}
+.vb8 .dsPlay i,.vb8 .dsOpen span{display:grid;place-items:center;aspect-ratio:1;width:clamp(44px,3.8vw,82px);border:1px solid currentColor;border-radius:50%;transition:background .22s}
+.vb8 .dsPlay:hover i,.vb8 .dsOpen:hover span{background:#ffffff35}
+.vb8 .dsPlay i:before{content:'';display:block;width:.76em;height:.88em;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor;margin-left:.14em}
+.vb8 .dsPlay.running i:before{margin-left:0;clip-path:polygon(0 0,34% 0,34% 100%,66% 100%,66% 0,100% 0,100% 100%,0 100%)}
+.vb8 .dsPlay[aria-busy=true] i{border-color:transparent currentColor currentColor}
+.vb8 .dsDial{margin-top:1.55vw}
+.vb8 .dsDial input{appearance:none;display:block;cursor:ew-resize;border:none;margin:0;height:40px;width:100%;background:linear-gradient(to right,#181423 var(--pos,72%),#1814234f var(--pos,72%)) center/100% 2px no-repeat}
+.vb8 .dsDial input::-webkit-slider-thumb{appearance:none;background:#181423;width:17px;height:17px;border-radius:50%}
+.vb8 .dsDial input::-moz-range-thumb{background:#181423;width:17px;height:17px;border-radius:50%}
+.vb8 .dsDial div{display:flex;justify-content:space-between;margin-top:-8px}
+.vb8 .dsDial button,.vb8 .dsLink,.vb8 .dsHint{font:500 var(--meta)/1.35 Geist,Arial;letter-spacing:-.025em;min-height:44px}
+.vb8 .dsDial button:hover,.vb8 .dsLink:hover{text-decoration:underline;text-underline-offset:.35em}
+.vb8 .snBrief :focus-visible,.vb8 .snSection :is(button,input):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vb8 .snSection .snZoom:focus-visible{outline-offset:-5px}
+.vb8 video[data-trace]{position:absolute;display:block;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;visibility:hidden}
+.vb8 video[data-trace].visible{visibility:visible}
+.vb8 .dsSign{display:grid;grid-template-columns:42% 58%;background:#0e0c15;color:var(--cream);overflow:hidden}
+.vb8 .dsReason{align-self:center;z-index:1;padding:6vw 1vw 6vw var(--edge)}
+.vb8 .dsReason h2{color:var(--foil);font-size:4.7vw;margin-bottom:2vw}
+.vb8 .dsReason p{max-width:34ch}
+.vb8 .snSection .dsOpen{margin-top:2.6vw;color:#ffe0a2}
+.vb8 .dsOpen b{font-weight:500}
+.vb8 .dsOpen span{font-size:1.6em}
+.vb8 .dsDrawing{position:relative;display:grid;place-items:center;min-height:43vw;overflow:hidden;isolation:isolate;mask-image:linear-gradient(to right,transparent,#000 5%)}
+.vb8 .dsDrawing canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;mask-image:linear-gradient(to right,transparent 1%,#000 29%)}
+.vb8 .dsDrawing svg{display:block;width:94%;overflow:visible}
+.vb8 .dsDrawing path{transform-box:view-box;transition:transform .85s cubic-bezier(.27,.75,.19,1)}
+.vb8 .dsDrawing.open path:nth-child(1){transform:translate(-223px,42px) scale(.93)}
+.vb8 .dsDrawing.open path:nth-child(2){transform:translate(24px,-37px) scale(.93)}
+.vb8 .dsDrawing.open path:nth-child(3){transform:translate(208px,48px) scale(.93)}
+.vb8 .dsDrawing.open canvas{opacity:.42}
+.vb8 .dsDrawing canvas{transition:opacity .6s}
+.vb8 .dsMaterials,.vb8 .dsEnd{display:grid;grid-template-columns:55fr 45fr;background:#0e0c15}
+.vb8 .dsFilm,.vb8 .dsMaterials>.snZoom,.vb8 .dsEnd>div{position:relative;overflow:hidden;min-width:0}
+.vb8 .dsMaterials .dsFilm{aspect-ratio:1.38}
+.vb8 :is(.dsMaterials,.dsEnd) img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+.vb8 .dsMaterials>.snZoom img{object-position:center 68%}
+.vb8 .snSection .dsFilm .dsPlay{position:absolute;z-index:2;bottom:2.3vw;left:var(--edge);color:white;background:#0e0c15d9;border-radius:90px;padding:5px 1.3em 5px 5px}
+.vb8 .dsFilm .dsPlay i{width:clamp(35px,3vw,64px);border-color:#fff9}
+.vb8 .dsControl{display:flex;align-items:center;justify-content:space-between;margin-inline:var(--edge);border-top:1px solid #fff4;padding:1vw 0 1.6vw}
+.vb8 .dsWall{position:relative}
+.vb8 .dsWall>img{display:block;width:100%;height:auto}
+.vb8 .dsCells{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr)}
+.vb8 .dsPick{display:block;position:relative;min-width:0;cursor:zoom-in;overflow:hidden}
+.vb8 .dsPick span{position:absolute;bottom:.86vw;left:50%;transform:translate(-50%,6px);transition:transform .24s,opacity .24s;opacity:0;white-space:nowrap;background:#13121bf5;color:white;font:500 var(--meta)/1.25 Geist,Arial;padding:.5em 1em;border-radius:7em}
+.vb8 .dsPick:is(:hover,:focus-visible) span{opacity:1;transform:translate(-50%,0)}
+.vb8 .snSection .dsPick:focus-visible,.vb8 .snSection .dsRim:focus-visible{outline:3px solid var(--plum);outline-offset:-4px}
+.vb8 .dsRim{display:block;width:100%;overflow:hidden;position:relative;cursor:zoom-in}
+.vb8 .dsRim img{display:block;width:144%;max-width:none;transform:translateX(-15%);transition:transform .9s cubic-bezier(.17,.55,.13,1)}
+.vb8 .dsRim:nth-child(even) img{transform:translateX(-24%)}
+.vb8 .dsRim:hover img{transform:translateX(-5%)}
+.vb8 .dsRim:nth-child(even):hover img{transform:translateX(-30%)}
+.vb8 .dsHint{display:flex;align-items:center;padding:1.4vw var(--edge);color:#ede8df}
+.vb8 .dsHint:before{content:'↗';font-size:1.24em;margin-right:.65em}
+.vb8 .snPair{isolation:isolate;background:radial-gradient(ellipse at 38% 36%,#ffffff66,transparent 70%),var(--wash);gap:7%;padding:7.5% 10%;align-items:center}
+.vb8 .snPair .snZoom{box-shadow:1.5vw 1.7vw 2.8vw #0a051942,.18vw .25vw .36vw #14102214;transform:rotate(-4deg) translateY(-2%);transition:transform .4s}
+.vb8 .snPair .snZoom:nth-child(2){transform:rotate(3deg) translateY(3%)}
+.vb8 .snPair .snZoom:is(:hover,:focus-visible){transform:rotate(0) scale(1.055)}
+.vb8 .dsEnd{grid-template-columns:1fr 1fr;margin-bottom:4.65vw}
+.vb8 .dsEnd>div{aspect-ratio:1.36}
+.vb8 .dsEnd .dsFilm img,.vb8 .dsEnd .dsFilm video{object-position:50% center}
+.vb8 .snSection .dsEnd .dsFilm .dsPlay{left:1.5vw;bottom:1.3vw}
+.vb8 .snSection .dsEnd .dsFilm img,.vb8 .snSection .dsEnd .dsFilm video{height:94%}
+@media(min-width:761px) and (max-width:1080px){
+ .vb8 #context.snBrief>.dsStack{left:20%;width:103%}
+ .vb8 #context.snBrief>.dsPitch{padding-top:4vw}
+ .vb8 #context .dsPitch h2{font-size:5.55vw}
+ .vb8 #context.snBrief>.dsCamera{padding-top:3vw;padding-bottom:2vw;width:96%}
+ .vb8 .dsStack :is(img,video){object-position:49% center}
+ .vb8 .dsStack:after{background:linear-gradient(90deg,#d6cee6 0%,#d6cee6e0 14%,transparent 38%)}
+ .vb8 .dsSign{grid-template-columns:45% 55%}
+ .vb8 .dsReason h2{font-size:4.9vw}
+ .vb8 .dsEnd>div{aspect-ratio:1.2}
+ .vb8 .snPrints{grid-template-columns:25fr 72fr;align-items:center}
+}
+@media(max-width:760px){
+ .vb8 #context.snBrief{display:flex;flex-direction:column;align-items:stretch;min-height:0;scroll-margin-top:-56px}
+ .vb8 #context.snBrief>.dsStack{order:2;position:relative;inset:auto;width:100%;height:94vw;padding:0}
+ .vb8 #context.snBrief>.dsPitch{order:1;padding:10vw var(--edge) 3vw;align-self:stretch}
+ .vb8 #context .dsPitch h2{font-size:10.3vw;margin-bottom:5vw}
+ .vb8 #context .dsPitch p{max-width:43ch}
+ .vb8 .dsStack:after{background:linear-gradient(#d6cee6,transparent 12%,transparent 90%,#d6cee6)}
+ .vb8 #context.snBrief>.dsCamera{order:3;display:flex;flex-direction:column;padding:2vw var(--edge) 6vw;width:100%}
+ .vb8 .dsCamera .dsPlay{align-self:start}
+ .vb8 .dsSign{display:flex;flex-direction:column}
+ .vb8 .dsReason{padding:11vw var(--edge) 0}
+ .vb8 .dsReason h2{font-size:9vw;margin-bottom:5vw}
+ .vb8 .snSection .dsOpen{margin-top:5vw}
+ .vb8 .dsDrawing{height:79vw;mask-image:none}
+ .vb8 .dsDrawing canvas{mask-image:linear-gradient(transparent,#000 25%)}
+ .vb8 .dsMaterials,.vb8 .dsEnd{grid-template-columns:1fr}
+ .vb8 .dsMaterials .dsFilm{aspect-ratio:1.49}
+ .vb8 .dsMaterials>.snZoom{aspect-ratio:1.29}
+ .vb8 .snSection .dsFilm .dsPlay{bottom:3.8vw}
+ .vb8 .dsControl{padding-block:3vw;gap:1vw}
+ .vb8 .dsControl .snChoices button{font-size:13px}
+ .vb8 .dsLink{font-size:12px}
+ .vb8 .dsWall{aspect-ratio:1;background:var(--tile) center/100% 100%}
+ .vb8 .dsWall>img{height:100%;object-fit:contain;opacity:0}
+ .vb8 .dsWall.tiled .dsPick{background-image:var(--tile);background-size:711.12% 400%;background-position:calc(6.36% + var(--x)*29.09%) calc(var(--y)*33.333%);background-repeat:no-repeat}
+ .vb8 .dsWall:not(.tiled)>img{opacity:1;object-fit:fill}
+ .vb8 .dsPick span{display:none}
+ .vb8 .dsRim img{width:244%}
+ .vb8 .dsHint{padding-block:4.5vw}
+ .vb8 .snPair{padding:10% 6%;gap:5%}
+ .vb8 .snPair .snZoom{box-shadow:2vw 3vw 5vw #0a051950}
+ .vb8 .dsEnd{margin-bottom:0}
+ .vb8 .dsEnd>div{aspect-ratio:1.55}
+ .vb8 .snSection .dsEnd .dsFilm .dsPlay{bottom:3vw;left:var(--edge)}
+}
+@media(max-width:370px){
+ .vb8 .dsLink{max-width:8.5em;text-align:right}
+ .vb8 .dsControl .snChoices button{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.vb8 .dsDrawing path,.vb8 .dsDrawing canvas{transition:none}}
+
+
+.vb8 .snTurn .dsUnder{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover}
+.vb8 .dsStack{overflow:hidden}
+.vb8 .dsStack:after{bottom:-2px;top:-2px}
+.vb8 .snTurn video.visible{z-index:2}
+@media(max-width:370px){.vb8 .dsLink{white-space:nowrap;max-width:none;font-size:11.5px}}

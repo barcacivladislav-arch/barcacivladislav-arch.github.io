@@ -1,0 +1,47 @@
+.vb3 header.hero {padding:0;height:calc(100svh - 54px);max-height:86vw;min-height:570px;display:grid;grid-template-rows:auto 1fr auto}
+.vb3 header.hero .line {padding:1.7vw 2.45vw}
+.vb3 header.hero .scene {display:block;width:100%;margin:0;position:relative}
+.vb3 .herofoot p:last-child a {display:inline-flex;align-items:center;min-height:32px}
+.vb3 .herofoot p:last-child a:hover {text-decoration:underline;text-underline-offset:4px}
+.vb3 .herofoot .edits button {min-width:44px;min-height:44px}
+.vb3 .soFilmBreak {display:flex;justify-content:center;padding:5.2vw var(--g);background:#f8bdd9}
+.vb3 .soFilmBreak #soMovie {width:min(72vw,950px)}
+.vb3 .soFilmBreak .playSample {width:100%;background:#000}
+.vb3 .soFilmBreak .playSample i {font-size:clamp(28px,5vw,70px)}
+.vb3 .soFilmBreak .playSample+span {margin-top:20px;font-size:var(--vb-copy)}
+.vb3 .soPitch {margin:20px auto 28px 0;font:400 var(--vb-copy)/1.44 VBText,Arial,sans-serif;max-width:48ch;letter-spacing:-.03em}
+.vb3 .mediawall .vertical {align-self:center}
+.vb3 #mailBF {scroll-margin-top:88px}
+.vb3 .dispatchMotion {display:grid;grid-template-columns:1.12fr .82fr 1fr;align-items:center;gap:3.3vw;background:var(--pink);padding:4vw;margin:42px 0 0}
+.vb3 .dispatchMotion img {width:100%;height:auto;box-shadow:0 12px 24px #590a3020}
+.vb3 .dispatchMotion img:first-child {rotate:-5deg}
+.vb3 .dispatchMotion img:last-child {rotate:5deg}
+.vb3 .dispatchStory {padding-top:var(--vb-chapter)}
+.vb3 .dispatchStory .soWords {display:grid;grid-template-columns:1fr 1.25fr;align-items:end;gap:6.5vw;margin-bottom:32px}
+.vb3 .dispatchStory .soWords p {max-width:45ch;margin:0;font:400 var(--vb-copy)/1.44 VBText,Arial,sans-serif;letter-spacing:-.025em}
+.vb3 .dispatchStory .soWords h3 {font-size:var(--vb-sub)}
+.vb3 .dispatchStory .mails.pair:has(>:nth-child(2):last-child) {max-width:65vw}
+.vb3 #bf .sale {margin-top:4.5vw}
+.vb3 .soCompare .pic img {object-position:top}
+.vb3 #holiday .contactsheet {margin-block:var(--vb-chapter)}
+.vb3 .soPlate {display:none}
+@media(max-width:760px){
+ .vb3 header.hero {min-height:145vw;height:min(95svh,204vw);max-height:none}
+ .vb3 header.hero .line {padding:9px 18px}
+ .vb3 .herofoot p:last-child {display:none}
+ .vb3 .soFilmBreak {padding-block:26px}
+ .vb3 .soFilmBreak #soMovie {width:100%}
+ .vb3 .dispatchStory .soWords {display:block;margin-bottom:24px}
+ .vb3 .dispatchStory .soWords p {margin-top:14px}
+ .vb3 .dispatchStory .mails.pair:has(>:nth-child(2):last-child) {max-width:100%}
+ .vb3 .dispatchMotion {margin:28px calc(-1 * var(--g));padding:10vw 5vw}
+ .vb3 .soCompare {margin-bottom:28px}
+ .vb3 #dispatch .mails.pair .reader .window {max-height:100vw}
+}
+.vb3 .hero .set div {animation:soEnter .64s cubic-bezier(.16,.88,.25,1.16) both}
+@keyframes soEnter{from{transform:translateY(12%) rotate(0)}to{transform:translateY(0) rotate(var(--r))}}
+@media(prefers-reduced-motion:reduce){.vb3 .hero .set div{animation:none}}
+@media(max-width:760px){
+ .vb3 .hero .scene h1 {width:96vw}
+ .vb3 .herofoot .edits {margin-top:16px}
+}

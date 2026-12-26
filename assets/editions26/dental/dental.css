@@ -1,0 +1,205 @@
+/* MedicaM3 • dental retail */
+.vbProject.vb12.case main :is(.mdBrief,.mdSection):not(#top){
+ --edge:5vw;--paper:#f5f7fb;--ink:#071747;--red:#e32b4b;--stroke:#0717473b;
+ --copy:clamp(16px,1.31vw,30px);--note:clamp(14px,1.035vw,24px);
+ margin:0;padding:0;max-width:none;isolation:isolate;overflow:clip;
+ background:var(--paper);color:var(--ink);font:400 var(--copy)/1.44 Geist,Arial,sans-serif;letter-spacing:-.03em
+}
+.vb12 :is(.mdSection,.mdBrief) *{min-width:0}
+.vb12 :is(.mdSection,.mdBrief) [hidden]{display:none!important}
+.vb12 :is(.mdSection,.mdBrief) :is(h2,h3){font:600 6.86vw/.93 Geist,Arial,sans-serif;text-transform:none;text-wrap:initial;color:inherit;letter-spacing:-.079em;margin:0 0 0 -.044em}
+.vb12 :is(.mdSection,.mdBrief) h3{font-size:3.72vw;line-height:1;letter-spacing:-.06em;text-wrap:balance}
+.vb12 :is(.mdSection,.mdBrief) p{max-width:40ch;margin:0;letter-spacing:inherit;text-wrap:pretty;font:inherit}
+.vb12 :is(.mdSection,.mdBrief) :is(button,input){background:none;border:0;color:inherit;cursor:pointer;font:inherit;letter-spacing:inherit;min-height:44px}
+.vb12 :is(.mdSection,.mdBrief) :is(button,input,a):focus-visible{outline:3px solid #ec3859;outline-offset:3px}
+.vb12 :is(.mdSection,.mdBrief) img{display:block;width:100%;height:auto;max-height:none;max-width:none}
+.vb12 :is(.mdSection,.mdBrief) .mdZoom{display:block;position:relative;cursor:zoom-in;overflow:hidden;padding:0;margin:0;width:100%;color:inherit;box-shadow:none;border-radius:0}
+.vb12 :is(.mdSection,.mdBrief) .mdZoom:focus-visible{outline-offset:-5px}
+.vb12 .mdSection .mdZoom:not(:focus-visible){outline:0}
+.vb12 .mdSection :is(.mdEnd .mdZoom,.mdPrint,.mdReader)::after{
+ content:'↗';position:absolute;bottom:1.55vw;right:1.55vw;display:grid;place-items:center;
+ color:var(--ink);background:#fff;border-radius:50%;width:clamp(38px,3.8vw,72px);aspect-ratio:1;font-size:clamp(19px,1.99vw,44px);
+ box-shadow:0 4px 20px #0001;transition:transform .28s
+}
+.vb12 .mdSection .mdZoom:hover::after{transform:rotate(12deg) scale(1.09)}
+.vb12 :is(.mdSection,.mdBrief) :is(small,a,.mdGuide,.mdPager,.mdTabs,.mdSync,.mdFine,.mdHeader,.mdExplanation span,.mdOptions,.mdRail button){
+ font:500 var(--note)/1.35 Geist,Arial,sans-serif;letter-spacing:-.017em
+}
+.vb12 :is(.mdSection,.mdBrief) small{display:flex;align-items:center;gap:.68em;margin-bottom:1.9vw}
+.vb12 :is(.mdSection,.mdBrief) small::before{content:'';background:var(--red);width:.76em;height:.76em;border-radius:50%;flex:none}
+.vb12 :is(.mdSection,.mdBrief) a{min-height:44px;display:inline-flex;align-items:center;gap:.65em;font-weight:600}
+.vb12 :is(.mdSection,.mdBrief) a span{font-size:1.4em;transition:transform .25s;color:var(--red)}
+.vb12 :is(.mdSection,.mdBrief) a:hover span{transform:translateY(.12em)}
+.vb12 .mdSection .mdIntro{display:grid;grid-template-columns:1.45fr 1fr;gap:4vw;align-items:end;padding:7vw var(--edge) 3.8vw}
+.vb12 .mdSection .mdIntro p{max-width:43ch;padding-bottom:.25vw}
+.vb12 .mdSection .mdTabs{display:flex;align-items:center;gap:2.24vw;font-size:clamp(16px,1.29vw,30px)}
+.vb12 .mdSection .mdTabs button{position:relative;opacity:.69;transition:opacity .25s}
+.vb12 .mdSection .mdTabs button::after{position:absolute;bottom:2px;left:0;right:0;height:2px;content:'';background:currentColor;transition:transform .25s;transform:scaleX(0);transform-origin:left}
+.vb12 .mdSection .mdTabs button:is([aria-pressed=true],:hover){opacity:1}
+.vb12 .mdSection .mdTabs button[aria-pressed=true]::after{transform:none}
+/* A glazed molar and the partner email. */
+.vbProject.vb12.case main #context.mdBrief{position:relative;display:grid;align-items:center;background:#bdcfe4;min-height:53vw}
+.vb12 #context.mdBrief .mdEnamel{position:absolute;inset:0;height:100%}
+.vb12 #context.mdBrief .mdEnamel img{height:100%;object-fit:cover;object-position:center}
+.vb12 .mdBrief>div{padding:5vw 0 5vw var(--edge);position:relative;pointer-events:none}
+.vb12 .mdBrief>div>*{width:fit-content;pointer-events:auto}
+.vb12 #context.mdBrief h2{font-size:6.14vw}
+.vb12 #context.mdBrief p{margin:2.3vw 0;width:32vw}
+.vb12 #context.mdBrief a{border-bottom:1px solid currentColor}
+.vb12 #context.mdBrief a:hover{text-decoration:none}
+/* Campaign proofs and dental mirror */
+.vb12 .mdSection .mdGallery{container-type:inline-size;position:relative;margin:0 var(--edge);padding-bottom:6.15vw}
+.vb12 .mdOptions,.vb12 .mdGuide,.vb12 .mdHeader,.vb12 .mdPager,.vb12 .mdFine,.vb12 .mdExplanation,.vb12 .mdArchiveTop{display:flex;justify-content:space-between;align-items:center;gap:1.6vw}
+.vb12 .mdSection .mdOptions{margin-bottom:1.35vw;border-top:1px solid var(--stroke);padding-top:1vw}
+.vb12 .mdOptions .mdFormat{margin-right:auto}
+.vb12 .mdSection .mdTool{display:flex;align-items:center;justify-content:center;gap:.27em;min-width:7em;padding:0 1.15em;border-radius:999px;border:1px solid currentColor}
+.vb12 .mdSection .mdTool[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.vb12 .mdSection .mdVariant:before{content:'+';display:inline-block;margin-right:.45em;font-size:1.1em}
+.vb12 .mdSection .mdVariant[aria-pressed=true]:before{content:'−'}
+.vb12 .mdStage{position:relative;isolation:isolate;overflow:hidden;background:#d8e3f2;display:grid;place-items:center}
+.vb12 .mdStage[data-format="1"]{background:linear-gradient(145deg,#dce8f9,#b6c8dc)}
+.vb12 .mdPanel{width:100%;position:relative}
+.vb12 .mdStage[data-format="1"] .mdPanel{width:66%;margin:2.25vw auto;box-shadow:0 1.15vw 3.5vw #1420452b}
+.vb12 .mdSection .mdPanel .mdVisual img{width:100%;aspect-ratio:3;object-fit:cover}
+.vb12 .mdSection .mdStage[data-format="1"] .mdVisual img{aspect-ratio:1.6}
+.vb12 .mdMirror{position:absolute;z-index:2;pointer-events:none;left:var(--mx);top:var(--my);width:19%;aspect-ratio:1;transform:translate(-50%,-50%);filter:drop-shadow(.33vw .89vw .84vw #080f2c4d)}
+.vb12 .mdMirror>img{position:absolute;top:0;left:0;transform-origin:50% 25%;transform:rotate(var(--angle,-33deg));transition:transform .4s}
+.vb12 .mdSection .mdMirror .mdLens{position:absolute;inset:0;border-radius:50%;pointer-events:auto;cursor:grab;user-select:none;touch-action:none;outline-offset:0}
+.vb12 .mdSection .mdLens:active{cursor:grabbing}
+.vb12 .mdLens span{position:absolute;inset:5%;border-radius:50%;background-repeat:no-repeat;box-shadow:inset 0 0 1vw #06143635;display:block;background-color:#e0e8ff}
+.vb12 .mdLens span::after{content:'';position:absolute;inset:0;border-radius:50%;background:linear-gradient(141deg,#e1f3ff4a,transparent 58%,#b5bdcc11)}
+.vb12 .mdGuide{margin:.65vw 0 1.5vw}
+.vb12 .mdGuide button:hover,.vb12 .mdPager button:hover{text-decoration:underline;text-underline-offset:.2em}
+.vb12 .mdRail{display:grid;grid-template-columns:repeat(6,1fr);gap:1.05vw}
+.vb12 .mdRail button{position:relative;overflow:hidden}
+.vb12 .mdRail img{aspect-ratio:2.14;object-fit:cover;object-position:88% 50%;transition:transform .34s;transform-origin:bottom}
+.vb12 .mdRail button:hover img{transform:scale(1.055)}
+.vb12 .mdRail span{display:block;border-bottom:1px solid var(--stroke);padding:.7em 0;position:relative}
+.vb12 .mdRail [aria-pressed=true] span{border-color:var(--red);box-shadow:inset 0 -2px var(--red)}
+.vb12 .mdRail [aria-pressed=true] span:after{content:'';position:absolute;right:1px;top:40%;width:.62em;height:.62em;border-radius:50%;background:var(--red)}
+.vb12 .mdCaption,.vb12 .mdGroupText{display:grid;grid-template-columns:1.05fr 1fr;gap:6vw;margin-top:3.55vw}
+.vb12 .mdCaption p,.vb12 .mdGroupText p{max-width:48ch}
+.vb12 .mdCaption a{margin-top:1vw}
+/* The banner and the opened email */
+.vb12 .mdStories{--base:#bde8f6;--deep:#64beda;--shade:#468ea8;background:linear-gradient(127deg,var(--base) 15%,var(--deep) 100%);padding:3vw var(--edge) 5vw}
+.vb12 .mdStories[data-theme="1"]{--base:#f3e8e4;--deep:#dda499;--shade:#c9615e}
+.vb12 .mdStories[data-theme="2"]{--base:#061338;--deep:#153c85;--shade:#092551;color:white}
+.vb12 .mdStories .mdHeader{border-bottom:1px solid currentColor;padding-bottom:1.46vw;margin-bottom:3vw}
+.vb12 .mdSection .mdHeader small{margin:0}
+.vb12 .mdFeature{display:grid;grid-template-columns:1fr .96fr;gap:6vw;align-items:center}
+.vb12 .mdFeatureCopy{display:flex;flex-direction:column;gap:3.2vw}
+.vb12 .mdSection .mdFeatureCopy h2{font-size:6.23vw}
+.vb12 .mdFeatureCopy p{margin-top:1.77vw;max-width:39ch}
+.vb12 .mdFeatureCopy .mdPrint{width:89%;box-shadow:0 .55vw .81vw #050d220d,0 1.15vw 2.45vw #00122e20;transform:rotate(-3deg);transform-origin:top left;margin-top:1.3vw}
+.vb12 .mdSection .mdFeatureCopy .mdPrint:after{width:clamp(34px,2.95vw,65px);font-size:clamp(17px,1.55vw,28px);bottom:.84vw;right:.84vw}
+.vb12 .mdMessage{padding:0 1vw 0 0}
+.vb12 .mdMessage .mdReader{aspect-ratio:.785;isolation:isolate;box-shadow:-.2vw .68vw .65vw #06133d12,-1vw 1.66vw 3.2vw #06133d29;background:white}
+.vb12 .mdSection :is(.mdReader,.mdMail,.mdNarrow,.mdWide) img{position:absolute;top:0;left:0;width:100%;transform:translateY(calc(-1 * var(--pan,0%) + var(--shift,0px)))}
+.vb12 .mdPager{position:relative;margin-top:1.55vw}
+.vb12 .mdSection :is(.mdPager,.mdSync) label{display:flex;align-items:center;gap:1vw;flex:1}
+.vb12 .mdSection input[type=range]{appearance:none;display:block;width:100%;margin:0;min-height:44px;background:linear-gradient(to right,currentColor var(--pct,0%),#8198b38f 0) 0 center/100% 3px no-repeat;flex:1}
+.vb12 .mdSection input[type=range]::-webkit-slider-thumb{appearance:none;background:currentColor;border-radius:50%;width:18px;height:18px;cursor:grab}
+.vb12 .mdSection input[type=range]::-moz-range-thumb{background:currentColor;border-radius:50%;width:18px;height:18px;border:0}
+
+/* Chairside display, paired by content rather than page length */
+.vb12 .mdStore{padding:0 0 6vw}
+.vb12 .mdSection .mdZones{padding:0 var(--edge) 1.8vw}
+.vb12 .mdStageWrap{overflow:hidden;background:#1a306a}
+.vb12 .mdClinic{width:100%;aspect-ratio:10/5.6;position:relative}
+.vb12 .mdClinic>img{width:100%;height:100%}
+.vb12 .mdSection .mdClinic .mdZoom{position:absolute;background:white;isolation:isolate}
+.vb12 .mdSection .mdClinic .mdWide{width:61%;height:66.7857%;left:7.1%;top:14.89286%;border-radius:2% / 3.262%}
+.vb12 .mdSection .mdClinic .mdNarrow{width:17.15%;height:66.15%;left:76.905%;top:16.6393%;border-radius:14.5% / 6.713%}
+.vb12 .mdSync{display:flex;align-items:center;margin:1.55vw var(--edge) 2.3vw}
+.vb12 .mdStore .mdDevice{display:none}
+.vb12 .mdSync output{font-variant-numeric:tabular-nums;min-width:3.4em;text-align:right}
+.vb12 .mdExplanation{margin:0 var(--edge);align-items:flex-start}
+.vb12 .mdExplanation p{max-width:48ch}
+.vb12 .mdExplanation span{flex:none}
+/* Email library */
+.vb12 .mdArchive{background:#101f53;color:#fff;padding:6vw var(--edge) 3vw;--stroke:#ffffff57}
+.vb12 .mdArchiveTop{align-items:flex-end}
+.vb12 .mdSection .mdKinds{margin:4vw 0 2.5vw;border-bottom:1px solid var(--stroke);gap:3.3vw}
+.vb12 .mdSection .mdKinds button{padding-bottom:.55em}
+.vb12 .mdSection .mdKinds button:after{bottom:0;background:#ff5468;height:3px}
+.vb12 .mdShelves{display:grid;grid-template-columns:repeat(4,1fr);gap:1.65vw;margin-top:3.85vw}
+.vb12 .mdShelves .mdMail{width:100%;aspect-ratio:.63;background:#fff;isolation:isolate;box-shadow:0 1.6vw 2.3vw #01092640}
+.vb12 .mdSection .mdMail img{position:absolute;top:0;left:0;transition:transform .65s cubic-bezier(.15,.83,.3,1)}
+.vb12 .mdShelves>div>span{display:flex;align-items:center;justify-content:space-between;font-size:var(--note);font-weight:500;letter-spacing:-.02em;margin-top:1vw}
+.vb12 .mdShelves i{font-style:normal;font-size:1.3em}
+.vb12 .mdShelves:has(>div:nth-child(2):last-child){grid-template-columns:repeat(2,1fr);padding:0 7.5vw;gap:3vw}
+.vb12 .mdShelves:has(>div:nth-child(2):last-child) .mdMail{aspect-ratio:.76}
+.vb12 .mdFine{border-top:1px solid var(--stroke);padding-top:1.8vw;margin-top:3.8vw}
+.vb12 .mdEnd .mdZoom{width:100%}
+.vb12 .mdSection .mdEnd .mdZoom::after{top:2vw;right:2vw}
+@media(min-width:761px) and (max-width:1000px){
+ .vb12 .mdSection .mdRail button{font-size:13px}
+ .vb12 .mdFeature .mdFeatureCopy p{font-size:15px}
+ .vb12 .mdMessage .mdReader{aspect-ratio:.694}
+ .vb12 .mdSection .mdTabs{font-size:15px}
+ .vb12 #context.mdBrief p{width:35vw}
+}
+@media(max-width:760px){
+ .vbProject.vb12.case main :is(.mdSection,.mdBrief):not(#top){--edge:5.25vw;--copy:clamp(16px,3.8vw,22px);--note:clamp(14px,3.4vw,18px)}
+ .vb12 :is(.mdSection,.mdBrief) small{margin-bottom:4vw}
+ .vb12 .mdSection :is(h2,h3),.vb12 #context.mdBrief h2,.vb12 .mdSection .mdFeatureCopy h2{font-size:12vw}
+ .vb12 .mdSection h3{font-size:8.6vw}
+ .vb12 .mdSection .mdIntro{display:block;padding:13.6vw var(--edge) 5vw}
+ .vb12 .mdSection .mdIntro p{margin-top:5vw}
+ .vb12 .mdSection .mdTabs{gap:4vw;font-size:clamp(14px,3.7vw,20px)}
+ .vb12 .mdSection .mdTabs button{min-height:44px}
+ .vbProject.vb12.case main #context.mdBrief{background:#e2edfb}
+ .vb12 #context.mdBrief>div{grid-row:1;padding:12vw var(--edge) 0}
+ .vb12 #context.mdBrief p{margin:5vw 0;width:auto}
+ .vb12 #context.mdBrief .mdEnamel{position:relative;grid-row:2;height:auto;width:155%;left:-55%;margin-top:2vw;mask-image:linear-gradient(transparent,#000 15%)}
+ .vb12 #context.mdBrief .mdEnamel img{height:auto}
+ .vb12 .mdSection .mdOptions{border-top:0;flex-wrap:wrap;gap:1vw 2.5vw;margin:0 0 3vw;padding:0}
+ .vb12 .mdSection .mdVariant{flex:0 0 auto;min-height:42px;font-size:clamp(12px,3.17vw,17px)}
+ .vb12 .mdSection .mdTool{min-width:6.1em;padding:0 .6em;font-size:clamp(12px,3.27vw,17px)}
+ .vb12 .mdStage{margin:0 calc(-1 * var(--edge))}
+ .vb12 .mdStage[data-format="1"] .mdPanel{width:100%;margin:0}
+ .vb12 .mdMirror{width:28%}
+ .vb12 .mdStage[data-format="0"] .mdMirror{width:21%}
+ .vb12 .mdGuide{font-size:clamp(12px,3.46vw,18px);margin:1vw 0 4vw}
+ .vb12 .mdRail{grid-template-columns:repeat(3,1fr);gap:4vw 2.6vw}
+ .vb12 .mdSection .mdRail button{font-size:clamp(12px,3.26vw,19px)}
+ .vb12 .mdRail [aria-pressed=true] span:after{display:none}
+ .vb12 .mdRail img{aspect-ratio:1.6}
+ .vb12 .mdSection .mdGallery{padding-bottom:10vw}
+ .vb12 .mdCaption,.vb12 .mdGroupText{display:block;margin-top:8vw}
+ .vb12 .mdCaption p,.vb12 .mdGroupText p{margin:4vw 0 1vw}
+ .vb12 .mdStories{padding:11vw var(--edge) 6vw}
+ .vb12 .mdHeader{display:block;padding:0 0 3vw;margin-bottom:8vw}
+ .vb12 .mdSection .mdHeader small{margin:0 0 4vw}
+ .vb12 .mdSection .mdStoryTabs{justify-content:space-between}
+ .vb12 .mdFeature{display:block}
+ .vb12 .mdFeatureCopy{gap:6vw}
+ .vb12 .mdSection .mdFeatureCopy small{display:none}
+ .vb12 .mdFeatureCopy p{margin-top:4.5vw}
+ .vb12 .mdFeatureCopy .mdPrint{width:83%;margin:4vw auto 5vw}
+ .vb12 .mdMessage{padding:0}
+ .vb12 .mdMessage .mdReader{aspect-ratio:.72}
+ .vb12 .mdSection :is(.mdPrint,.mdReader)::after{right:2vw;bottom:2vw}
+ .vb12 .mdPager{margin:3vw 0 0;gap:5vw}
+ .vb12 .mdSection :is(.mdPager,.mdSync) label{gap:3.5vw}
+ .vb12 .mdStore{padding-bottom:11vw}
+ .vb12 .mdSection .mdZones{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.4vw;padding-bottom:4vw;font-size:clamp(12px,3.2vw,20px)}
+ .vb12 .mdClinic{width:144%;transform:translateX(-2.87%)}
+ .vb12 .mdStageWrap[data-device="1"] .mdClinic{width:376%;transform:translateX(-72.181%)}
+ .vb12 .mdSync{display:block;margin:4vw var(--edge)}
+ .vb12 .mdStore .mdDevice{display:flex;gap:6vw;margin:0 var(--edge) 3vw;border-top:1px solid var(--stroke);padding-top:2vw}
+ .vb12 .mdExplanation{display:block}
+ .vb12 .mdExplanation span{display:block;margin-top:5vw}
+ .vb12 .mdArchive{padding:12vw var(--edge) 6vw}
+ .vb12 .mdArchiveTop{display:block}
+ .vb12 .mdArchiveTop a{margin-top:3vw}
+ .vb12 .mdSection .mdKinds{display:grid;grid-template-columns:1fr 1fr;gap:1vw 3vw;margin:5vw 0 8vw}
+ .vb12 .mdSection .mdKinds button{padding:0}
+ .vb12 .mdShelves,.vb12 .mdShelves:has(>div:nth-child(2):last-child){display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;gap:4vw;margin:7vw calc(var(--edge)*-1) 0;padding:0 var(--edge) 3vw;scroll-padding:0 var(--edge);scrollbar-width:thin}
+ .vb12 .mdShelves>div{flex:0 0 71vw;scroll-snap-align:start}
+ .vb12 .mdShelves>div>span{margin-top:3.5vw}
+ .vb12 .mdFine{margin-top:6vw;padding-top:5vw}
+ .vb12 .mdFine>span:last-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){.vb12 :is(.mdSection,.mdBrief) *{transition:none!important;animation:none!important}}
+

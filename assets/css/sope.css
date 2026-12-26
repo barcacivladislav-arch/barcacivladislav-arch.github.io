@@ -1,5 +1,0 @@
-.sope-premium .case-hero__media { object-position: center 45%; }
-
-@media (max-width: 620px) {
-  .sope-premium .case-hero__top .project-meta { display: none; }
-}

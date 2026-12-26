@@ -1,0 +1,240 @@
+/* Discovery • homepage and work index */
+:root{--g:max(4.15vw,calc((100vw - 1600px)/2));--gap:clamp(16px,1.58vw,32px);--note:clamp(14px,1.09vw,19px);--body:clamp(17px,1.25vw,22px)}
+.mast{height:clamp(76px,6.45vw,114px)}
+.mast:after{position:absolute;content:"";bottom:0;left:var(--g);right:var(--g);height:1px;background:var(--line)}
+.mast a,.mast button,.files .tools button,.files #disc button,.discovery .editbar a,.discovery [data-film],.discovery .allChoices a,.returnHome a,.files .allBack{min-height:44px;display:inline-flex;align-items:center}
+.mast .menu{display:none}
+.mast a.signature{flex:none}
+.mast .signature svg{width:clamp(46px,4.2vw,72px)}
+.mast .menuend a{min-height:0}
+:is(.leadCovers,.routeShelf,.entries) a:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+.discovery{margin-inline:var(--g)}
+.introName{display:grid;grid-template-columns:61fr 36fr;align-items:center;gap:3%;padding:clamp(34px,3.55vw,74px) 0 clamp(32px,3.68vw,75px)}
+.introName h1{font-size:min(9.03vw,157px);letter-spacing:-.061em;line-height:.96;white-space:nowrap;margin:-.04em 0 0 -.03em}
+.introName p{font-size:clamp(20px,1.78vw,31px);letter-spacing:-.046em;line-height:1.16;max-width:31ch;text-wrap:pretty}
+.discovery .editbar{display:flex;align-items:center;gap:clamp(28px,2.4vw,48px);margin-bottom:clamp(11px,1.24vw,22px);font-size:var(--note);font-weight:500;line-height:1.1;letter-spacing:-.025em}
+.editbar h2{font:500 clamp(20px,1.68vw,29px)/1 Text,sans-serif;letter-spacing:-.052em}
+.discovery .jumpRoute{color:var(--blue);gap:.5em}
+.discovery .jumpRoute span{font-size:1.2em;transition:transform .28s}
+.discovery .jumpRoute:hover span{transform:translateY(.17em)}
+.discovery [data-film]{margin-left:auto;gap:.63em}
+.discovery [data-film] span{font-weight:400;color:#5a5c62}
+.discovery [data-film] svg{width:.78em;color:var(--blue)}
+.discovery [data-film]:hover,.discovery .allChoices a:hover,.returnHome a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.25em}
+.discovery .leadCovers{display:grid;gap:clamp(46px,4.6vw,82px) var(--gap);grid-template-columns:repeat(12,minmax(0,1fr))}
+.discovery .story{grid-column:span 4;min-width:0}
+.discovery .story:nth-child(4){grid-column:span 5}
+.discovery .story:nth-child(5){grid-column:span 7}
+.discovery .story a,.discovery .chooseRoute{display:block}
+.discovery .still{overflow:hidden;position:relative;background:var(--fog);height:min(28vw,490px)}
+.discovery #sope .still,.discovery #klintensiv .still{height:min(34vw,595px)}
+.discovery .still img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.16,.76,.25,1)}
+.discovery .storyline,.discovery .chooseRoute h3{display:flex;align-items:baseline;gap:clamp(10px,1vw,20px);margin-top:clamp(16px,1.4vw,28px)}
+.discovery .storyline span{font-size:var(--note);letter-spacing:-.03em;color:var(--blue);font-variant-numeric:tabular-nums}
+.discovery h3{font:500 clamp(25px,2.12vw,40px)/1.08 Text,sans-serif;letter-spacing:-.055em;word-spacing:0}
+.discovery :is(.storyline,.chooseRoute,.allChoices) .icon{width:clamp(18px,1.6vw,30px);height:auto;margin-left:auto;flex:none;transition:transform .25s}
+.discovery .story p,.discovery .chooseRoute p{font-size:var(--body);line-height:1.38;color:#44464b;max-width:45ch;margin:clamp(8px,.7vw,15px) 0 0;text-wrap:pretty}
+.discovery :is(.story,.chooseRoute) a:focus-visible h3,.discovery .chooseRoute:focus-visible h3{color:var(--blue)}
+.discovery #more-work{margin-top:clamp(76px,8.2vw,147px);border-top:1px solid var(--line);padding-top:clamp(34px,4.5vw,81px);margin-bottom:clamp(72px,7vw,124px)}
+.discovery .routeTop,.discovery .allChoices{display:flex;gap:24px;align-items:baseline;justify-content:space-between}
+.routeTop h2,.files .workbar h1{font:400 clamp(58px,6.6vw,116px)/1 Ink,Georgia,serif;letter-spacing:-.058em}
+.discovery .routeTop p{font-size:var(--body)}
+.discovery .routeShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin:clamp(30px,2.7vw,54px) 0 clamp(43px,4.5vw,82px)}
+.discovery .chooseRoute .still{height:auto;aspect-ratio:1.28}
+.discovery .chooseRoute h3{font-size:clamp(20px,1.75vw,33px);gap:.25em}
+.discovery .chooseRoute p{font-size:clamp(15px,1.16vw,21px)}
+.discovery .allChoices{border-top:1px solid var(--line);padding-top:clamp(20px,1.7vw,36px);align-items:center}
+.discovery .allChoices a{gap:.65em;font-size:var(--body)}
+.discovery .allChoices a:first-child{color:var(--blue);font-size:clamp(23px,2vw,38px);font-weight:500;letter-spacing:-.05em}
+.discovery .allChoices a:last-child .icon{width:1em}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .discovery .story a:hover .still img,.discovery .chooseRoute:hover .still img{transform:scale(1.038)}
+ .discovery .story a:hover :is(h3,.icon),.discovery .chooseRoute:hover h3{color:var(--blue)}
+ .discovery .story a:hover .icon,.discovery .chooseRoute:hover .icon{transform:translate(2px,-2px)}
+}
+@media(min-width:1051px){
+ .discovery .leadCovers{grid-template-columns:repeat(20,minmax(0,1fr))}
+ .discovery .story{grid-column:span 7}
+ .discovery #capodopera{grid-column:span 6}
+ .discovery #sope{grid-column:span 8}
+ .discovery #klintensiv{grid-column:span 12}
+}
+@media(max-width:1050px) and (min-width:741px){
+ .introName{grid-template-columns:58fr 39fr}.introName h1{font-size:8.7vw}.introName p{font-size:clamp(17px,1.99vw,21px)}
+ .discovery .story p{font-size:16px}.discovery h3{font-size:2.55vw}.discovery .storyline{gap:9px}
+ .discovery .chooseRoute h3{font-size:2.22vw}.discovery .chooseRoute .icon{width:16px}
+}
+
+/* Index. The story is the unit of browsing. Ark has two chapters. */
+.files{padding-block:clamp(34px,3.8vw,74px) 0}
+.files .workbar,.files.isGrid .workbar{padding:0;align-items:center;margin:0 0 clamp(30px,3vw,54px);row-gap:12px}
+.files .workbar h1 sup{font-size:clamp(14px,1.18vw,22px);margin-top:.75em}
+.files .workbar .tools{gap:1.55em;margin:0;font-size:var(--note)}
+.files .tools [data-layout]{color:#555860;gap:.45em}
+.files .tools [aria-pressed=true]{color:var(--blue)}
+.files #catfilter{margin:0 .2em 0 0}
+.files .tools button{min-width:44px}
+.files #disc{margin:1em 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.6em 0;font-size:var(--note);gap:0 1.65em}
+.files .routeFilters{padding-top:.6em;margin-top:.5em;gap:0 1.65em}
+.files .routeFilters>span{font-size:var(--note);margin-bottom:0}
+.files #disc sup{font-size:.77em}
+.files .allBack[hidden]{display:none}
+.files .allBack{margin:0;line-height:1;font-size:var(--note);flex-basis:100%}
+.files .returnHome{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;margin:clamp(50px,5vw,110px) 0 clamp(46px,4.7vw,87px);border-top:1px solid var(--line);padding-top:1.3em;font-size:var(--body)}
+.files .returnHome a:first-child{color:var(--blue)}
+.files.isGrid .entries{gap:clamp(40px,4.5vw,89px) var(--gap)}
+.files.isGrid .groupLabel{font-size:clamp(19px,1.63vw,32px);line-height:1.18;letter-spacing:-.043em;margin:0 0 calc(-1 * clamp(20px,2.9vw,54px));padding:clamp(22px,2.1vw,38px) 0 0;border-top:1px solid var(--line)}
+.files.isGrid .groupLabel:first-child{border-top:none;padding-top:0}
+.files.isGrid .entries .sign{gap:.47em;min-height:0;padding:clamp(15px,1.3vw,28px) 0 0}
+.files.isGrid .sign h2{font-size:clamp(24px,2.14vw,42px);line-height:1.04;letter-spacing:-.052em}
+.files.isGrid .sign svg{width:clamp(18px,1.58vw,31px);height:auto}
+.files.isGrid .entry .scope{font-size:var(--note);line-height:1.3}
+.files.isGrid .entry .decision{font-size:clamp(16px,1.2vw,21px);line-height:1.38;color:#484a51;margin-top:.12em;max-width:49ch}
+.files.isGrid .entry .plates{aspect-ratio:1.24;height:auto}
+.files.isGrid :is(#elite-homes,#comod) .plates img:first-child{object-position:center top!important}
+.files.isGrid .entry{scroll-margin:20px 0}
+.files .entry:focus-visible .meter{opacity:1}
+.files .discipline,.files:not(.isGrid) .pairName{display:none}
+.files:not(.isGrid){grid-template-columns:minmax(0,49fr) minmax(0,48fr);column-gap:4.15vw;grid-template-rows:auto 1fr auto}
+.files:not(.isGrid) .workbar h1{font-size:clamp(50px,5.1vw,98px)}
+.files.hasPath:not(.isGrid) .workbar h1{font-size:clamp(42px,4.47vw,86px)}
+.files.hasPath:not(.isGrid) .tools{margin:0}
+.files:not(.isGrid) .sign{display:grid;grid-template-columns:2.55em minmax(0,1.32fr) minmax(0,1fr) 1.35em;gap:0 .6em;min-height:clamp(74px,5.65vw,120px);padding:.75em 0}
+.files:not(.isGrid) .sign h2{font-size:clamp(22px,1.9vw,38px);letter-spacing:-.048em;line-height:1.07;translate:none}
+.files:not(.isGrid) .entry .sign>span:first-child{font-size:clamp(12px,.96vw,18px)}
+.files:not(.isGrid) .entry .discipline{grid-column:3;grid-row:1;display:block;font-size:clamp(14px,1.04vw,20px);line-height:1.25;color:#494c51}
+.files:not(.isGrid) .entry .sign svg{grid-column:4;grid-row:1;width:1.23em;height:auto}
+.files:not(.isGrid) .entry .statusLabel:not(.pairName){grid-column:2/4;grid-row:2;margin:.2em 0 0}
+.files:not(.isGrid) .groupLabel{font-size:clamp(16px,1.23vw,22px);margin-bottom:1em}
+.files:not(.isGrid) .previewDecision{font-size:clamp(16px,1.18vw,22px)}
+.files:not(.isGrid) .focusArt{height:clamp(22vw,calc(93svh - 17vw),37vw)}
+.files:not(.isGrid) .previewFoot{gap:.9vw}
+.files:not(.isGrid) .goCase{gap:.7em}
+.files:not(.isGrid) .goCase b{font-size:clamp(17px,1.3vw,28px)}
+.files:not(.isGrid) .goCase span{font-size:14px}
+.files:not(.isGrid) .reelStrip button{width:clamp(44px,4vw,86px);min-height:44px}
+.files .tools [data-layout]:hover{color:var(--blue)}
+@media(max-width:1050px) and (min-width:741px){
+ .files:not(.isGrid) .sign{grid-template-columns:2.45em 1fr 1.25em;gap:.32em .45em}
+ .files:not(.isGrid) .entry .discipline{grid-row:2;grid-column:2/4}
+ .files:not(.isGrid) .entry .statusLabel:not(.pairName){grid-row:3}
+ .files:not(.isGrid) .entry .sign svg{grid-column:3}
+ .files:not(.isGrid) .previewFoot{flex-wrap:wrap;gap:20px}
+ .files:not(.isGrid) .goCase{text-align:left}.files:not(.isGrid) .goCase span{display:none}
+ .files:not(.isGrid) .focusArt{height:43vw}.files:not(.isGrid) .tools{flex-basis:100%}
+ .files .workbar .tools{gap:1.2em}
+ .files.isGrid .sign h2{font-size:clamp(21px,2.48vw,25px)}
+}
+
+@media(max-width:740px){
+ :root{--g:20px;--note:14px;--body:17px}
+ .mast{height:68px}.mast .menu{display:flex;min-width:44px;align-items:flex-end;justify-content:center;flex-direction:column}
+ .mast .utility{gap:9px}
+ .mast nav a{min-height:0}
+ .mast:after{z-index:-1}
+ .introName{display:block;padding:clamp(28px,8vw,42px) 0 clamp(26px,7vw,41px)}
+ .introName h1{font-size:clamp(44px,14.18vw,108px);line-height:1;letter-spacing:-.06em;word-spacing:0;margin:0 0 .28em -.035em}
+ .introName p{font-size:clamp(18px,4.87vw,25px);line-height:1.26;letter-spacing:-.035em;max-width:34ch}
+ .discovery .editbar{gap:0;justify-content:space-between;margin-bottom:10px;font-size:14px}
+ .editbar h2{font-size:17px;letter-spacing:-.045em}
+ .discovery [data-film]{margin-left:0;gap:.45em}.discovery [data-film] span{display:none}
+ .discovery .jumpRoute{gap:.3em}
+ .discovery .leadCovers,.discovery .routeShelf{grid-template-columns:1fr;gap:40px}
+ .discovery .story,.discovery .story:nth-child(n){grid-column:auto}
+ .discovery .still,.discovery #sope .still,.discovery #klintensiv .still{height:auto;aspect-ratio:1.12}
+ .discovery #klintensiv .still{aspect-ratio:1.34}
+ .discovery #capodopera .still{aspect-ratio:1.02}
+ .discovery h3{font-size:clamp(26px,6.6vw,34px)}
+ .discovery .storyline span{font-size:15px}
+ .discovery .storyline{gap:12px}
+ .discovery :is(.storyline,.chooseRoute,.allChoices) .icon{width:21px}
+ .discovery .story p{max-width:40ch}
+ .discovery #more-work{margin-top:62px;padding-top:37px;margin-bottom:50px}
+ .discovery .routeTop,.discovery .allChoices{display:block}
+ .routeTop h2,.files .workbar h1{font-size:clamp(48px,13.95vw,76px)}
+ .discovery .routeTop p{margin-top:10px}
+ .discovery .routeShelf{gap:32px;margin:26px 0 34px}
+ .discovery .chooseRoute h3{font-size:clamp(21px,5.9vw,30px)}
+ .discovery .chooseRoute .still{aspect-ratio:1.5}
+ .discovery .allChoices a{width:100%;justify-content:space-between}
+ .files{padding-top:27px}
+ .files .workbar,.files.isGrid .workbar{margin-bottom:20px;gap:11px;width:100%}
+ .files .workbar h1,.files:not(.isGrid) .workbar h1{width:100%;font-size:clamp(51px,13.75vw,74px);text-wrap:balance}
+ .files.hasPath .workbar h1,.files.hasPath:not(.isGrid) .workbar h1{font-size:clamp(40px,11.65vw,65px)}
+ .files .workbar h1 sup{margin-top:.4em;font-size:14px}
+ .files .workbar .tools{flex:1 0 100%;font-size:15px;gap:1.45em;margin:0}
+ .files #catfilter{margin-right:auto;gap:.45em}
+ .files .tools svg{width:16px;height:16px}
+ .files #disc{margin:0;padding:5px 0;font-size:15px;gap:0 1.25em}
+ .files #disc .routeFilters{gap:0 1em;margin-top:3px;padding-top:14px}
+ .files .routeFilters>span{padding-bottom:4px}
+ .files.isGrid .groupLabel{margin:52px 0 17px}
+ .files.isGrid .groupLabel:first-child{margin:4px 0 17px}
+ .files.isGrid .entries .sign{gap:.36em}
+ .files.isGrid .sign h2{font-size:clamp(26px,6.75vw,34px)}
+ .files.isGrid .entry .scope{font-size:15px}
+ .files.isGrid .entry .decision{font-size:16px;margin-top:.22em}
+ .files.isGrid .entry+.entry{margin-top:38px}
+ .files:not(.isGrid) .focusArt{height:clamp(35vw,25svh,64vw)}
+ .files:not(.isGrid) .sign{grid-template-columns:2.35em minmax(0,1.3fr) minmax(0,1fr) 1.24em;gap:0 .45em}
+ .files:not(.isGrid) .sign h2{font-size:clamp(19px,5.2vw,24px)}
+ .files:not(.isGrid) .entry .discipline{font-size:14px}
+ .files:not(.isGrid) .entry .statusLabel:not(.pairName){margin:.18em 0 0}
+ .files:not(.isGrid) .previewDecision{margin-top:.9em;font-size:14px;min-height:3.93em}
+ .files:not(.isGrid) .previewFoot{gap:10px}
+ .files:not(.isGrid) .goCase{margin-left:auto;text-align:right;gap:5px;line-height:1.05}
+ .files:not(.isGrid) .goCase b{font-size:15px}
+ .files:not(.isGrid) .goCase svg{width:16px}
+ .files:not(.isGrid) .reelStrip{gap:3px}
+ .files:not(.isGrid) .reelStrip button{width:clamp(34px,10.8vw,57px)}
+ .files .returnHome{font-size:15px;margin-top:38px}
+}
+@media(max-width:374px){
+ .introName h1{font-size:14vw}
+ .discovery .editbar{font-size:13px}.editbar h2{font-size:15px}
+ .files:not(.isGrid) .sign{grid-template-columns:2.25em 1fr 1.1em;gap:.18em .3em}
+ .files:not(.isGrid) .entry .discipline{grid-row:2;grid-column:2/4}
+ .files:not(.isGrid) .entry .statusLabel:not(.pairName){grid-row:3}
+ .files:not(.isGrid) .entry .sign svg{grid-column:3}
+ .files .workbar .tools{gap:1em}.files .returnHome{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.discovery *{transition:none!important}}
+.discovery .introName{margin:0;padding-inline:0}
+.discovery .introName h1{word-spacing:.06em}
+.files.isGrid #medicam3 .plates img:not(:first-child),.files .focusArt img[src*="medicam3-"]{object-fit:contain}
+.files.isGrid #medicam3 .plates img:first-child{object-fit:contain;background:#e8ebf3;padding:6%}
+.files .focusArt:has(img[src*="medicam3-"]){background:#e8ebf3}
+.files .focusArt img[src*="medicam3-"]{padding:5%}
+.files.isGrid .entry .plates img[src*="/mail/"]{object-position:center top!important}
+.files.isGrid .entry .plates img[src*="/mail/"][hidden]{display:none}
+@media(min-width:741px){
+ .files.isFull.isGrid :is(#etic,#medicam3) .plates{aspect-ratio:1.6}
+ .files.isFull.isGrid #medicam3 .plates img:first-child{padding:0;object-fit:cover}
+}
+.discovery [data-film]{font-size:inherit}
+@media(min-width:1051px){
+ .discovery .introName{padding-block:clamp(38px,3vw,60px) clamp(32px,3.15vw,64px)}
+ .discovery .still{height:min(26.5vw,465px)}
+ .discovery .story p{font-size:clamp(17px,1.21vw,22px)}
+}
+@media(min-width:1051px) and (max-height:820px){
+ .discovery .introName{padding-block:2.5vw 1.8vw}
+ .discovery .still{height:clamp(290px,40vh,24vw)}
+ .discovery .editbar{margin-bottom:12px}
+ .discovery .storyline{margin-top:16px}
+}
+@media(max-width:740px){
+ .mast .menu{margin-right:0}
+ .introName h1{font-size:14.94vw}
+ .introName p{max-width:36ch;line-height:1.26;text-wrap:pretty}
+ .discovery .editbar{white-space:nowrap;gap:8px}
+ .discovery .editbar>*{white-space:nowrap}
+ .discovery .jumpRoute{font-size:14px}
+ .discovery [data-film]{font-size:14px}
+}
+@media(max-width:367px){
+ .discovery .editbar{display:grid;grid-template-columns:1fr auto;gap:0 10px}
+ .editbar h2{grid-column:1/-1;font-size:21px}
+ .discovery [data-film]{margin-left:auto}
+}
+
